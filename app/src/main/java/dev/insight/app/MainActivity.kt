@@ -1,0 +1,69 @@
+package dev.insight.app
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.runtime.Composable
+import androidx.navigation.NavType
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.rememberNavController
+import androidx.navigation.navArgument
+import dev.insight.app.ui.capture.CaptureScreen
+import dev.insight.app.ui.highlight.HighlightScreen
+import dev.insight.app.ui.library.ClipDetailScreen
+import dev.insight.app.ui.library.LibraryScreen
+import dev.insight.app.ui.models.ModelsScreen
+import dev.insight.app.ui.theme.InsightTheme
+
+object Routes {
+    const val LIBRARY = "library"
+    const val CAPTURE = "capture"
+    const val HIGHLIGHT = "highlight"
+    const val CLIP = "clip/{id}"
+    const val MODELS = "models"
+    fun clip(id: Long) = "clip/$id"
+}
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContent { InsightTheme { AppNav() } }
+    }
+}
+
+@Composable
+private fun AppNav() {
+    val nav = rememberNavController()
+    NavHost(navController = nav, startDestination = Routes.LIBRARY) {
+        composable(Routes.LIBRARY) {
+            LibraryScreen(
+                onCapture = { nav.navigate(Routes.CAPTURE) },
+                onOpenClip = { nav.navigate(Routes.clip(it)) },
+                onOpenModels = { nav.navigate(Routes.MODELS) },
+            )
+        }
+        composable(Routes.CAPTURE) {
+            CaptureScreen(
+                onBack = { nav.popBackStack() },
+                onCaptured = { nav.navigate(Routes.HIGHLIGHT) },
+            )
+        }
+        composable(Routes.HIGHLIGHT) {
+            HighlightScreen(
+                onBack = { nav.popBackStack() },
+                onSaved = { nav.popBackStack(Routes.LIBRARY, inclusive = false) },
+            )
+        }
+        composable(Routes.CLIP, arguments = listOf(navArgument("id") { type = NavType.LongType })) { entry ->
+            ClipDetailScreen(
+                clipId = entry.arguments!!.getLong("id"),
+                onBack = { nav.popBackStack() },
+                onOpenClip = { nav.navigate(Routes.clip(it)) },
+            )
+        }
+        composable(Routes.MODELS) { ModelsScreen(onBack = { nav.popBackStack() }) }
+    }
+}

@@ -210,7 +210,7 @@ class Repository(
         // unrelated text ≈ 0.55–0.70, related ≈ 0.80+, near-duplicates ≈ 0.95+. These are tuned to that.
         const val SIM_FLOOR = 0.62f
         const val SIM_RELATED = 0.78f
-        const val SIM_CLUSTER = 0.82f
+        const val SIM_CLUSTER = 0.78f
         const val SIM_SAME_BOOK = 0.85f
 
         /** Map a raw USE cosine onto a human 0..1 relevance where the floor is "unrelated". */

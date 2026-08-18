@@ -173,7 +173,7 @@ object Heuristics {
         val title = titleGuess(pageContext)
         return Analysis(
             title = title,
-            summary = summary(passage),
+            summary = "", // a first-sentence "summary" only repeats the passage; leave it to the LLM
             tags = keywordTags(passage),
             chapter = chapterGuess(pageContext),
             confidence = if (title.isBlank()) 0.0 else 0.3,

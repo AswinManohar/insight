@@ -32,7 +32,7 @@ class PromptsTest {
     @Test fun heuristicsProduceTags() {
         val a = Heuristics.analyze("The obstacle in the path becomes the path. Never forget, within every obstacle is an opportunity to improve our condition.", "CHAPTER 3\nsome page")
         assertTrue(a.tags.contains("obstacle"))
-        assertTrue(a.summary.startsWith("The obstacle"))
+        assertEquals("", a.summary)
         assertEquals("CHAPTER 3", a.chapter)
         assertEquals("heuristic", a.source)
     }

@@ -56,7 +56,7 @@ class Repository(
         if (base.title.isBlank() || base.confidence < 0.5) {
             val v = embedder.embed(passage)
             val best = bookByEmbedding(v)
-            if (best != null && best.second >= 0.55f) {
+            if (best != null && best.second >= SIM_SAME_BOOK) {
                 return base.copy(title = best.first.title, author = best.first.author, confidence = maxOf(base.confidence, best.second.toDouble()))
             }
         }
@@ -153,8 +153,9 @@ class Repository(
             val kw = c.id in ftsIds
             val tag = c.tagList.any { it.contains(ql) || ql.contains(it) }
             val book = (cwb.bookTitle?.lowercase()?.contains(ql) == true) || (cwb.bookAuthor?.lowercase()?.contains(ql) == true)
-            val score = sem + (if (kw) 0.35f else 0f) + (if (tag) 0.3f else 0f) + (if (book) 0.4f else 0f)
-            if (score < 0.28f) null else SearchHit(cwb, score, sem, kw)
+            val rel = relevance(sem)
+            val score = rel + (if (kw) 0.5f else 0f) + (if (tag) 0.4f else 0f) + (if (book) 0.6f else 0f)
+            if (score < 0.3f) null else SearchHit(cwb, score, rel, kw)
         }.sortedByDescending { it.score }.take(50)
     }
 
@@ -168,8 +169,9 @@ class Repository(
         val mv = Vectors.fromBytes(me)
         all.filter { it.clip.id != clipId && it.clip.embedding != null }
             .map { it to Vectors.cosine(mv, Vectors.fromBytes(it.clip.embedding!!)) }
-            .filter { it.second > 0.35f }
+            .filter { it.second > SIM_RELATED }
             .sortedByDescending { it.second }.take(k)
+            .map { it.first to relevance(it.second) }
     }
 
     /** Self-organising themes: cluster all clip embeddings, label each cluster by dominant tags. */
@@ -177,7 +179,7 @@ class Repository(
         val items = all.filter { it.clip.embedding != null }.map { it.clip.id to Vectors.fromBytes(it.clip.embedding!!) }
         if (items.size < 2) return@withContext emptyList()
         val byId = all.associateBy { it.clip.id }
-        Vectors.cluster(items, threshold = 0.5f).filter { it.size >= 2 }.map { ids ->
+        Vectors.cluster(items, threshold = SIM_CLUSTER).filter { it.size >= 2 }.map { ids ->
             val tagCounts = HashMap<String, Int>()
             ids.forEach { id -> byId[id]?.clip?.tagList?.forEach { t -> tagCounts[t] = (tagCounts[t] ?: 0) + 1 } }
             val label = tagCounts.entries.sortedByDescending { it.value }.take(3).joinToString(" · ") { it.key }
@@ -201,5 +203,17 @@ class Repository(
         return answer to hits.map { it.clip }
     }
 
-    companion object { private const val TAG = "Repository" }
+    companion object {
+        private const val TAG = "Repository"
+
+        // Universal Sentence Encoder cosine similarities are compressed into a narrow band:
+        // unrelated text ≈ 0.55–0.70, related ≈ 0.80+, near-duplicates ≈ 0.95+. These are tuned to that.
+        const val SIM_FLOOR = 0.62f
+        const val SIM_RELATED = 0.78f
+        const val SIM_CLUSTER = 0.82f
+        const val SIM_SAME_BOOK = 0.85f
+
+        /** Map a raw USE cosine onto a human 0..1 relevance where the floor is "unrelated". */
+        fun relevance(cos: Float): Float = ((cos - SIM_FLOOR) / (1f - SIM_FLOOR)).coerceIn(0f, 1f)
+    }
 }

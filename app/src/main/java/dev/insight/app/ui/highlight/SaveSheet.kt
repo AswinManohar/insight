@@ -103,7 +103,7 @@ fun SaveSheet(text: String, pageContext: String, bitmap: Bitmap?, onDismiss: () 
                 )
                 if (analyzing) CircularProgressIndicator(Modifier.size(18.dp), strokeWidth = 2.dp)
             }
-            analysis?.summary?.takeIf { it.isNotBlank() }?.let {
+            analysis?.summary?.takeIf { it.isNotBlank() && !text.startsWith(it.trimEnd('…')) }?.let {
                 Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 6.dp))
             }
             Spacer(Modifier.height(12.dp))
@@ -117,8 +117,8 @@ fun SaveSheet(text: String, pageContext: String, bitmap: Bitmap?, onDismiss: () 
 
             OutlinedTextField(
                 value = title, onValueChange = { title = it }, label = { Text("Book title") },
-                supportingText = analysis?.takeIf { it.source == "llm" && it.title.isNotBlank() }?.let { a ->
-                    { Text("Model guess · ${(a.confidence * 100).toInt()}% confident") }
+                supportingText = analysis?.takeIf { it.title.isNotBlank() && title == it.title }?.let { a ->
+                    { Text(if (a.source == "llm") "Model guess · ${(a.confidence * 100).toInt()}% confident" else "Guessed from the page header — please check") }
                 },
                 singleLine = true, modifier = Modifier.fillMaxWidth(),
             )

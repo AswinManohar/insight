@@ -150,11 +150,34 @@ object Heuristics {
             ?.take(60).orEmpty()
     }
 
-    fun analyze(passage: String, pageContext: String): Analysis = Analysis(
-        summary = summary(passage),
-        tags = keywordTags(passage),
-        chapter = chapterGuess(pageContext),
-        confidence = 0.0,
-        source = "heuristic",
-    )
+    /**
+     * Running heads ("MEDITATIONS", "The Second Mountain") sit at the very top or bottom of a
+     * page. Pick a short, non-sentence line there as a low-confidence title guess.
+     */
+    fun titleGuess(pageContext: String): String {
+        val lines = pageContext.lines().map { it.trim() }.filter { it.isNotEmpty() }
+        val edge = (lines.take(2) + lines.takeLast(2)).distinct()
+        val bad = Regex("^(chapter|part|book|section)\\b|^[\\divxlc.\\s]+$", RegexOption.IGNORE_CASE)
+        val cand = edge.firstOrNull { l ->
+            val letters = l.count { it.isLetter() }
+            l.length in 3..40 && letters >= l.length * 0.6 && !l.endsWith('.') && !l.endsWith(',') &&
+                !bad.containsMatchIn(l) && l.split(' ').size <= 6 &&
+                (l == l.uppercase() || l.split(' ').all { w -> w.firstOrNull()?.isUpperCase() == true || w.length <= 3 })
+        } ?: return ""
+        // Strip a trailing "BOOK TWO" / "CHAPTER 3" that OCR may have merged onto the same line.
+        val stripped = cand.replace(Regex("\\s+(book|chapter|part)\\s+[\\w]+$", RegexOption.IGNORE_CASE), "").trim()
+        return if (stripped == stripped.uppercase()) stripped.lowercase().split(' ').joinToString(" ") { w -> w.replaceFirstChar { it.uppercase() } } else stripped
+    }
+
+    fun analyze(passage: String, pageContext: String): Analysis {
+        val title = titleGuess(pageContext)
+        return Analysis(
+            title = title,
+            summary = summary(passage),
+            tags = keywordTags(passage),
+            chapter = chapterGuess(pageContext),
+            confidence = if (title.isBlank()) 0.0 else 0.3,
+            source = "heuristic",
+        )
+    }
 }

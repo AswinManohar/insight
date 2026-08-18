@@ -37,6 +37,12 @@ class PromptsTest {
         assertEquals("heuristic", a.source)
     }
 
+    @Test fun titleGuessFromRunningHead() {
+        assertEquals("Meditations", Heuristics.titleGuess("MEDITATIONS BOOK TWO\nBegin the morning by saying to thyself.\n37"))
+        assertEquals("The Second Mountain", Heuristics.titleGuess("12\nThe Second Mountain\nSome sentence here.\nAnother one."))
+        assertEquals("", Heuristics.titleGuess("CHAPTER 3\nA plain sentence that goes on.\nAnd continues here."))
+    }
+
     @Test fun promptContainsPassageAndBooks() {
         val p = Prompts.analyze("hello world", "page ctx", listOf("Meditations — Marcus Aurelius"))
         assertTrue(p.contains("hello world")); assertTrue(p.contains("Meditations")); assertTrue(p.contains("\"kind\""))

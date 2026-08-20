@@ -67,6 +67,7 @@ import dev.insight.app.ai.LlmState
 import dev.insight.app.data.ClipWithSource
 import dev.insight.app.data.Cluster
 import dev.insight.app.data.SearchHit
+import dev.insight.app.ui.share.KIND_ICONS
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
@@ -87,6 +88,7 @@ fun LibraryScreen(onCapture: () -> Unit, onOpenClip: (Long) -> Unit, onOpenModel
     var searching by remember { mutableStateOf(false) }
     var view by remember { mutableStateOf(View.RECENT) }
     var tagFilter by remember { mutableStateOf<String?>(null) }
+    var sourceFilter by remember { mutableStateOf("all") }
     var clusters by remember { mutableStateOf<List<Cluster>>(emptyList()) }
 
     // Debounced hybrid search as you type.
@@ -188,11 +190,24 @@ fun LibraryScreen(onCapture: () -> Unit, onOpenClip: (Long) -> Unit, onOpenModel
                 when (view) {
                     View.RECENT -> items(visible, key = { it.clip.id }) { ClipCard(it, onClick = { onOpenClip(it.clip.id) }) }
                     View.BOOKS -> {
-                        val groups = visible.groupBy { it.sourceTitle ?: "" }.entries.sortedWith(compareBy({ it.key.isEmpty() }, { it.key }))
+                        item {
+                            Row(Modifier.padding(horizontal = 16.dp, vertical = 4.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                                FilterChip(selected = sourceFilter == "all", onClick = { sourceFilter = "all" }, label = { Text("All") })
+                                FilterChip(selected = sourceFilter == "book", onClick = { sourceFilter = "book" }, label = { Text("Books") })
+                                FilterChip(selected = sourceFilter == "web", onClick = { sourceFilter = "web" }, label = { Text("Web") })
+                            }
+                        }
+                        val bookFiltered = when (sourceFilter) {
+                            "book" -> visible.filter { it.sourceKind == "book" }
+                            "web" -> visible.filter { it.sourceKind != "book" }
+                            else -> visible
+                        }
+                        val groups = bookFiltered.groupBy { it.sourceTitle ?: "" }.entries.sortedWith(compareBy({ it.key.isEmpty() }, { it.key }))
                         groups.forEach { (title, list) ->
                             item(key = "book:$title") {
+                                val icon = KIND_ICONS[list.firstOrNull()?.sourceKind] ?: ""
                                 ExpandableGroup(
-                                    title = title.ifBlank { "Unknown book" },
+                                    title = (if (icon.isNotEmpty()) "$icon " else "") + title.ifBlank { "Unknown book" },
                                     subtitle = list.firstOrNull()?.sourceAuthor?.takeIf { it.isNotBlank() },
                                     count = list.size,
                                     items = list, onOpenClip = onOpenClip,

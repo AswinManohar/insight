@@ -5,6 +5,7 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -30,13 +31,15 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        setContent { InsightTheme { AppNav() } }
+        val openClipId = intent?.getLongExtra("openClipId", -1L) ?: -1L
+        setContent { InsightTheme { AppNav(openClipId) } }
     }
 }
 
 @Composable
-private fun AppNav() {
+private fun AppNav(openClipId: Long = -1L) {
     val nav = rememberNavController()
+    LaunchedEffect(openClipId) { if (openClipId > 0) nav.navigate(Routes.clip(openClipId)) }
     NavHost(navController = nav, startDestination = Routes.LIBRARY) {
         composable(Routes.LIBRARY) {
             LibraryScreen(

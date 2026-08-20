@@ -41,6 +41,7 @@ import androidx.compose.ui.unit.dp
 import dev.insight.app.InsightApp
 import dev.insight.app.data.ClipEntity
 import dev.insight.app.data.ClipWithSource
+import dev.insight.app.ui.share.KIND_ICONS
 import kotlinx.coroutines.launch
 import java.text.DateFormat
 import java.util.Date
@@ -81,11 +82,23 @@ fun ClipDetailScreen(clipId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Uni
             Spacer(Modifier.height(10.dp))
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
-                    Text(c.sourceTitle ?: "Unknown book", style = MaterialTheme.typography.titleMedium)
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        KIND_ICONS[c.sourceKind]?.let { icon ->
+                            Text(icon, style = MaterialTheme.typography.titleMedium)
+                            Spacer(Modifier.width(6.dp))
+                        }
+                        Text(c.sourceTitle ?: "Unknown book", style = MaterialTheme.typography.titleMedium)
+                    }
                     val meta = listOfNotNull(c.sourceAuthor?.takeIf { it.isNotBlank() }, c.clip.chapter.takeIf { it.isNotBlank() }).joinToString(" · ")
                     if (meta.isNotBlank()) Text(meta, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
                 TextButton(onClick = { editing = true }) { Text("Edit book") }
+            }
+            c.clip.url?.let { url ->
+                Spacer(Modifier.height(8.dp))
+                OutlinedButton(onClick = {
+                    runCatching { ctx.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(url))) }
+                }) { Text("Open original ↗") }
             }
             if (c.clip.summary.isNotBlank()) {
                 Spacer(Modifier.height(8.dp))

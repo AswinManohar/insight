@@ -53,7 +53,8 @@ Room migration v1→v2:
 
 - `books` → **`sources`**: add `kind` (`book|article|tweet|web|app`), `url` (nullable).
   Existing rows get `kind=book`.
-- `clips`: `bookId` → `sourceId`; add `url` (exact tweet/page URL, nullable).
+- `clips`: `bookId` → `sourceId`; add `url` (exact tweet/page URL, nullable); drop `imagePath`
+  (page JPEGs are no longer stored — text only; existing image files deleted on migration).
 - `ClipWithBook` → `ClipWithSource`; new `source_hints(origin, sourceId)` table.
 - Book-snapping-by-embedding restricted to `kind=book`. Web/app clips find-or-create their
   source by `(kind, author-or-domain)`.
@@ -90,11 +91,19 @@ the user never leaves their reading flow (~2 taps, <5 s).
 - Clip detail shows "Open original ↗" when `url` is present (VIEW intent).
 - Search/Themes mix book and web clips with no ranking distinction.
 
+## Durability
+
+No page images are kept, so the entire library (Room DB: text, notes, tags, embeddings) fits
+within Android Auto Backup's 25 MB quota. `allowBackup="true"` stays, plus a `backup_rules.xml`
+including the database — uninstall/reinstall and new-phone restore recover everything silently.
+Remove `Repository.saveImage` and the image pane in capture/highlight/clip-detail flows.
+A manual export/import feature is deferred to its own future spec.
+
 ## Testing
 
 - `ShareParser` unit tests: tweet URL share, Substack share, browser select-share,
   Kindle "Read more" tail, plain text, no-text payload.
-- Room migration test v1→v2 (books/clips preserved as sources/kind=book).
+- Room migration test v1→v2 (books/clips preserved as sources/kind=book; imagePath dropped).
 - Repository tests: find-or-create source by kind, duplicate detection, source-hint recall.
 - Manual on emulator: share from X, Substack, Chrome; toolbar action; paste path.
 
@@ -103,4 +112,5 @@ the user never leaves their reading flow (~2 taps, <5 s).
 - New: `ShareActivity`, `ShareParser`, `ui/share/QuickSaveSheet.kt`
 - Modified: `AndroidManifest.xml`, `data/Entities.kt`, `data/AppDatabase.kt` (+migration),
   `data/Daos.kt`, `data/Repository.kt`, `ai/Prompts.kt`, `ui/library/*` (icons/filters),
-  `ui/library/ClipDetailScreen.kt` (Open original)
+  `ui/library/ClipDetailScreen.kt` (Open original, remove image view), `ui/highlight/*` and
+  `ui/CaptureStore.kt` (stop persisting page JPEGs), `app/src/main/res/xml/backup_rules.xml` (new)

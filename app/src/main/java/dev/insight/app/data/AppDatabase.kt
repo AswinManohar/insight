@@ -66,8 +66,9 @@ abstract class AppDatabase : RoomDatabase() {
                 .build()
                 .also {
                     instance = it
-                    // Page JPEGs are no longer stored — delete leftovers from v1.
-                    File(context.filesDir, "pages").deleteRecursively()
+                    // Page JPEGs are no longer stored — delete leftovers from v1. Can be a large
+                    // recursive delete (hundreds of MB on upgrade), so keep it off the main thread.
+                    Thread { File(context.filesDir, "pages").deleteRecursively() }.start()
                 }
         }
     }

@@ -64,4 +64,13 @@ class ShareParserTest {
         val c = ShareParser.parse(null, "Title", "Chrome")
         assertEquals("", c.text)
     }
+
+    @Test fun `many blank lines parse quickly`() {
+        // Guards against catastrophic backtracking in the TAIL regex (\n+ \s* ambiguity).
+        val payload = "quote" + "\n".repeat(3000) + "not read more"
+        val start = System.nanoTime()
+        ShareParser.parse(payload, null, null)
+        val elapsedMs = (System.nanoTime() - start) / 1_000_000
+        org.junit.Assert.assertTrue("parse took ${elapsedMs}ms, expected well under 2000ms", elapsedMs < 2000)
+    }
 }

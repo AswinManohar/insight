@@ -23,8 +23,8 @@ class ShareActivity : ComponentActivity() {
 
         val rawText = when (intent.action) {
             Intent.ACTION_PROCESS_TEXT -> intent.getCharSequenceExtra(Intent.EXTRA_PROCESS_TEXT)?.toString()
-            else -> intent.getStringExtra(Intent.EXTRA_TEXT)
-        }
+            else -> intent.getCharSequenceExtra(Intent.EXTRA_TEXT)?.toString() ?: intent.getStringExtra(Intent.EXTRA_TEXT)
+        }?.take(50_000)
         val subject = intent.getStringExtra(Intent.EXTRA_SUBJECT) ?: intent.getStringExtra(Intent.EXTRA_TITLE)
         val senderPackage = if (intent.action == Intent.ACTION_PROCESS_TEXT) callingPackage else referrer?.host
         val senderLabel = senderPackage?.let { pkg ->

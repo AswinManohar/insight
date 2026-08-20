@@ -92,7 +92,7 @@ fun ClipDetailScreen(clipId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Uni
                     val meta = listOfNotNull(c.sourceAuthor?.takeIf { it.isNotBlank() }, c.clip.chapter.takeIf { it.isNotBlank() }).joinToString(" · ")
                     if (meta.isNotBlank()) Text(meta, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
-                TextButton(onClick = { editing = true }) { Text("Edit book") }
+                TextButton(onClick = { editing = true }) { Text("Edit source") }
             }
             c.clip.url?.let { url ->
                 Spacer(Modifier.height(8.dp))
@@ -133,22 +133,22 @@ fun ClipDetailScreen(clipId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Uni
             confirmButton = { TextButton(onClick = { scope.launch { app.repo.delete(c.clip); onBack() } }) { Text("Delete") } },
             dismissButton = { TextButton(onClick = { confirmDelete = false }) { Text("Cancel") } },
         )
-        if (editing) EditBookDialog(c.clip, c.sourceTitle.orEmpty(), c.sourceAuthor.orEmpty(), onDismiss = { editing = false }) { t, a ->
+        if (editing) EditSourceDialog(c.clip, c.sourceTitle.orEmpty(), c.sourceAuthor.orEmpty(), onDismiss = { editing = false }) { t, a ->
             scope.launch { app.repo.update(c.clip, t, a); editing = false }
         }
     }
 }
 
 @Composable
-private fun EditBookDialog(clip: ClipEntity, title0: String, author0: String, onDismiss: () -> Unit, onSave: (String, String) -> Unit) {
+private fun EditSourceDialog(clip: ClipEntity, title0: String, author0: String, onDismiss: () -> Unit, onSave: (String, String) -> Unit) {
     var title by remember { mutableStateOf(title0) }
     var author by remember { mutableStateOf(author0) }
     AlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text("Book for this highlight") },
+        title = { Text("Edit source") },
         text = {
             Column {
-                OutlinedTextField(value = title, onValueChange = { title = it }, label = { Text("Title") }, singleLine = true)
+                OutlinedTextField(value = title, onValueChange = { title = it }, label = { Text("Source title") }, singleLine = true)
                 Spacer(Modifier.height(8.dp))
                 OutlinedTextField(value = author, onValueChange = { author = it }, label = { Text("Author") }, singleLine = true)
             }

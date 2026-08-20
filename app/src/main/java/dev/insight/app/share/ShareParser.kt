@@ -12,7 +12,7 @@ object ShareParser {
     private val URL = Regex("""https?://\S+""")
     private val TWEET = Regex("""https?://(?:www\.)?(?:x|twitter)\.com/([A-Za-z0-9_]+)/status/\d+\S*""")
     private val SUBSTACK = Regex("""https?://([a-z0-9-]+)\.substack\.com/p/([a-z0-9-]+)\S*""", RegexOption.IGNORE_CASE)
-    private val TAIL = Regex("""(?is)\n+\s*read more( at.*)?$""")
+    private val TAIL = Regex("""(?is)\n\s*read more( at.*)?$""")
 
     fun parse(rawText: String?, subject: String?, senderLabel: String?): SharedCapture {
         var text = (rawText ?: "").trim()

@@ -11,6 +11,26 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.withContext
 
+internal fun norm(s: String) = s.lowercase().replace(Regex("^(the|a|an) "), "").replace(Regex("[^a-z0-9]"), "")
+
+internal fun titleMatches(a: String, b: String): Boolean {
+    val na = norm(a); val nb = norm(b)
+    return na == nb || na.contains(nb) || nb.contains(na)
+}
+
+/**
+ * Decides whether an existing source matches a candidate (kind, title, author) triple when
+ * find-or-creating a source. For non-book kinds we key off (kind, author) case-insensitively
+ * whenever an author is supplied — otherwise every tweet/article with a generic title (e.g. "X")
+ * would collide. Only when the author is blank do we fall back to title matching. Book kind keeps
+ * the original title-matching behaviour.
+ */
+internal fun matchesSource(existing: SourceEntity, kind: String, title: String, author: String): Boolean {
+    if (kind == "book") return titleMatches(existing.title, title)
+    return if (author.isNotBlank()) existing.author.equals(author, ignoreCase = true)
+    else titleMatches(existing.title, title)
+}
+
 data class SearchHit(val clip: ClipWithSource, val score: Float, val semantic: Float, val keyword: Boolean)
 
 data class Cluster(val label: String, val clipIds: List<Long>)
@@ -92,11 +112,7 @@ class Repository(
         return db.sources().byId(b.first)?.let { it to b.second }
     }
 
-    private fun titleMatches(a: String, b: String): Boolean {
-        val na = norm(a); val nb = norm(b)
-        return na == nb || na.contains(nb) || nb.contains(na)
-    }
-    private fun norm(s: String) = s.lowercase().replace(Regex("^(the|a|an) "), "").replace(Regex("[^a-z0-9]"), "")
+    private fun titleMatches(a: String, b: String): Boolean = dev.insight.app.data.titleMatches(a, b)
 
     // ---------- persistence ----------
 
@@ -146,7 +162,8 @@ class Repository(
         db.sourceHints().byOrigin(origin)?.let { db.sources().byId(it.sourceId) }
 
     suspend fun update(clip: ClipEntity, title: String, author: String) = withContext(Dispatchers.IO) {
-        val sourceId = if (title.isBlank()) null else findOrCreateSource(kind = "book", title.trim(), author.trim(), url = null)
+        val existingKind = clip.sourceId?.let { db.sources().byId(it)?.kind } ?: "book"
+        val sourceId = if (title.isBlank()) null else findOrCreateSource(kind = existingKind, title.trim(), author.trim(), url = null)
         db.clips().update(clip.copy(sourceId = sourceId))
         db.sources().deleteOrphans()
     }
@@ -160,10 +177,7 @@ class Repository(
     suspend fun book(id: Long) = db.sources().byId(id)
 
     private suspend fun findOrCreateSource(kind: String, title: String, author: String, url: String?): Long {
-        val existing = db.sources().all().firstOrNull {
-            it.kind == kind && (titleMatches(it.title, title) ||
-                (kind != "book" && author.isNotBlank() && it.author.equals(author, ignoreCase = true)))
-        }
+        val existing = db.sources().all().firstOrNull { it.kind == kind && matchesSource(it, kind, title, author) }
         if (existing != null) {
             if (existing.author.isBlank() && author.isNotBlank()) db.sources().update(existing.copy(author = author))
             return existing.id

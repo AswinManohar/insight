@@ -195,7 +195,7 @@ fun QuickSaveSheet(capture: SharedCapture, hint: SourceEntity?, origin: String?,
                         analysis = analysis ?: Analysis(),
                         kind = kind, tags = tags.toList(), note = note,
                         sourceKind = sourceKind, sourceTitle = sourceTitle, sourceAuthor = sourceAuthor,
-                        origin = if (sourceEdited || hint == null) origin else null,
+                        origin = if (sourceEdited) origin else null,
                     )
                     when (result) {
                         is SaveResult.Saved -> {

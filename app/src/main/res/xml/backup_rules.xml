@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <include domain="database" path="insight.db" />
+    <include domain="database" path="insight.db-wal" />
+    <include domain="database" path="insight.db-shm" />
+    <!-- Exclude everything else: model files are huge and re-downloadable. -->
+    <exclude domain="file" path="." />
+    <exclude domain="external" path="." />
+</full-backup-content>

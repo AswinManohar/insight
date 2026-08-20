@@ -71,6 +71,7 @@ fun QuickSaveSheet(capture: SharedCapture, hint: SourceEntity?, origin: String?,
     var sourceTitle by remember { mutableStateOf(hint?.title ?: capture.sourceTitle) }
     var sourceAuthor by remember { mutableStateOf(hint?.author ?: capture.sourceAuthor) }
     var editingSource by remember { mutableStateOf(false) }
+    var sourceEdited by remember { mutableStateOf(false) }
     var pastedLink by remember { mutableStateOf("") }
     var kind by remember { mutableStateOf("quote") }
     var note by remember { mutableStateOf("") }
@@ -81,7 +82,7 @@ fun QuickSaveSheet(capture: SharedCapture, hint: SourceEntity?, origin: String?,
     var duplicateOf by remember { mutableStateOf<Long?>(null) }
 
     // hint arrives async — apply once when it lands, unless the user already edited
-    LaunchedEffect(hint) { hint?.let { if (!editingSource) { sourceKind = it.kind; sourceTitle = it.title; sourceAuthor = it.author } } }
+    LaunchedEffect(hint) { hint?.let { if (!sourceEdited) { sourceKind = it.kind; sourceTitle = it.title; sourceAuthor = it.author } } }
 
     LaunchedEffect(capture.text) {
         if (capture.text.isBlank()) return@LaunchedEffect
@@ -129,13 +130,13 @@ fun QuickSaveSheet(capture: SharedCapture, hint: SourceEntity?, origin: String?,
             if (editingSource) {
                 Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                     listOf("book", "article", "tweet", "web", "app").forEach { k ->
-                        FilterChip(selected = sourceKind == k, onClick = { sourceKind = k },
+                        FilterChip(selected = sourceKind == k, onClick = { sourceKind = k; sourceEdited = true },
                             label = { Text(KIND_ICONS[k] + " " + k) })
                     }
                 }
-                OutlinedTextField(value = sourceTitle, onValueChange = { sourceTitle = it },
+                OutlinedTextField(value = sourceTitle, onValueChange = { sourceTitle = it; sourceEdited = true },
                     label = { Text("Source") }, singleLine = true, modifier = Modifier.fillMaxWidth())
-                OutlinedTextField(value = sourceAuthor, onValueChange = { sourceAuthor = it },
+                OutlinedTextField(value = sourceAuthor, onValueChange = { sourceAuthor = it; sourceEdited = true },
                     label = { Text("Author / handle") }, singleLine = true, modifier = Modifier.fillMaxWidth())
             }
             if (capture.url == null) {
@@ -194,7 +195,7 @@ fun QuickSaveSheet(capture: SharedCapture, hint: SourceEntity?, origin: String?,
                         analysis = analysis ?: Analysis(),
                         kind = kind, tags = tags.toList(), note = note,
                         sourceKind = sourceKind, sourceTitle = sourceTitle, sourceAuthor = sourceAuthor,
-                        origin = if (editingSource || hint == null) origin else null,
+                        origin = if (sourceEdited || hint == null) origin else null,
                     )
                     when (result) {
                         is SaveResult.Saved -> {

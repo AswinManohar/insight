@@ -30,6 +30,12 @@ abstract class AppDatabase : RoomDatabase() {
                     SELECT id, 'book', title, author, NULL, createdAt FROM books""")
                 db.execSQL("DROP TABLE books")
 
+                // Drop the FTS4 shadow table BEFORE swapping the clips content table: on
+                // SQLite 3.25+, ALTER TABLE ... RENAME TO re-parses the schema, and a
+                // clips_fts still declared with content=`clips` while its content table is
+                // mid-swap can crash the upgrade.
+                db.execSQL("DROP TABLE IF EXISTS clips_fts")
+
                 db.execSQL("""CREATE TABLE clips_new (
                     id INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
                     sourceId INTEGER, text TEXT NOT NULL, pageContext TEXT NOT NULL DEFAULT '',
@@ -44,7 +50,6 @@ abstract class AppDatabase : RoomDatabase() {
                 db.execSQL("CREATE INDEX index_clips_sourceId ON clips (sourceId)")
                 db.execSQL("CREATE INDEX index_clips_createdAt ON clips (createdAt)")
 
-                db.execSQL("DROP TABLE IF EXISTS clips_fts")
                 db.execSQL("""CREATE VIRTUAL TABLE clips_fts USING FTS4(
                     text, summary, tags, chapter, note, content=`clips`)""")
                 db.execSQL("INSERT INTO clips_fts(clips_fts) VALUES ('rebuild')")

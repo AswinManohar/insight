@@ -1,7 +1,6 @@
 package dev.insight.app.data
 
 import android.content.Context
-import android.graphics.Bitmap
 import android.util.Log
 import dev.insight.app.ai.Analysis
 import dev.insight.app.ai.Embedder
@@ -11,11 +10,15 @@ import dev.insight.app.ai.Prompts
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.withContext
-import java.io.File
 
-data class SearchHit(val clip: ClipWithBook, val score: Float, val semantic: Float, val keyword: Boolean)
+data class SearchHit(val clip: ClipWithSource, val score: Float, val semantic: Float, val keyword: Boolean)
 
 data class Cluster(val label: String, val clipIds: List<Long>)
+
+sealed class SaveResult {
+    data class Saved(val clipId: Long) : SaveResult()
+    data class Duplicate(val existingClipId: Long) : SaveResult()
+}
 
 /**
  * The brain: persists highlights, runs the on-device LLM for organisation, and does hybrid
@@ -27,8 +30,8 @@ class Repository(
     private val embedder: Embedder,
     private val llm: LlmEngine,
 ) {
-    val clipsWithBooks: Flow<List<ClipWithBook>> = db.clips().observeAllWithBook()
-    val books: Flow<List<BookEntity>> = db.books().observeAll()
+    val clipsWithSources: Flow<List<ClipWithSource>> = db.clips().observeAllWithSource()
+    val sources: Flow<List<SourceEntity>> = db.sources().observeAll()
 
     // ---------- analysis ----------
 
@@ -37,7 +40,7 @@ class Repository(
      * we cross-check against existing books via embeddings so repeat captures land in the same book.
      */
     suspend fun analyze(passage: String, pageContext: String): Analysis {
-        val known = db.books().all()
+        val known = db.sources().all().filter { it.kind == "book" }
         var a: Analysis? = null
         if (llm.isReady) {
             try {
@@ -55,7 +58,7 @@ class Repository(
         // Otherwise, if the passage embedding is very close to an existing book's clips, suggest it.
         if (base.title.isBlank() || base.confidence < 0.5) {
             val v = embedder.embed(passage)
-            val best = bookByEmbedding(v)
+            val best = sourceByEmbedding(v)
             if (best != null && best.second >= SIM_SAME_BOOK) {
                 return base.copy(title = best.first.title, author = best.first.author, confidence = maxOf(base.confidence, best.second.toDouble()))
             }
@@ -63,18 +66,30 @@ class Repository(
         return base
     }
 
-    private suspend fun bookByEmbedding(v: FloatArray): Pair<BookEntity, Float>? {
-        val clips = db.clips().all().filter { it.bookId != null && it.embedding != null }
+    /** Analysis for shared (non-book) text: tags + summary only, no book guessing. */
+    suspend fun analyzeShared(passage: String, sourceHintText: String): Analysis {
+        if (llm.isReady) {
+            try {
+                val raw = llm.generate(Prompts.analyzeShared(passage, sourceHintText))
+                Prompts.parseAnalysis(raw)?.let { return it.copy(title = "", author = "") }
+            } catch (t: Throwable) { Log.e(TAG, "LLM analyzeShared failed", t) }
+        }
+        return Analysis(summary = Heuristics.summary(passage), tags = Heuristics.keywordTags(passage), kind = "quote")
+    }
+
+    private suspend fun sourceByEmbedding(v: FloatArray): Pair<SourceEntity, Float>? {
+        val bookIds = db.sources().all().filter { it.kind == "book" }.map { it.id }.toSet()
+        val clips = db.clips().all().filter { it.sourceId in bookIds && it.embedding != null }
         if (clips.isEmpty()) return null
-        val byBook = clips.groupBy { it.bookId!! }
+        val bySource = clips.groupBy { it.sourceId!! }
         var best: Pair<Long, Float>? = null
-        for ((bookId, cs) in byBook) {
+        for ((sourceId, cs) in bySource) {
             val centroid = Vectors.mean(cs.map { Vectors.fromBytes(it.embedding!!) })
             val s = Vectors.cosine(centroid, v)
-            if (best == null || s > best.second) best = bookId to s
+            if (best == null || s > best.second) best = sourceId to s
         }
         val b = best ?: return null
-        return db.books().byId(b.first)?.let { it to b.second }
+        return db.sources().byId(b.first)?.let { it to b.second }
     }
 
     private fun titleMatches(a: String, b: String): Boolean {
@@ -86,53 +101,74 @@ class Repository(
     // ---------- persistence ----------
 
     suspend fun save(
-        text: String, pageContext: String, bitmap: Bitmap?, analysis: Analysis,
+        text: String, pageContext: String, analysis: Analysis,
         title: String, author: String, tags: List<String>, kind: String, note: String,
     ): Long = withContext(Dispatchers.IO) {
-        val bookId = if (title.isBlank()) null else findOrCreateBook(title.trim(), author.trim())
-        val imagePath = bitmap?.let { saveImage(it) }
+        val sourceId = if (title.isBlank()) null else findOrCreateSource(kind = "book", title.trim(), author.trim(), url = null)
         val emb = embedder.embed(text)
         val id = db.clips().insert(
             ClipEntity(
-                bookId = bookId, text = text, pageContext = pageContext,
+                sourceId = sourceId, text = text, pageContext = pageContext,
                 summary = analysis.summary, chapter = analysis.chapter,
                 kind = kind, note = note,
                 tags = Heuristics.cleanTags(tags).joinToString(","),
-                embedding = Vectors.toBytes(emb), imagePath = imagePath,
+                embedding = Vectors.toBytes(emb),
             )
         )
         id
     }
 
+    suspend fun saveShared(
+        text: String, url: String?, analysis: Analysis,
+        kind: String, tags: List<String>, note: String,
+        sourceKind: String, sourceTitle: String, sourceAuthor: String,
+        origin: String?,
+    ): SaveResult = withContext(Dispatchers.IO) {
+        val trimmed = text.trim()
+        db.clips().byExactText(trimmed)?.let { return@withContext SaveResult.Duplicate(it.id) }
+        val sourceId = if (sourceTitle.isBlank()) null
+            else findOrCreateSource(sourceKind, sourceTitle.trim(), sourceAuthor.trim(), null)
+        if (origin != null && sourceId != null) db.sourceHints().upsert(SourceHintEntity(origin, sourceId))
+        val emb = embedder.embed(trimmed)
+        val id = db.clips().insert(
+            ClipEntity(
+                sourceId = sourceId, text = trimmed, pageContext = "",
+                summary = analysis.summary, chapter = "",
+                kind = kind, note = note,
+                tags = Heuristics.cleanTags(tags).joinToString(","),
+                embedding = Vectors.toBytes(emb), url = url,
+            )
+        )
+        SaveResult.Saved(id)
+    }
+
+    suspend fun sourceHint(origin: String): SourceEntity? =
+        db.sourceHints().byOrigin(origin)?.let { db.sources().byId(it.sourceId) }
+
     suspend fun update(clip: ClipEntity, title: String, author: String) = withContext(Dispatchers.IO) {
-        val bookId = if (title.isBlank()) null else findOrCreateBook(title.trim(), author.trim())
-        db.clips().update(clip.copy(bookId = bookId))
-        db.books().deleteOrphans()
+        val sourceId = if (title.isBlank()) null else findOrCreateSource(kind = "book", title.trim(), author.trim(), url = null)
+        db.clips().update(clip.copy(sourceId = sourceId))
+        db.sources().deleteOrphans()
     }
 
     suspend fun delete(clip: ClipEntity) = withContext(Dispatchers.IO) {
         db.clips().delete(clip)
-        clip.imagePath?.let { File(it).delete() }
-        db.books().deleteOrphans()
+        db.sources().deleteOrphans()
     }
 
     suspend fun clip(id: Long) = db.clips().byId(id)
-    suspend fun book(id: Long) = db.books().byId(id)
+    suspend fun book(id: Long) = db.sources().byId(id)
 
-    private suspend fun findOrCreateBook(title: String, author: String): Long {
-        val existing = db.books().all().firstOrNull { titleMatches(it.title, title) }
+    private suspend fun findOrCreateSource(kind: String, title: String, author: String, url: String?): Long {
+        val existing = db.sources().all().firstOrNull {
+            it.kind == kind && (titleMatches(it.title, title) ||
+                (kind != "book" && author.isNotBlank() && it.author.equals(author, ignoreCase = true)))
+        }
         if (existing != null) {
-            if (existing.author.isBlank() && author.isNotBlank()) db.books().update(existing.copy(author = author))
+            if (existing.author.isBlank() && author.isNotBlank()) db.sources().update(existing.copy(author = author))
             return existing.id
         }
-        return db.books().insert(BookEntity(title = title, author = author))
-    }
-
-    private fun saveImage(bmp: Bitmap): String {
-        val dir = File(context.filesDir, "pages").apply { mkdirs() }
-        val f = File(dir, "page_${System.currentTimeMillis()}.jpg")
-        f.outputStream().use { bmp.compress(Bitmap.CompressFormat.JPEG, 82, it) }
-        return f.absolutePath
+        return db.sources().insert(SourceEntity(kind = kind, title = title, author = author, url = url))
     }
 
     // ---------- retrieval ----------
@@ -141,7 +177,7 @@ class Repository(
      * Hybrid search: cosine similarity over embeddings blended with FTS keyword hits and tag
      * matches. Semantic recall ("stoic advice on anger") + keyword precision ("Marcus").
      */
-    suspend fun search(query: String, all: List<ClipWithBook>): List<SearchHit> = withContext(Dispatchers.Default) {
+    suspend fun search(query: String, all: List<ClipWithSource>): List<SearchHit> = withContext(Dispatchers.Default) {
         val q = query.trim()
         if (q.isEmpty()) return@withContext emptyList()
         val qv = embedder.embed(q)
@@ -152,7 +188,7 @@ class Repository(
             val sem = c.embedding?.let { Vectors.cosine(qv, Vectors.fromBytes(it)) } ?: 0f
             val kw = c.id in ftsIds
             val tag = c.tagList.any { it.contains(ql) || ql.contains(it) }
-            val book = (cwb.bookTitle?.lowercase()?.contains(ql) == true) || (cwb.bookAuthor?.lowercase()?.contains(ql) == true)
+            val book = (cwb.sourceTitle?.lowercase()?.contains(ql) == true) || (cwb.sourceAuthor?.lowercase()?.contains(ql) == true)
             val rel = relevance(sem)
             val score = rel + (if (kw) 0.5f else 0f) + (if (tag) 0.4f else 0f) + (if (book) 0.6f else 0f)
             if (score < 0.3f) null else SearchHit(cwb, score, rel, kw)
@@ -164,7 +200,7 @@ class Repository(
             .joinToString(" ") { it.replace("\"", "") + "*" }
 
     /** Nearest neighbours of a clip (for "related" and dedupe). */
-    suspend fun related(clipId: Long, all: List<ClipWithBook>, k: Int = 5): List<Pair<ClipWithBook, Float>> = withContext(Dispatchers.Default) {
+    suspend fun related(clipId: Long, all: List<ClipWithSource>, k: Int = 5): List<Pair<ClipWithSource, Float>> = withContext(Dispatchers.Default) {
         val me = all.firstOrNull { it.clip.id == clipId }?.clip?.embedding ?: return@withContext emptyList()
         val mv = Vectors.fromBytes(me)
         all.filter { it.clip.id != clipId && it.clip.embedding != null }
@@ -175,7 +211,7 @@ class Repository(
     }
 
     /** Self-organising themes: cluster all clip embeddings, label each cluster by dominant tags. */
-    suspend fun clusters(all: List<ClipWithBook>): List<Cluster> = withContext(Dispatchers.Default) {
+    suspend fun clusters(all: List<ClipWithSource>): List<Cluster> = withContext(Dispatchers.Default) {
         val items = all.filter { it.clip.embedding != null }.map { it.clip.id to Vectors.fromBytes(it.clip.embedding!!) }
         if (items.size < 2) return@withContext emptyList()
         val byId = all.associateBy { it.clip.id }
@@ -189,14 +225,14 @@ class Repository(
     }
 
     /** RAG over the library: retrieve top passages by embedding, let the LLM answer with citations. */
-    suspend fun ask(question: String, all: List<ClipWithBook>): Pair<String, List<ClipWithBook>> {
+    suspend fun ask(question: String, all: List<ClipWithSource>): Pair<String, List<ClipWithSource>> {
         val hits = search(question, all).take(6)
         if (hits.isEmpty()) return "No saved highlights are relevant to that yet." to emptyList()
         if (!llm.isReady) {
             return "Install an on-device model in Settings to get AI answers. Here are the most relevant highlights:" to hits.map { it.clip }
         }
         val ctx = hits.map { h ->
-            val meta = listOfNotNull(h.clip.bookTitle, h.clip.bookAuthor?.takeIf { it.isNotBlank() }).joinToString(", ").ifBlank { "unknown book" }
+            val meta = listOfNotNull(h.clip.sourceTitle, h.clip.sourceAuthor?.takeIf { it.isNotBlank() }).joinToString(", ").ifBlank { "unknown book" }
             meta to h.clip.clip.text.take(600)
         }
         val answer = try { llm.generate(Prompts.ask(question, ctx), temperature = 0.3f).trim() } catch (t: Throwable) { "AI error: ${t.message}" }

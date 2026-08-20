@@ -38,12 +38,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.unit.dp
-import coil.compose.AsyncImage
 import dev.insight.app.InsightApp
 import dev.insight.app.data.ClipEntity
-import dev.insight.app.data.ClipWithBook
+import dev.insight.app.data.ClipWithSource
 import kotlinx.coroutines.launch
-import java.io.File
 import java.text.DateFormat
 import java.util.Date
 
@@ -53,9 +51,9 @@ fun ClipDetailScreen(clipId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Uni
     val ctx = LocalContext.current
     val app = InsightApp.from(ctx)
     val scope = rememberCoroutineScope()
-    val all by app.repo.clipsWithBooks.collectAsState(initial = emptyList())
+    val all by app.repo.clipsWithSources.collectAsState(initial = emptyList())
     val cwb = all.firstOrNull { it.clip.id == clipId }
-    var related by remember { mutableStateOf<List<Pair<ClipWithBook, Float>>>(emptyList()) }
+    var related by remember { mutableStateOf<List<Pair<ClipWithSource, Float>>>(emptyList()) }
     var confirmDelete by remember { mutableStateOf(false) }
     var editing by remember { mutableStateOf(false) }
 
@@ -68,7 +66,7 @@ fun ClipDetailScreen(clipId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Uni
             actions = {
                 IconButton(onClick = {
                     val c = cwb ?: return@IconButton
-                    val body = "“${c.clip.text}”" + (c.bookTitle?.let { "\n— $it" + (c.bookAuthor?.takeIf { a -> a.isNotBlank() }?.let { a -> ", $a" } ?: "") } ?: "")
+                    val body = "“${c.clip.text}”" + (c.sourceTitle?.let { "\n— $it" + (c.sourceAuthor?.takeIf { a -> a.isNotBlank() }?.let { a -> ", $a" } ?: "") } ?: "")
                     ctx.startActivity(android.content.Intent.createChooser(android.content.Intent(android.content.Intent.ACTION_SEND).apply {
                         type = "text/plain"; putExtra(android.content.Intent.EXTRA_TEXT, body)
                     }, "Share highlight"))
@@ -83,8 +81,8 @@ fun ClipDetailScreen(clipId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Uni
             Spacer(Modifier.height(10.dp))
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
-                    Text(c.bookTitle ?: "Unknown book", style = MaterialTheme.typography.titleMedium)
-                    val meta = listOfNotNull(c.bookAuthor?.takeIf { it.isNotBlank() }, c.clip.chapter.takeIf { it.isNotBlank() }).joinToString(" · ")
+                    Text(c.sourceTitle ?: "Unknown book", style = MaterialTheme.typography.titleMedium)
+                    val meta = listOfNotNull(c.sourceAuthor?.takeIf { it.isNotBlank() }, c.clip.chapter.takeIf { it.isNotBlank() }).joinToString(" · ")
                     if (meta.isNotBlank()) Text(meta, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
                 TextButton(onClick = { editing = true }) { Text("Edit book") }
@@ -105,14 +103,6 @@ fun ClipDetailScreen(clipId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Uni
             Spacer(Modifier.height(6.dp))
             Text(DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.SHORT).format(Date(c.clip.createdAt)), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
 
-            c.clip.imagePath?.let { path ->
-                if (File(path).exists()) {
-                    Spacer(Modifier.height(16.dp))
-                    Text("Page", style = MaterialTheme.typography.labelLarge)
-                    AsyncImage(model = File(path), contentDescription = "Captured page", modifier = Modifier.fillMaxWidth().padding(top = 6.dp))
-                }
-            }
-
             if (related.isNotEmpty()) {
                 Spacer(Modifier.height(20.dp))
                 Text("Related highlights", style = MaterialTheme.typography.titleSmall)
@@ -130,7 +120,7 @@ fun ClipDetailScreen(clipId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Uni
             confirmButton = { TextButton(onClick = { scope.launch { app.repo.delete(c.clip); onBack() } }) { Text("Delete") } },
             dismissButton = { TextButton(onClick = { confirmDelete = false }) { Text("Cancel") } },
         )
-        if (editing) EditBookDialog(c.clip, c.bookTitle.orEmpty(), c.bookAuthor.orEmpty(), onDismiss = { editing = false }) { t, a ->
+        if (editing) EditBookDialog(c.clip, c.sourceTitle.orEmpty(), c.sourceAuthor.orEmpty(), onDismiss = { editing = false }) { t, a ->
             scope.launch { app.repo.update(c.clip, t, a); editing = false }
         }
     }

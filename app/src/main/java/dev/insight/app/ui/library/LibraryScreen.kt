@@ -64,7 +64,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import dev.insight.app.InsightApp
 import dev.insight.app.ai.LlmState
-import dev.insight.app.data.ClipWithBook
+import dev.insight.app.data.ClipWithSource
 import dev.insight.app.data.Cluster
 import dev.insight.app.data.SearchHit
 import kotlinx.coroutines.delay
@@ -77,13 +77,13 @@ private enum class View { RECENT, BOOKS, THEMES }
 fun LibraryScreen(onCapture: () -> Unit, onOpenClip: (Long) -> Unit, onOpenModels: () -> Unit) {
     val app = InsightApp.from(LocalContext.current)
     val scope = rememberCoroutineScope()
-    val clips by app.repo.clipsWithBooks.collectAsState(initial = emptyList())
+    val clips by app.repo.clipsWithSources.collectAsState(initial = emptyList())
     val llmState by app.llm.state.collectAsState()
 
     var query by remember { mutableStateOf("") }
     var askMode by remember { mutableStateOf(false) }
     var hits by remember { mutableStateOf<List<SearchHit>>(emptyList()) }
-    var answer by remember { mutableStateOf<Pair<String, List<ClipWithBook>>?>(null) }
+    var answer by remember { mutableStateOf<Pair<String, List<ClipWithSource>>?>(null) }
     var searching by remember { mutableStateOf(false) }
     var view by remember { mutableStateOf(View.RECENT) }
     var tagFilter by remember { mutableStateOf<String?>(null) }
@@ -188,12 +188,12 @@ fun LibraryScreen(onCapture: () -> Unit, onOpenClip: (Long) -> Unit, onOpenModel
                 when (view) {
                     View.RECENT -> items(visible, key = { it.clip.id }) { ClipCard(it, onClick = { onOpenClip(it.clip.id) }) }
                     View.BOOKS -> {
-                        val groups = visible.groupBy { it.bookTitle ?: "" }.entries.sortedWith(compareBy({ it.key.isEmpty() }, { it.key }))
+                        val groups = visible.groupBy { it.sourceTitle ?: "" }.entries.sortedWith(compareBy({ it.key.isEmpty() }, { it.key }))
                         groups.forEach { (title, list) ->
                             item(key = "book:$title") {
                                 ExpandableGroup(
                                     title = title.ifBlank { "Unknown book" },
-                                    subtitle = list.firstOrNull()?.bookAuthor?.takeIf { it.isNotBlank() },
+                                    subtitle = list.firstOrNull()?.sourceAuthor?.takeIf { it.isNotBlank() },
                                     count = list.size,
                                     items = list, onOpenClip = onOpenClip,
                                 )
@@ -216,7 +216,7 @@ fun LibraryScreen(onCapture: () -> Unit, onOpenClip: (Long) -> Unit, onOpenModel
 }
 
 @Composable
-private fun ExpandableGroup(title: String, subtitle: String?, count: Int, items: List<ClipWithBook>, onOpenClip: (Long) -> Unit, startExpanded: Boolean = false) {
+private fun ExpandableGroup(title: String, subtitle: String?, count: Int, items: List<ClipWithSource>, onOpenClip: (Long) -> Unit, startExpanded: Boolean = false) {
     var expanded by remember { mutableStateOf(startExpanded) }
     Column(Modifier.animateContentSize()) {
         Row(
@@ -235,7 +235,7 @@ private fun ExpandableGroup(title: String, subtitle: String?, count: Int, items:
 }
 
 @Composable
-fun ClipCard(c: ClipWithBook, onClick: () -> Unit, badge: String? = null) {
+fun ClipCard(c: ClipWithSource, onClick: () -> Unit, badge: String? = null) {
     Card(
         Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 6.dp).clickable(onClick = onClick),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
@@ -245,7 +245,7 @@ fun ClipCard(c: ClipWithBook, onClick: () -> Unit, badge: String? = null) {
                 KindBadge(c.clip.kind)
                 Spacer(Modifier.width(8.dp))
                 Text(
-                    listOfNotNull(c.bookTitle, c.bookAuthor?.takeIf { it.isNotBlank() }).joinToString(" · ").ifBlank { "Unknown book" },
+                    listOfNotNull(c.sourceTitle, c.sourceAuthor?.takeIf { it.isNotBlank() }).joinToString(" · ").ifBlank { "Unknown book" },
                     style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
                     maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f),
                 )

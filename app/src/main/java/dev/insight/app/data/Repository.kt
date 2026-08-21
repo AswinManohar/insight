@@ -66,6 +66,8 @@ class Repository(
 
     suspend fun renameFolder(id: Long, name: String): Boolean = withContext(Dispatchers.IO) {
         val normalized = normalizeFolderName(name) ?: return@withContext false
+        val existing = db.folders().byNameNoCase(normalized)
+        if (existing != null && existing.id != id) return@withContext false
         db.folders().rename(id, normalized)
         true
     }

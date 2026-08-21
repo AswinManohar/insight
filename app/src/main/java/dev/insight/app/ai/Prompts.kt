@@ -64,6 +64,15 @@ JSON:
 """.trimIndent()
     }
 
+    fun analyzeShared(passage: String, sourceHint: String): String = """
+You organise a reader's saved highlights. The passage below was shared from: $sourceHint.
+Return ONLY strict JSON: {"summary": "...", "tags": ["...","..."], "kind": "quote|insight|idea"}
+Rules: summary <= 20 words; 2-5 lowercase single-word tags; kind is "quote" for verbatim prose,
+"insight" for an explanatory point, "idea" for something actionable.
+PASSAGE:
+${passage.take(1500)}
+""".trimIndent()
+
     fun ask(question: String, contexts: List<Pair<String, String>>): String {
         val ctx = contexts.mapIndexed { i, (meta, text) -> "[${i + 1}] ($meta)\n$text" }.joinToString("\n\n")
         return """

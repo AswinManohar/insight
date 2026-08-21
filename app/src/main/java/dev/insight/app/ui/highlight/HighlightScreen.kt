@@ -117,7 +117,7 @@ fun HighlightScreen(onBack: () -> Unit, onSaved: () -> Unit) {
 
     if (showSave) {
         SaveSheet(
-            text = selectedText, pageContext = page.fullText, bitmap = bitmap,
+            text = selectedText, pageContext = page.fullText,
             onDismiss = { showSave = false },
             onSaved = { CaptureStore.clear(); onSaved() },
         )

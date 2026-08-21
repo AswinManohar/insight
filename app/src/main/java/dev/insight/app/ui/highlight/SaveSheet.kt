@@ -1,6 +1,5 @@
 package dev.insight.app.ui.highlight
 
-import android.graphics.Bitmap
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
@@ -56,7 +55,7 @@ val KINDS = listOf("quote", "insight", "idea")
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
-fun SaveSheet(text: String, pageContext: String, bitmap: Bitmap?, onDismiss: () -> Unit, onSaved: () -> Unit) {
+fun SaveSheet(text: String, pageContext: String, onDismiss: () -> Unit, onSaved: () -> Unit) {
     val ctx = LocalContext.current
     val app = InsightApp.from(ctx)
     val scope = rememberCoroutineScope()
@@ -157,7 +156,7 @@ fun SaveSheet(text: String, pageContext: String, bitmap: Bitmap?, onDismiss: () 
                     saving = true
                     scope.launch {
                         val a = analysis ?: Analysis()
-                        app.repo.save(text, pageContext, bitmap, a, title, author, tags.toList(), kind, note)
+                        app.repo.save(text, pageContext, a, title, author, tags.toList(), kind, note)
                         onSaved()
                     }
                 },

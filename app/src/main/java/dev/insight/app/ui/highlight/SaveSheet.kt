@@ -49,6 +49,7 @@ import androidx.compose.ui.unit.dp
 import dev.insight.app.InsightApp
 import dev.insight.app.ai.Analysis
 import dev.insight.app.ai.LlmState
+import dev.insight.app.ui.common.FolderChipRow
 import kotlinx.coroutines.launch
 
 val KINDS = listOf("quote", "insight", "idea")
@@ -71,6 +72,8 @@ fun SaveSheet(text: String, pageContext: String, onDismiss: () -> Unit, onSaved:
     var newTag by remember { mutableStateOf("") }
     var saving by remember { mutableStateOf(false) }
     val llmState by app.llm.state.collectAsState()
+    val folders by app.repo.folders.collectAsState(initial = emptyList())
+    var selectedFolders by remember { mutableStateOf(setOf<Long>()) }
 
     LaunchedEffect(text) {
         analyzing = true
@@ -112,6 +115,14 @@ fun SaveSheet(text: String, pageContext: String, onDismiss: () -> Unit, onSaved:
                     FilterChip(selected = kind == k, onClick = { kind = k }, label = { Text(k.replaceFirstChar { it.uppercase() }) })
                 }
             }
+            Spacer(Modifier.height(8.dp))
+
+            FolderChipRow(
+                folders = folders,
+                selected = selectedFolders,
+                onToggle = { id -> selectedFolders = if (id in selectedFolders) selectedFolders - id else selectedFolders + id },
+                onCreate = { name -> app.repo.createFolder(name) },
+            )
             Spacer(Modifier.height(8.dp))
 
             OutlinedTextField(
@@ -156,7 +167,8 @@ fun SaveSheet(text: String, pageContext: String, onDismiss: () -> Unit, onSaved:
                     saving = true
                     scope.launch {
                         val a = analysis ?: Analysis()
-                        app.repo.save(text, pageContext, a, title, author, tags.toList(), kind, note)
+                        val id = app.repo.save(text, pageContext, a, title, author, tags.toList(), kind, note)
+                        selectedFolders.forEach { app.repo.addToFolder(id, it) }
                         onSaved()
                     }
                 },

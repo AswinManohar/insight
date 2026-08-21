@@ -34,6 +34,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
@@ -50,6 +51,7 @@ import dev.insight.app.ai.Analysis
 import dev.insight.app.data.SaveResult
 import dev.insight.app.data.SourceEntity
 import dev.insight.app.share.SharedCapture
+import dev.insight.app.ui.common.FolderChipRow
 import dev.insight.app.ui.highlight.KINDS
 import kotlinx.coroutines.launch
 
@@ -80,6 +82,8 @@ fun QuickSaveSheet(capture: SharedCapture, hint: SourceEntity?, origin: String?,
     var analysis by remember { mutableStateOf<Analysis?>(null) }
     var saving by remember { mutableStateOf(false) }
     var duplicateOf by remember { mutableStateOf<Long?>(null) }
+    val folders by app.repo.folders.collectAsState(initial = emptyList())
+    var selectedFolders by remember { mutableStateOf(setOf<Long>()) }
 
     // hint arrives async — apply once when it lands, unless the user already edited
     LaunchedEffect(hint) { hint?.let { if (!sourceEdited) { sourceKind = it.kind; sourceTitle = it.title; sourceAuthor = it.author } } }
@@ -151,6 +155,14 @@ fun QuickSaveSheet(capture: SharedCapture, hint: SourceEntity?, origin: String?,
             }
             Spacer(Modifier.height(8.dp))
 
+            FolderChipRow(
+                folders = folders,
+                selected = selectedFolders,
+                onToggle = { id -> selectedFolders = if (id in selectedFolders) selectedFolders - id else selectedFolders + id },
+                onCreate = { name -> app.repo.createFolder(name) },
+            )
+            Spacer(Modifier.height(8.dp))
+
             Text("Tags", style = MaterialTheme.typography.labelLarge)
             FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 tags.forEach { t ->
@@ -199,6 +211,7 @@ fun QuickSaveSheet(capture: SharedCapture, hint: SourceEntity?, origin: String?,
                     )
                     when (result) {
                         is SaveResult.Saved -> {
+                            selectedFolders.forEach { app.repo.addToFolder(result.clipId, it) }
                             Toast.makeText(ctx, "Saved to Insight", Toast.LENGTH_SHORT).show(); onDone()
                         }
                         is SaveResult.Duplicate -> { duplicateOf = result.existingClipId; saving = false }

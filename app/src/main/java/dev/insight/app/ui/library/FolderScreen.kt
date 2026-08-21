@@ -66,8 +66,10 @@ fun FolderScreen(folderId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Unit)
     val app = InsightApp.from(LocalContext.current)
     val scope = rememberCoroutineScope()
 
-    val allFolders by app.repo.folders.collectAsState(initial = emptyList())
+    val allFoldersOrNull by app.repo.folders.collectAsState(initial = null)
+    val allFolders = allFoldersOrNull ?: emptyList()
     val folderWithCount = allFolders.firstOrNull { it.folder.id == folderId }
+    var leaving by remember { mutableStateOf(false) }
     val clipIds by app.repo.folderClipIds(folderId).collectAsState(initial = emptyList())
     val allClips by app.repo.clipsWithSources.collectAsState(initial = emptyList())
 
@@ -98,9 +100,15 @@ fun FolderScreen(folderId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Unit)
         searching = false
     }
 
-    // Folder was deleted elsewhere: bail out once the flow confirms it's gone.
-    LaunchedEffect(allFolders) {
-        if (allFolders.isNotEmpty() && folderWithCount == null) onBack()
+    // Single exit path: only once the folder list has loaded at least once (non-null) and
+    // no longer contains this id — covers both "deleted here" and "deleted elsewhere".
+    // `leaving` guards against firing twice (e.g. two emissions in quick succession).
+    LaunchedEffect(allFoldersOrNull) {
+        val loaded = allFoldersOrNull
+        if (!leaving && loaded != null && loaded.none { it.folder.id == folderId }) {
+            leaving = true
+            onBack()
+        }
     }
 
     if (folderWithCount == null) return
@@ -220,7 +228,9 @@ fun FolderScreen(folderId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Unit)
             confirmButton = {
                 TextButton(onClick = {
                     showDeleteDialog = false
-                    scope.launch { app.repo.deleteFolder(folderId); onBack() }
+                    // Don't call onBack() here: the allFoldersOrNull watcher above is the
+                    // single exit path once repo.folders confirms this id is gone.
+                    scope.launch { app.repo.deleteFolder(folderId) }
                 }) { Text("Delete") }
             },
             dismissButton = { TextButton(onClick = { showDeleteDialog = false }) { Text("Cancel") } },

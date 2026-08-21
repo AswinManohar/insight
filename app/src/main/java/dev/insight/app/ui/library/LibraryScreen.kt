@@ -66,20 +66,23 @@ import dev.insight.app.InsightApp
 import dev.insight.app.ai.LlmState
 import dev.insight.app.data.ClipWithSource
 import dev.insight.app.data.Cluster
+import dev.insight.app.data.FolderWithCount
 import dev.insight.app.data.SearchHit
 import dev.insight.app.ui.share.KIND_ICONS
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
-private enum class View { RECENT, BOOKS, THEMES }
+private enum class View { RECENT, BOOKS, THEMES, FOLDERS }
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
-fun LibraryScreen(onCapture: () -> Unit, onOpenClip: (Long) -> Unit, onOpenModels: () -> Unit) {
+fun LibraryScreen(onCapture: () -> Unit, onOpenClip: (Long) -> Unit, onOpenModels: () -> Unit, onOpenFolder: (Long) -> Unit) {
     val app = InsightApp.from(LocalContext.current)
     val scope = rememberCoroutineScope()
     val clips by app.repo.clipsWithSources.collectAsState(initial = emptyList())
+    val folders by app.repo.folders.collectAsState(initial = emptyList())
     val llmState by app.llm.state.collectAsState()
+    var showNewFolderDialog by remember { mutableStateOf(false) }
 
     var query by remember { mutableStateOf("") }
     var askMode by remember { mutableStateOf(false) }
@@ -224,14 +227,56 @@ fun LibraryScreen(onCapture: () -> Unit, onOpenClip: (Long) -> Unit, onOpenModel
                             }
                         }
                     }
+                    View.FOLDERS -> {
+                        item {
+                            FolderGrid(
+                                folders = folders,
+                                onOpenFolder = onOpenFolder,
+                                onNewFolder = { showNewFolderDialog = true },
+                            )
+                        }
+                    }
                 }
+            }
+        }
+
+        if (showNewFolderDialog) {
+            NewFolderDialog(
+                title = "New folder",
+                onDismiss = { showNewFolderDialog = false },
+                onConfirm = { name ->
+                    val existing = folders.any { it.folder.name.equals(name.trim(), ignoreCase = true) }
+                    val id = app.repo.createFolder(name)
+                    id != null && !existing
+                },
+            )
+        }
+    }
+}
+
+/** 2-column grid: ghost "+ new folder" tile first, then folders most-recently-used first. */
+@Composable
+internal fun FolderGrid(folders: List<FolderWithCount>, onOpenFolder: (Long) -> Unit, onNewFolder: () -> Unit) {
+    val cells: List<@Composable () -> Unit> = buildList {
+        add { GhostFolderTile(onClick = onNewFolder, modifier = Modifier.fillMaxWidth()) }
+        folders.forEach { f ->
+            add { FolderTile(name = f.folder.name, count = f.count, onClick = { onOpenFolder(f.folder.id) }, modifier = Modifier.fillMaxWidth()) }
+        }
+    }
+    Column(Modifier.fillMaxWidth()) {
+        cells.chunked(2).forEach { pair ->
+            Row(Modifier.fillMaxWidth()) {
+                pair.forEach { cell ->
+                    Box(Modifier.weight(1f)) { cell() }
+                }
+                if (pair.size == 1) Spacer(Modifier.weight(1f))
             }
         }
     }
 }
 
 @Composable
-private fun ExpandableGroup(title: String, subtitle: String?, count: Int, items: List<ClipWithSource>, onOpenClip: (Long) -> Unit, startExpanded: Boolean = false) {
+internal fun ExpandableGroup(title: String, subtitle: String?, count: Int, items: List<ClipWithSource>, onOpenClip: (Long) -> Unit, startExpanded: Boolean = false) {
     var expanded by remember { mutableStateOf(startExpanded) }
     Column(Modifier.animateContentSize()) {
         Row(

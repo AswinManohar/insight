@@ -69,6 +69,7 @@ private fun AppNav(openClipId: Long = -1L) {
                 clipId = entry.arguments!!.getLong("id"),
                 onBack = { nav.popBackStack() },
                 onOpenClip = { nav.navigate(Routes.clip(it)) },
+                onOpenFolder = { nav.navigate(Routes.folder(it)) },
             )
         }
         composable(Routes.MODELS) { ModelsScreen(onBack = { nav.popBackStack() }) }

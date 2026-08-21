@@ -17,6 +17,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowBack
 import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.AlertDialog
@@ -26,6 +27,7 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.ExtendedFloatingActionButton
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -83,6 +85,7 @@ fun FolderScreen(folderId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Unit)
     var showRenameDialog by remember { mutableStateOf(false) }
     var showDeleteDialog by remember { mutableStateOf(false) }
     var removeCandidate by remember { mutableStateOf<Long?>(null) }
+    var showAddClips by remember { mutableStateOf(false) }
 
     var query by remember { mutableStateOf("") }
     var askMode by remember { mutableStateOf(false) }
@@ -128,6 +131,9 @@ fun FolderScreen(folderId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Unit)
                     }
                 },
             )
+        },
+        floatingActionButton = {
+            ExtendedFloatingActionButton(onClick = { showAddClips = true }, icon = { Icon(Icons.Default.Add, null) }, text = { Text("Add clips") })
         },
     ) { pad ->
         LazyColumn(Modifier.fillMaxSize().padding(pad), contentPadding = PaddingValues(bottom = 24.dp)) {
@@ -235,6 +241,10 @@ fun FolderScreen(folderId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Unit)
             },
             dismissButton = { TextButton(onClick = { showDeleteDialog = false }) { Text("Cancel") } },
         )
+    }
+
+    if (showAddClips) {
+        AddClipsSheet(folderId = folderId, onDismiss = { showAddClips = false })
     }
 
     removeCandidate?.let { clipId ->

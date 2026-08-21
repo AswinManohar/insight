@@ -1,6 +1,10 @@
 package dev.insight.app.ui.library
 
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -12,6 +16,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.filled.CreateNewFolder
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Share
 import androidx.compose.material3.AlertDialog
@@ -46,9 +51,9 @@ import kotlinx.coroutines.launch
 import java.text.DateFormat
 import java.util.Date
 
-@OptIn(ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
-fun ClipDetailScreen(clipId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Unit) {
+fun ClipDetailScreen(clipId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Unit, onOpenFolder: (Long) -> Unit) {
     val ctx = LocalContext.current
     val app = InsightApp.from(ctx)
     val scope = rememberCoroutineScope()
@@ -57,6 +62,12 @@ fun ClipDetailScreen(clipId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Uni
     var related by remember { mutableStateOf<List<Pair<ClipWithSource, Float>>>(emptyList()) }
     var confirmDelete by remember { mutableStateOf(false) }
     var editing by remember { mutableStateOf(false) }
+    var showFolderPicker by remember { mutableStateOf(false) }
+    val folders by app.repo.folders.collectAsState(initial = emptyList())
+    val memberFolderIds by app.repo.folderIdsForClip(clipId).collectAsState(initial = emptyList())
+    val memberFolders = remember(folders, memberFolderIds) {
+        folders.filter { it.folder.id in memberFolderIds }
+    }
 
     LaunchedEffect(all, clipId) { related = app.repo.related(clipId, all) }
 
@@ -72,6 +83,7 @@ fun ClipDetailScreen(clipId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Uni
                         type = "text/plain"; putExtra(android.content.Intent.EXTRA_TEXT, body)
                     }, "Share highlight"))
                 }) { Icon(Icons.Default.Share, "Share") }
+                IconButton(onClick = { showFolderPicker = true }) { Icon(Icons.Default.CreateNewFolder, "Add to folder") }
                 IconButton(onClick = { confirmDelete = true }) { Icon(Icons.Default.Delete, "Delete") }
             },
         )
@@ -93,6 +105,21 @@ fun ClipDetailScreen(clipId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Uni
                     if (meta.isNotBlank()) Text(meta, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
                 TextButton(onClick = { editing = true }) { Text("Edit source") }
+            }
+            if (memberFolders.isNotEmpty()) {
+                Spacer(Modifier.height(8.dp))
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    memberFolders.forEach { f ->
+                        Row(
+                            Modifier.clickable { onOpenFolder(f.folder.id) },
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            FolderGlyph(size = 14.dp)
+                            Spacer(Modifier.width(4.dp))
+                            Text(f.folder.name.lowercase(), style = MaterialTheme.typography.labelMedium)
+                        }
+                    }
+                }
             }
             c.clip.url?.let { url ->
                 Spacer(Modifier.height(8.dp))
@@ -136,6 +163,7 @@ fun ClipDetailScreen(clipId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Uni
         if (editing) EditSourceDialog(c.clip, c.sourceTitle.orEmpty(), c.sourceAuthor.orEmpty(), onDismiss = { editing = false }) { t, a ->
             scope.launch { app.repo.update(c.clip, t, a); editing = false }
         }
+        if (showFolderPicker) FolderPickerDialog(clipId = clipId, onDismiss = { showFolderPicker = false })
     }
 }
 

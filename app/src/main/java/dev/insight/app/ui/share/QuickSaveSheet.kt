@@ -4,7 +4,6 @@ import android.widget.Toast
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -15,17 +14,10 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.text.KeyboardActions
-import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Close
-import androidx.compose.material3.AssistChip
 import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
-import androidx.compose.material3.Icon
-import androidx.compose.material3.InputChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedTextField
@@ -44,7 +36,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.unit.dp
 import dev.insight.app.InsightApp
 import dev.insight.app.ai.Analysis
@@ -52,6 +43,7 @@ import dev.insight.app.data.SaveResult
 import dev.insight.app.data.SourceEntity
 import dev.insight.app.share.SharedCapture
 import dev.insight.app.ui.common.FolderChipRow
+import dev.insight.app.ui.common.TagsEditor
 import dev.insight.app.ui.highlight.KINDS
 import kotlinx.coroutines.launch
 
@@ -78,11 +70,11 @@ fun QuickSaveSheet(capture: SharedCapture, hint: SourceEntity?, origin: String?,
     var kind by remember { mutableStateOf("quote") }
     var note by remember { mutableStateOf("") }
     val tags = remember { mutableStateListOf<String>() }
-    var newTag by remember { mutableStateOf("") }
     var analysis by remember { mutableStateOf<Analysis?>(null) }
     var saving by remember { mutableStateOf(false) }
     var duplicateOf by remember { mutableStateOf<Long?>(null) }
     val folders by app.repo.folders.collectAsState(initial = emptyList())
+    val existingTags by app.repo.allTags.collectAsState(initial = emptyList())
     var selectedFolders by remember { mutableStateOf(setOf<Long>()) }
 
     // hint arrives async — apply once when it lands, unless the user already edited
@@ -163,26 +155,7 @@ fun QuickSaveSheet(capture: SharedCapture, hint: SourceEntity?, origin: String?,
             )
             Spacer(Modifier.height(8.dp))
 
-            Text("Tags", style = MaterialTheme.typography.labelLarge)
-            FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                tags.forEach { t ->
-                    InputChip(selected = true, onClick = { tags.remove(t) }, label = { Text(t) },
-                        trailingIcon = { Icon(Icons.Default.Close, "remove", Modifier.size(16.dp)) })
-                }
-                AssistChip(onClick = {}, label = {
-                    androidx.compose.foundation.text.BasicTextField(
-                        value = newTag, onValueChange = { newTag = it },
-                        singleLine = true,
-                        keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done),
-                        keyboardActions = KeyboardActions(onDone = {
-                            val t = newTag.trim().lowercase(); if (t.isNotEmpty() && t !in tags) tags.add(t); newTag = ""
-                        }),
-                        textStyle = MaterialTheme.typography.labelLarge.copy(color = MaterialTheme.colorScheme.onSurface),
-                        decorationBox = { inner -> if (newTag.isEmpty()) Text("+ add tag", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant); inner() },
-                        modifier = Modifier.width(90.dp),
-                    )
-                })
-            }
+            TagsEditor(tags, existingTags)
             Spacer(Modifier.height(8.dp))
             OutlinedTextField(
                 value = note, onValueChange = { note = it }, label = { Text("Your note (why it matters)") },

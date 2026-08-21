@@ -9,6 +9,7 @@ import dev.insight.app.ai.LlmEngine
 import dev.insight.app.ai.Prompts
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
 
@@ -54,7 +55,7 @@ class Repository(
     val clipsWithSources: Flow<List<ClipWithSource>> = db.clips().observeAllWithSource()
     val sources: Flow<List<SourceEntity>> = db.sources().observeAll()
     val folders: Flow<List<FolderWithCount>> = db.folders().observeAllWithCounts()
-    val allTags: Flow<List<Pair<String, Int>>> = clipsWithSources.map { tagFrequencies(it.map { c -> c.clip.tags }) }
+    val allTags: Flow<List<Pair<String, Int>>> = clipsWithSources.map { tagFrequencies(it.map { c -> c.clip.tags }) }.flowOn(Dispatchers.Default)
 
     // ---------- folders ----------
 

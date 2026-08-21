@@ -1,7 +1,5 @@
 package dev.insight.app.ui.library
 
-import androidx.compose.foundation.ExperimentalFoundationApi
-import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -14,7 +12,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Add
@@ -62,7 +60,7 @@ import kotlinx.coroutines.launch
 
 private enum class SortMode { NEWEST, BY_SOURCE }
 
-@OptIn(ExperimentalMaterial3Api::class, ExperimentalFoundationApi::class)
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun FolderScreen(folderId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Unit) {
     val app = InsightApp.from(LocalContext.current)
@@ -122,7 +120,7 @@ fun FolderScreen(folderId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Unit)
         topBar = {
             TopAppBar(
                 title = { Text(name.lowercase()) },
-                navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.Default.ArrowBack, "Back") } },
+                navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Back") } },
                 actions = {
                     IconButton(onClick = { menuOpen = true }) { Icon(Icons.Default.MoreVert, "More") }
                     DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {
@@ -263,15 +261,7 @@ fun FolderScreen(folderId: Long, onBack: () -> Unit, onOpenClip: (Long) -> Unit)
     }
 }
 
-@OptIn(ExperimentalFoundationApi::class)
 @Composable
 private fun ClipRow(c: ClipWithSource, onOpenClip: (Long) -> Unit, badge: String? = null, onLongPress: () -> Unit) {
-    Box(
-        Modifier.fillMaxWidth().combinedClickable(
-            onClick = { onOpenClip(c.clip.id) },
-            onLongClick = onLongPress,
-        ),
-    ) {
-        ClipCard(c, onClick = { onOpenClip(c.clip.id) }, badge = badge)
-    }
+    ClipCard(c, onClick = { onOpenClip(c.clip.id) }, badge = badge, onLongClick = onLongPress)
 }

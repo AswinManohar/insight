@@ -1,7 +1,9 @@
 package dev.insight.app.ui.library
 
 import androidx.compose.animation.animateContentSize
+import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -294,10 +296,12 @@ internal fun ExpandableGroup(title: String, subtitle: String?, count: Int, items
     }
 }
 
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
-fun ClipCard(c: ClipWithSource, onClick: () -> Unit, badge: String? = null) {
+fun ClipCard(c: ClipWithSource, onClick: () -> Unit, badge: String? = null, onLongClick: (() -> Unit)? = null) {
     Card(
-        Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 6.dp).clickable(onClick = onClick),
+        Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 6.dp)
+            .combinedClickable(onClick = onClick, onLongClick = onLongClick),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
     ) {
         Column(Modifier.padding(14.dp)) {

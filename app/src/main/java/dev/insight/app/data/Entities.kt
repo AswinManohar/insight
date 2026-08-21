@@ -3,6 +3,8 @@ package dev.insight.app.data
 import androidx.room.ColumnInfo
 import androidx.room.Embedded
 import androidx.room.Entity
+import androidx.room.ForeignKey
+import androidx.room.ForeignKey.Companion.CASCADE
 import androidx.room.Fts4
 import androidx.room.Index
 import androidx.room.PrimaryKey
@@ -55,3 +57,33 @@ data class ClipWithSource(
     val sourceAuthor: String?,
     val sourceUrl: String?,
 )
+
+@Entity(tableName = "folders", indices = [Index(value = ["name"], unique = true)])
+data class FolderEntity(
+    @PrimaryKey(autoGenerate = true) val id: Long = 0,
+    val name: String,
+    val createdAt: Long = System.currentTimeMillis(),
+)
+
+@Entity(
+    tableName = "clip_folders",
+    primaryKeys = ["clipId", "folderId"],
+    foreignKeys = [
+        ForeignKey(entity = ClipEntity::class, parentColumns = ["id"], childColumns = ["clipId"], onDelete = CASCADE),
+        ForeignKey(entity = FolderEntity::class, parentColumns = ["id"], childColumns = ["folderId"], onDelete = CASCADE),
+    ],
+    indices = [Index("folderId"), Index("clipId")],
+)
+data class ClipFolderEntity(
+    val clipId: Long,
+    val folderId: Long,
+    val addedAt: Long = System.currentTimeMillis(),
+)
+
+data class FolderWithCount(
+    @Embedded val folder: FolderEntity,
+    val count: Int,
+    val lastUsed: Long?,
+)
+
+data class ClipFolderName(val clipId: Long, val name: String)

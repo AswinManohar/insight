@@ -9,14 +9,16 @@ import androidx.sqlite.db.SupportSQLiteDatabase
 import java.io.File
 
 @Database(
-    entities = [SourceEntity::class, ClipEntity::class, ClipFts::class, SourceHintEntity::class],
-    version = 2,
+    entities = [SourceEntity::class, ClipEntity::class, ClipFts::class, SourceHintEntity::class, FolderEntity::class, ClipFolderEntity::class],
+    version = 3,
     exportSchema = false,
 )
 abstract class AppDatabase : RoomDatabase() {
     abstract fun sources(): SourceDao
     abstract fun clips(): ClipDao
     abstract fun sourceHints(): SourceHintDao
+    abstract fun folders(): FolderDao
+    abstract fun clipFolders(): ClipFolderDao
 
     companion object {
         val MIGRATION_1_2 = object : Migration(1, 2) {
@@ -59,10 +61,27 @@ abstract class AppDatabase : RoomDatabase() {
             }
         }
 
+        val MIGRATION_2_3 = object : Migration(2, 3) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL("""CREATE TABLE folders (
+                    id INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
+                    name TEXT NOT NULL, createdAt INTEGER NOT NULL)""")
+                db.execSQL("CREATE UNIQUE INDEX index_folders_name ON folders (name)")
+
+                db.execSQL("""CREATE TABLE clip_folders (
+                    clipId INTEGER NOT NULL, folderId INTEGER NOT NULL, addedAt INTEGER NOT NULL,
+                    PRIMARY KEY(clipId, folderId),
+                    FOREIGN KEY(clipId) REFERENCES clips(id) ON UPDATE NO ACTION ON DELETE CASCADE,
+                    FOREIGN KEY(folderId) REFERENCES folders(id) ON UPDATE NO ACTION ON DELETE CASCADE)""")
+                db.execSQL("CREATE INDEX index_clip_folders_folderId ON clip_folders (folderId)")
+                db.execSQL("CREATE INDEX index_clip_folders_clipId ON clip_folders (clipId)")
+            }
+        }
+
         @Volatile private var instance: AppDatabase? = null
         fun get(context: Context): AppDatabase = instance ?: synchronized(this) {
             instance ?: Room.databaseBuilder(context.applicationContext, AppDatabase::class.java, "insight.db")
-                .addMigrations(MIGRATION_1_2)
+                .addMigrations(MIGRATION_1_2, MIGRATION_2_3)
                 .build()
                 .also {
                     instance = it

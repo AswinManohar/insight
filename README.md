@@ -19,6 +19,8 @@ Everything — OCR, the language model, embeddings, search — runs **on-device*
 | Avoid re-saving the same thing | Duplicate detection | Re-sharing the same text (or the same link) surfaces "Already saved" with a jump to the existing clip instead of creating a copy |
 | Remember corrections | Source-correction memory | Editing a source once (e.g. fixing a mis-parsed title) is remembered per app/site, so the next share from that place pre-fills the corrected source |
 | Store | Room — `sources` (books, tweets, articles, web pages, apps) + `clips` + FTS index | 100 % local. Library text, tags and embeddings survive an uninstall via Android Auto Backup; the old per-book photo library is gone (see Notes) |
+| Organise it yourself | **Folders** — user-curated, many-to-many collections | Distinct from Sources/tags/Themes: yellow folder tiles in a **Folders** tab, add a clip from either save sheet, clip detail's "Add to folder", or a folder's own "Add clips" picker; search and Ask can be scoped to a single folder |
+| Reuse your own tags | Existing-tag picker | Both save sheets show your most-used tags as toggle chips and autocomplete existing tags as you type, alongside the model's suggestions |
 
 ## Build
 
@@ -52,7 +54,7 @@ app/src/main/java/dev/insight/app/
   ai/        LlmEngine (MediaPipe) · Embedder (USE) · ModelManager (downloads/imports) · Prompts + Heuristics
   share/     ShareParser (tweet/article/web/app provenance) · duplicate detection · source-correction memory
   data/      Room entities/DAOs (sources, clips, source_hints) · Vectors (cosine, clustering) · Repository (analyse, save, hybrid search, RAG)
-  ui/        capture/ (CameraX) · highlight/ (canvas + SaveSheet) · share/ (quick-save sheet for SEND/PROCESS_TEXT) · library/ (search, sources, themes, detail) · models/
+  ui/        capture/ (CameraX) · highlight/ (canvas + SaveSheet) · share/ (quick-save sheet for SEND/PROCESS_TEXT) · library/ (search, sources, themes, detail, Folders tab + folder screen) · common/ (shared widgets, e.g. TagsEditor) · models/
 ```
 
 ## Notes / known limits

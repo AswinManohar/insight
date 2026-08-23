@@ -9,6 +9,8 @@ import dev.insight.app.ai.LlmEngine
 import dev.insight.app.ai.Prompts
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
 
 internal fun norm(s: String) = s.lowercase().replace(Regex("^(the|a|an) "), "").replace(Regex("[^a-z0-9]"), "")
@@ -52,6 +54,39 @@ class Repository(
 ) {
     val clipsWithSources: Flow<List<ClipWithSource>> = db.clips().observeAllWithSource()
     val sources: Flow<List<SourceEntity>> = db.sources().observeAll()
+    val folders: Flow<List<FolderWithCount>> = db.folders().observeAllWithCounts()
+    val allTags: Flow<List<Pair<String, Int>>> = clipsWithSources.map { tagFrequencies(it.map { c -> c.clip.tags }) }.flowOn(Dispatchers.Default)
+
+    // ---------- folders ----------
+
+    suspend fun createFolder(name: String): Long? = withContext(Dispatchers.IO) {
+        val normalized = normalizeFolderName(name) ?: return@withContext null
+        db.folders().byNameNoCase(normalized)?.let { return@withContext it.id }
+        db.folders().insert(FolderEntity(name = normalized))
+    }
+
+    suspend fun renameFolder(id: Long, name: String): Boolean = withContext(Dispatchers.IO) {
+        val normalized = normalizeFolderName(name) ?: return@withContext false
+        val existing = db.folders().byNameNoCase(normalized)
+        if (existing != null && existing.id != id) return@withContext false
+        db.folders().rename(id, normalized)
+        true
+    }
+
+    suspend fun deleteFolder(id: Long) = withContext(Dispatchers.IO) {
+        db.folders().delete(id)
+    }
+
+    suspend fun addToFolder(clipId: Long, folderId: Long) = withContext(Dispatchers.IO) {
+        db.clipFolders().add(ClipFolderEntity(clipId = clipId, folderId = folderId))
+    }
+
+    suspend fun removeFromFolder(clipId: Long, folderId: Long) = withContext(Dispatchers.IO) {
+        db.clipFolders().remove(clipId, folderId)
+    }
+
+    fun folderClipIds(folderId: Long): Flow<List<Long>> = db.clipFolders().observeClipIds(folderId)
+    fun folderIdsForClip(clipId: Long): Flow<List<Long>> = db.clipFolders().observeFolderIdsForClip(clipId)
 
     // ---------- analysis ----------
 
@@ -196,6 +231,7 @@ class Repository(
         if (q.isEmpty()) return@withContext emptyList()
         val qv = embedder.embed(q)
         val ftsIds = try { db.clips().ftsIds(ftsQuery(q)).toSet() } catch (_: Throwable) { emptySet() }
+        val names = try { db.clipFolders().clipFolderNames().groupBy({ it.clipId }, { it.name }) } catch (_: Throwable) { emptyMap() }
         val ql = q.lowercase()
         all.mapNotNull { cwb ->
             val c = cwb.clip
@@ -203,8 +239,9 @@ class Repository(
             val kw = c.id in ftsIds
             val tag = c.tagList.any { it.contains(ql) || ql.contains(it) }
             val book = (cwb.sourceTitle?.lowercase()?.contains(ql) == true) || (cwb.sourceAuthor?.lowercase()?.contains(ql) == true)
+            val folder = folderBoost(q, names[c.id].orEmpty())
             val rel = relevance(sem)
-            val score = rel + (if (kw) 0.5f else 0f) + (if (tag) 0.4f else 0f) + (if (book) 0.6f else 0f)
+            val score = rel + (if (kw) 0.5f else 0f) + (if (tag) 0.4f else 0f) + (if (book) 0.6f else 0f) + (if (folder) 0.4f else 0f)
             if (score < 0.3f) null else SearchHit(cwb, score, rel, kw)
         }.sortedByDescending { it.score }.take(50)
     }

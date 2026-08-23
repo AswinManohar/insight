@@ -31,6 +31,8 @@ The retro register is **1-bit riso zine + product label**, not Victorian letterp
 | `Ink` | `#1E1E1C` | Near-black. Type, rules, inverted panels |
 | `Marker` | `#F4D35E` | **Highlighter only.** Nowhere else. |
 
+Marker is also the folder glyph fill — "things you made yourself are yellow" (highlights, folders).
+
 No other hue. `Marker` is the app's one piece of brand equity and is retained
 strictly as the highlighter; retro comes from texture and type, not colour.
 

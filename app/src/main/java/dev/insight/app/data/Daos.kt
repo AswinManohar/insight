@@ -51,3 +51,36 @@ interface SourceHintDao {
     @Insert(onConflict = OnConflictStrategy.REPLACE) suspend fun upsert(hint: SourceHintEntity)
     @Query("SELECT * FROM source_hints WHERE origin = :origin") suspend fun byOrigin(origin: String): SourceHintEntity?
 }
+
+@Dao
+interface FolderDao {
+    @Insert suspend fun insert(folder: FolderEntity): Long
+    @Query("UPDATE folders SET name = :name WHERE id = :id") suspend fun rename(id: Long, name: String)
+    @Query("DELETE FROM folders WHERE id = :id") suspend fun delete(id: Long)
+    @Query("SELECT * FROM folders WHERE id = :id") suspend fun byId(id: Long): FolderEntity?
+    @Query("SELECT * FROM folders WHERE name = :name COLLATE NOCASE LIMIT 1") suspend fun byNameNoCase(name: String): FolderEntity?
+
+    @Query(
+        """SELECT folders.*, COUNT(cf.clipId) AS count, MAX(cf.addedAt) AS lastUsed
+           FROM folders LEFT JOIN clip_folders cf ON cf.folderId = folders.id
+           GROUP BY folders.id
+           ORDER BY COALESCE(MAX(cf.addedAt), folders.createdAt) DESC"""
+    )
+    fun observeAllWithCounts(): Flow<List<FolderWithCount>>
+}
+
+@Dao
+interface ClipFolderDao {
+    @Insert(onConflict = OnConflictStrategy.IGNORE) suspend fun add(clipFolder: ClipFolderEntity)
+    @Query("DELETE FROM clip_folders WHERE clipId = :clipId AND folderId = :folderId")
+    suspend fun remove(clipId: Long, folderId: Long)
+
+    @Query("SELECT clipId FROM clip_folders WHERE folderId = :folderId ORDER BY addedAt DESC")
+    fun observeClipIds(folderId: Long): Flow<List<Long>>
+
+    @Query("SELECT folderId FROM clip_folders WHERE clipId = :clipId")
+    fun observeFolderIdsForClip(clipId: Long): Flow<List<Long>>
+
+    @Query("SELECT cf.clipId AS clipId, f.name AS name FROM clip_folders cf JOIN folders f ON f.id = cf.folderId")
+    suspend fun clipFolderNames(): List<ClipFolderName>
+}

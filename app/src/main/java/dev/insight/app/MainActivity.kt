@@ -14,6 +14,7 @@ import androidx.navigation.navArgument
 import dev.insight.app.ui.capture.CaptureScreen
 import dev.insight.app.ui.highlight.HighlightScreen
 import dev.insight.app.ui.library.ClipDetailScreen
+import dev.insight.app.ui.library.FolderScreen
 import dev.insight.app.ui.library.LibraryScreen
 import dev.insight.app.ui.models.ModelsScreen
 import dev.insight.app.ui.theme.InsightTheme
@@ -24,7 +25,9 @@ object Routes {
     const val HIGHLIGHT = "highlight"
     const val CLIP = "clip/{id}"
     const val MODELS = "models"
+    const val FOLDER = "folder/{id}"
     fun clip(id: Long) = "clip/$id"
+    fun folder(id: Long) = "folder/$id"
 }
 
 class MainActivity : ComponentActivity() {
@@ -46,6 +49,7 @@ private fun AppNav(openClipId: Long = -1L) {
                 onCapture = { nav.navigate(Routes.CAPTURE) },
                 onOpenClip = { nav.navigate(Routes.clip(it)) },
                 onOpenModels = { nav.navigate(Routes.MODELS) },
+                onOpenFolder = { nav.navigate(Routes.folder(it)) },
             )
         }
         composable(Routes.CAPTURE) {
@@ -65,8 +69,16 @@ private fun AppNav(openClipId: Long = -1L) {
                 clipId = entry.arguments!!.getLong("id"),
                 onBack = { nav.popBackStack() },
                 onOpenClip = { nav.navigate(Routes.clip(it)) },
+                onOpenFolder = { nav.navigate(Routes.folder(it)) },
             )
         }
         composable(Routes.MODELS) { ModelsScreen(onBack = { nav.popBackStack() }) }
+        composable(Routes.FOLDER, arguments = listOf(navArgument("id") { type = NavType.LongType })) { entry ->
+            FolderScreen(
+                folderId = entry.arguments!!.getLong("id"),
+                onBack = { nav.popBackStack() },
+                onOpenClip = { nav.navigate(Routes.clip(it)) },
+            )
+        }
     }
 }

@@ -38,7 +38,9 @@
     "web": "expo start --web",
     "test": "jest",
     "models:fetch": "node scripts/fetch-models.mjs",
-    "eval": "tsx src/eval/run.ts"
+    "eval": "tsx src/eval/run.ts",
+    "eval:corpus": "node scripts/fetch-corpus.mjs",
+    "eval:validate": "tsx src/eval/validate.ts"
   },
   "private": true,
   "op-sqlite": {

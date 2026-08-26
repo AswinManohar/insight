@@ -1,0 +1,295 @@
+{
+  "highlights": [
+    {
+      "id": "walden-01",
+      "slug": "walden",
+      "source": "Walden",
+      "author": "Henry David Thoreau",
+      "kind": "book",
+      "text": "The mass of men lead lives of quiet desperation.",
+      "note": "I keep coming back to this whenever I catch myself defending a routine I never chose.",
+      "tags": [
+        "conformity",
+        "despair"
+      ],
+      "summary": "Most people live unhappily and call their resignation contentment.",
+      "chapter": "Economy",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "mass of men quiet desperation"
+        },
+        {
+          "type": "paraphrase",
+          "q": "most people are unhappy but never admit it"
+        },
+        {
+          "type": "oblique",
+          "q": "that line about everyone silently putting up with their lot"
+        }
+      ]
+    },
+    {
+      "id": "walden-02",
+      "slug": "walden",
+      "source": "Walden",
+      "author": "Henry David Thoreau",
+      "kind": "book",
+      "text": "If a man does not keep pace with his companions, perhaps it is because he hears a different drummer.",
+      "note": "",
+      "tags": [
+        "nonconformity",
+        "individuality"
+      ],
+      "summary": "Someone out of step may simply be following a rhythm nobody else hears.",
+      "chapter": "Conclusion",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "keep pace companions different drummer"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why someone might deliberately live out of sync with everyone else"
+        },
+        {
+          "type": "oblique",
+          "q": "the thing about marching to your own beat"
+        }
+      ]
+    },
+    {
+      "id": "walden-03",
+      "slug": "walden",
+      "source": "Walden",
+      "author": "Henry David Thoreau",
+      "kind": "book",
+      "text": "Rather than love, than money, than fame, give me truth.",
+      "note": "",
+      "tags": [
+        "truth",
+        "values"
+      ],
+      "summary": "Truth is worth more than affection, wealth or reputation.",
+      "chapter": "Conclusion",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "rather than love money fame give me truth"
+        },
+        {
+          "type": "paraphrase",
+          "q": "honesty matters more than being rich or admired"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit ranking what actually deserves wanting"
+        }
+      ]
+    },
+    {
+      "id": "walden-04",
+      "slug": "walden",
+      "source": "Walden",
+      "author": "Henry David Thoreau",
+      "kind": "book",
+      "text": "The light which puts out our eyes is darkness to us.",
+      "note": "A good warning about mistaking my own blind spots for the absence of anything there.",
+      "tags": [
+        "perception",
+        "blindness"
+      ],
+      "summary": "A light too bright to look at registers as darkness.",
+      "chapter": "Conclusion",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "light which puts out our eyes is darkness"
+        },
+        {
+          "type": "paraphrase",
+          "q": "something can be too brilliant for us to perceive at all"
+        },
+        {
+          "type": "oblique",
+          "q": "that paradox about not being able to see what is right in front of you"
+        }
+      ]
+    },
+    {
+      "id": "walden-05",
+      "slug": "walden",
+      "source": "Walden",
+      "author": "Henry David Thoreau",
+      "kind": "book",
+      "text": "Our life is frittered away by detail. An honest man has hardly need to count more than his ten fingers, or in extreme cases he may add his ten toes, and lump the rest.",
+      "note": "",
+      "tags": [
+        "simplicity",
+        "attention"
+      ],
+      "summary": "Life is squandered on detail; an honest man barely needs to count past his fingers.",
+      "chapter": "Where I Lived, and What I Lived For",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "life frittered away by detail count ten fingers"
+        },
+        {
+          "type": "paraphrase",
+          "q": "small obligations are what consume our days"
+        },
+        {
+          "type": "oblique",
+          "q": "the passage about being nibbled to death by admin"
+        }
+      ]
+    },
+    {
+      "id": "walden-06",
+      "slug": "walden",
+      "source": "Walden",
+      "author": "Henry David Thoreau",
+      "kind": "book",
+      "text": "I had three chairs in my house; one for solitude, two for friendship, three for society. When visitors came in larger and unexpected numbers there was but the third chair for them all, but they generally economized the room by standing up.",
+      "note": "The cleanest description of how much company I actually want.",
+      "tags": [
+        "solitude",
+        "friendship",
+        "hospitality"
+      ],
+      "summary": "Three chairs, one each for being alone, with a friend, and in company.",
+      "chapter": "Visitors",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "three chairs solitude friendship society"
+        },
+        {
+          "type": "paraphrase",
+          "q": "how he arranged his home for different amounts of company"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit where furniture stands in for how sociable you are"
+        }
+      ]
+    },
+    {
+      "id": "walden-07",
+      "slug": "walden",
+      "source": "Walden",
+      "author": "Henry David Thoreau",
+      "kind": "book",
+      "text": "I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived. I did not wish to live what was not life, living is so dear; nor did I wish to practise resignation, unless it was quite necessary. I wanted to live deep and suck out all the marrow of life, to live so sturdily and Spartan-like as to put to rout all that was not life, to cut a broad swath and shave close, to drive life into a corner, and reduce it to its lowest terms, and, if it proved to be mean, why then to get the whole and genuine meanness of it, and publish its meanness to the world; or if it were sublime, to know it by experience, and be able to give a true account of it in my next excursion.",
+      "note": "",
+      "tags": [
+        "intention",
+        "solitude"
+      ],
+      "summary": "He withdrew to the woods to face life directly and avoid reaching death unlived.",
+      "chapter": "Where I Lived, and What I Lived For",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "went to the woods live deliberately front essential facts"
+        },
+        {
+          "type": "paraphrase",
+          "q": "his reason for withdrawing was to meet existence head on"
+        },
+        {
+          "type": "oblique",
+          "q": "the part explaining why he moved out there in the first place"
+        }
+      ]
+    },
+    {
+      "id": "walden-08",
+      "slug": "walden",
+      "source": "Walden",
+      "author": "Henry David Thoreau",
+      "kind": "book",
+      "text": "Time is but the stream I go a-fishing in. I drink at it; but while I drink I see the sandy bottom and detect how shallow it is. Its thin current slides away, but eternity remains. I would drink deeper; fish in the sky, whose bottom is pebbly with stars.",
+      "note": "I read this the week I turned thirty and it has not left me since.",
+      "tags": [
+        "time",
+        "eternity"
+      ],
+      "summary": "Time is a shallow stream to fish in while eternity stays underneath.",
+      "chapter": "Reading",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "time is but the stream I go a-fishing in"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the passing hours are shallow but what lies beneath them endures"
+        },
+        {
+          "type": "oblique",
+          "q": "the image comparing how we experience duration to shallow water"
+        }
+      ]
+    },
+    {
+      "id": "walden-09",
+      "slug": "walden",
+      "source": "Walden",
+      "author": "Henry David Thoreau",
+      "kind": "book",
+      "text": "Simplicity, simplicity, simplicity! I say, let your affairs be as two or three, and not a hundred or a thousand; instead of a million count half a dozen, and keep your accounts on your thumb nail. In the midst of this chopping sea of civilized life, such are the clouds and storms and quicksands and thousand-and-one items to be allowed for, that a man has to live, if he would not founder and go to the bottom and not make his port at all, by dead reckoning, and he must be a great calculator indeed who succeeds. Simplify, simplify.",
+      "note": "",
+      "tags": [
+        "simplicity",
+        "economy"
+      ],
+      "summary": "Keep your affairs to a handful rather than a thousand, and simplify again.",
+      "chapter": "Where I Lived, and What I Lived For",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "simplicity let your affairs be as two or three"
+        },
+        {
+          "type": "paraphrase",
+          "q": "cut your commitments down to a number you can hold in mind"
+        },
+        {
+          "type": "oblique",
+          "q": "the repeated one-word instruction about paring things back"
+        }
+      ]
+    },
+    {
+      "id": "walden-10",
+      "slug": "walden",
+      "source": "Walden",
+      "author": "Henry David Thoreau",
+      "kind": "book",
+      "text": "It is a ridiculous demand which England and America make, that you shall speak so that they can understand you. Neither men nor toad-stools grow so. As if that were important, and there were not enough to understand you without them. As if Nature could support but one order of understandings, could not sustain birds as well as quadrupeds, flying as well as creeping things, and _hush_ and _who_, which Bright can understand, were the best English. As if there were safety in stupidity alone.",
+      "note": "",
+      "tags": [
+        "language",
+        "understanding"
+      ],
+      "summary": "Demanding that everyone be immediately intelligible mistakes one dialect for all sense.",
+      "chapter": "Conclusion",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "ridiculous demand England America speak so they understand"
+        },
+        {
+          "type": "paraphrase",
+          "q": "insisting on being easily understood flattens every way of thinking"
+        },
+        {
+          "type": "oblique",
+          "q": "the complaint about being told to dumb everything down"
+        }
+      ]
+    }
+  ]
+}

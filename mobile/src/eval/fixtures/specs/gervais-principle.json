@@ -1,0 +1,270 @@
+{
+  "slug": "gervais-principle",
+  "source": "The Gervais Principle",
+  "author": "Venkatesh Rao",
+  "kind": "essay",
+  "highlights": [
+    {
+      "id": "gervais-principle-01",
+      "anchor": "Idealized organizations are not perfect.",
+      "sentences": 2,
+      "note": "This reframed a lot of my frustration at work. I had been treating the mess as a bug.",
+      "tags": [
+        "organizations",
+        "dysfunction"
+      ],
+      "summary": "A perfectly run organisation is not free of dysfunction; dysfunction is exactly what it perfects.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "idealized organizations perfectly pathological"
+        },
+        {
+          "type": "paraphrase",
+          "q": "dysfunction is the built-in end state of a well-run company rather than a flaw in it"
+        },
+        {
+          "type": "oblique",
+          "q": "the claim that companies are broken by design"
+        }
+      ]
+    },
+    {
+      "id": "gervais-principle-02",
+      "anchor": "The Losers are not social losers",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "losers",
+        "economic-bargain"
+      ],
+      "summary": "Losers in the hierarchy are people who traded a shot at capitalist upside for a reliable salary, not people who are uncool.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "losers are not social losers struck bad bargains paychecks"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the bottom tier of the pyramid is defined by an economic trade, a wage in exchange for ownership",
+          "relevant": [
+            "gervais-principle-02",
+            "gervais-principle-03"
+          ]
+        },
+        {
+          "type": "oblique",
+          "q": "what the word at the base of that triangle actually means"
+        }
+      ]
+    },
+    {
+      "id": "gervais-principle-03",
+      "anchor": "They mortgage their lives away",
+      "sentences": 1,
+      "note": "The bleakest sentence in the essay, and the one I recognise in people I know.",
+      "tags": [
+        "debt",
+        "resignation"
+      ],
+      "summary": "Those who traded freedom for a salary spend their lives paying it down, hoping the money outlasts them.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "mortgage their lives away hope to die before the money runs out"
+        },
+        {
+          "type": "paraphrase",
+          "q": "they spend a whole career paying off a deal, betting the cash lasts long enough"
+        },
+        {
+          "type": "oblique",
+          "q": "the grim line about a working life running on borrowed time"
+        }
+      ]
+    },
+    {
+      "id": "gervais-principle-04",
+      "anchor": "The Clueless are the ones who lack the competence to circulate freely",
+      "sentences": 4,
+      "note": "",
+      "tags": [
+        "clueless",
+        "loyalty",
+        "delusion"
+      ],
+      "summary": "Middle managers stay loyal to a firm that is not loyal back, sustained by delusion, and are wrecked when it discards them.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "clueless perverse loyalty to the firm elaborate delusions"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the middle tier is unable to move between employers, so it invents reasons to believe in one"
+        },
+        {
+          "type": "oblique",
+          "q": "why the people stuck in the middle take it hardest when things fall apart"
+        }
+      ]
+    },
+    {
+      "id": "gervais-principle-05",
+      "anchor": "Sociopaths, in their own best interests, knowingly promote over-performing losers into middle-management",
+      "sentences": 1,
+      "note": "The whole essay hangs on this sentence. I copied it out before reading the rest.",
+      "tags": [
+        "gervais-principle",
+        "promotion",
+        "hierarchy"
+      ],
+      "summary": "Top players promote the hardest workers into dead-end management, groom cynical slackers as successors, and abandon everyone else.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "sociopaths promote over-performing losers into middle management groom under-performers"
+        },
+        {
+          "type": "paraphrase",
+          "q": "who gets pushed upward in a company and why the reason has nothing to do with merit",
+          "relevant": [
+            "gervais-principle-05",
+            "gervais-principle-06",
+            "gervais-principle-07"
+          ]
+        },
+        {
+          "type": "oblique",
+          "q": "the rule about who actually rises in a company"
+        }
+      ]
+    },
+    {
+      "id": "gervais-principle-06",
+      "anchor": "Scott Adams, seeing a different flaw in the Peter Principle",
+      "sentences": 3,
+      "note": "",
+      "tags": [
+        "dilbert",
+        "promotion"
+      ],
+      "summary": "Contrary to Dilbert, firms promote their best performers into middle management, not their worst.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "dilbert principle least-competent employees promoted to middle management"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the popular claim that useless staff get kicked upstairs has it backwards"
+        },
+        {
+          "type": "oblique",
+          "q": "the passage disputing that cartoon strip's theory of who gets shunted upstairs"
+        }
+      ]
+    },
+    {
+      "id": "gervais-principle-07",
+      "anchor": "So why is promoting over-performing Losers logical?",
+      "sentences": 4,
+      "note": "Explains why the person doing the most work on a team is often the least protected.",
+      "tags": [
+        "overperformance",
+        "exploitation"
+      ],
+      "summary": "Working harder than your pay requires marks you as easy to exploit unless you immediately convert it into money or power.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "over-perform at the Loser level marked as an exploitable clueless Loser"
+        },
+        {
+          "type": "paraphrase",
+          "q": "doing extra unpaid work signals someone who can be taken advantage of"
+        },
+        {
+          "type": "oblique",
+          "q": "why effort past the minimum can backfire"
+        }
+      ]
+    },
+    {
+      "id": "gervais-principle-08",
+      "anchor": "The career of the Loser is the easiest to understand.",
+      "sentences": 4,
+      "note": "",
+      "tags": [
+        "losers",
+        "minimum-effort"
+      ],
+      "summary": "Someone stuck at the bottom does the least they can get away with, which is the rational response to a bad deal.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "career of the Loser slack off do the minimum necessary"
+        },
+        {
+          "type": "paraphrase",
+          "q": "coasting is the sensible reply once you have accepted an unfair trade"
+        },
+        {
+          "type": "oblique",
+          "q": "why quiet coasting at work is sometimes the smart move"
+        }
+      ]
+    },
+    {
+      "id": "gervais-principle-09",
+      "anchor": "The Sociopaths know that the only way to make an organization capable of survival",
+      "sentences": 3,
+      "note": "",
+      "tags": [
+        "middle-management",
+        "organizations"
+      ],
+      "summary": "A layer of middle managers absorbs the friction between owners and workers, turning an explosive mix into steady output.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "Clueless padding buffer between producer-Losers and leader-Sociopaths nuclear bomb reactor"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the tier at the centre exists to damp a reaction that could otherwise blow the firm apart"
+        },
+        {
+          "type": "oblique",
+          "q": "the analogy comparing a firm to a controlled atomic pile"
+        }
+      ]
+    },
+    {
+      "id": "gervais-principle-10",
+      "anchor": "He is oblivious to the fact that the Sociopaths use Powertalk",
+      "sentences": 1,
+      "note": "I started hearing this in meetings and could not unhear it.",
+      "tags": [
+        "powertalk",
+        "language",
+        "power"
+      ],
+      "summary": "Executives speak in a code that flatters middle managers while carrying a second meaning only other executives hear.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "Powertalk coded language sustain the delusions of the Clueless"
+        },
+        {
+          "type": "paraphrase",
+          "q": "senior people talk in a way that means one thing to insiders and another to everyone below"
+        },
+        {
+          "type": "oblique",
+          "q": "the idea that bosses speak in two registers at once"
+        }
+      ]
+    }
+  ]
+}

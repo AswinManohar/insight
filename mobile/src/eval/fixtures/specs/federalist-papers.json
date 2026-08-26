@@ -1,0 +1,271 @@
+{
+  "slug": "federalist-papers",
+  "source": "The Federalist Papers",
+  "author": "Hamilton, Madison and Jay",
+  "kind": "book",
+  "chapterNames": [
+    "FEDERALIST No. 2",
+    "FEDERALIST No. 8",
+    "FEDERALIST No. 10",
+    "FEDERALIST No. 47",
+    "FEDERALIST No. 51",
+    "FEDERALIST No. 55",
+    "FEDERALIST No. 62",
+    "FEDERALIST No. 70",
+    "FEDERALIST No. 78",
+    "FEDERALIST No. 84"
+  ],
+  "highlights": [
+    {
+      "id": "federalist-papers-01",
+      "anchor": "With equal pleasure I have as often taken notice",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "union",
+        "national-identity"
+      ],
+      "summary": "Jay argues Americans were already one people, sharing ancestry, speech, faith and a war fought side by side.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "one connected country to one united people descended from the same ancestors"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the case that these states already formed a single nation rather than separate societies"
+        },
+        {
+          "type": "oblique",
+          "q": "the claim that we were never really strangers to each other"
+        }
+      ]
+    },
+    {
+      "id": "federalist-papers-02",
+      "anchor": "Safety from external danger is the most powerful director of national conduct.",
+      "sentences": 4,
+      "note": "I underlined this the week a new emergency power passed with almost no argument. It reads less like history than like a forecast.",
+      "tags": [
+        "security",
+        "liberty",
+        "fear"
+      ],
+      "summary": "Fear of attack eventually outweighs love of liberty, and frightened nations trade freedom for institutions that promise protection.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "safety from external danger most powerful director of national conduct"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why a frightened population accepts restrictions it would otherwise refuse"
+        },
+        {
+          "type": "oblique",
+          "q": "the grim observation about what fear talks people into accepting"
+        }
+      ]
+    },
+    {
+      "id": "federalist-papers-03",
+      "anchor": "Liberty is to faction what air is to fire",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "faction",
+        "liberty"
+      ],
+      "summary": "Faction lives on liberty as fire lives on air, so removing the cause would destroy the thing worth keeping.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "liberty is to faction what air is to fire an aliment"
+        },
+        {
+          "type": "paraphrase",
+          "q": "abolishing the source of political division would cost more than the division itself"
+        },
+        {
+          "type": "oblique",
+          "q": "the comparison saying the remedy would be worse than the illness"
+        }
+      ]
+    },
+    {
+      "id": "federalist-papers-04",
+      "anchor": "The accumulation of all powers",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "separation-of-powers",
+        "tyranny"
+      ],
+      "summary": "Concentrating lawmaking, enforcement and judgment in one set of hands is exactly what tyranny means, however those hands were chosen.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "accumulation of all powers legislative executive and judiciary in the same hands"
+        },
+        {
+          "type": "paraphrase",
+          "q": "putting every branch of authority under a single body amounts to despotism no matter how it was appointed"
+        },
+        {
+          "type": "oblique",
+          "q": "the line defining what a dictatorship actually is"
+        }
+      ]
+    },
+    {
+      "id": "federalist-papers-05",
+      "anchor": "If men were angels, no government would be necessary.",
+      "sentences": 2,
+      "note": "The most honest sentence in the whole collection: it designs for the people we are, not the people we claim to be.",
+      "tags": [
+        "human-nature",
+        "checks-and-balances"
+      ],
+      "summary": "Government exists only because people are not angels, and it needs restraining because its officers are not either.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "if men were angels no government would be necessary"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the reason any state needs restraints placed upon itself"
+        },
+        {
+          "type": "oblique",
+          "q": "the famous remark about why we cannot simply trust people to behave"
+        }
+      ]
+    },
+    {
+      "id": "federalist-papers-06",
+      "anchor": "Had every Athenian citizen been a Socrates",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "crowds",
+        "deliberation"
+      ],
+      "summary": "Even a gathering of the wisest individuals turns into a mob once the crowd is large enough.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "every Athenian citizen a Socrates every Athenian assembly a mob"
+        },
+        {
+          "type": "paraphrase",
+          "q": "large gatherings behave badly regardless of how sensible their members are"
+        },
+        {
+          "type": "oblique",
+          "q": "the jab about sheer numbers ruining group judgment however clever the individuals"
+        }
+      ]
+    },
+    {
+      "id": "federalist-papers-07",
+      "anchor": "It will be of little avail to the people",
+      "sentences": 2,
+      "note": "I think about this every time a policy is rewritten before anyone has finished reading the last version.",
+      "tags": [
+        "law",
+        "instability"
+      ],
+      "summary": "Self-government means little if laws are too bulky, too muddled, or changed before anyone can learn them.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "laws so voluminous that they cannot be read or so incoherent that they cannot be understood"
+        },
+        {
+          "type": "paraphrase",
+          "q": "choosing your own legislators is worthless when the rules keep shifting faster than citizens can follow"
+        },
+        {
+          "type": "oblique",
+          "q": "the complaint about regulations nobody could realistically keep up with"
+        }
+      ]
+    },
+    {
+      "id": "federalist-papers-08",
+      "anchor": "Energy in the Executive is a leading character",
+      "sentences": 3,
+      "note": "Useful counterweight to my instinct that every office should be split up and slowed down.",
+      "tags": [
+        "executive",
+        "energy"
+      ],
+      "summary": "Vigour in the executive is essential to good government; Rome repeatedly fell back on one strong hand to survive.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "energy in the Executive is a leading character in the definition of good government"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why the office that carries out policy must be able to act quickly and decisively"
+        },
+        {
+          "type": "oblique",
+          "q": "the argument for putting one person in charge rather than a committee"
+        }
+      ]
+    },
+    {
+      "id": "federalist-papers-09",
+      "anchor": "Whoever attentively considers the different departments of power",
+      "sentences": 5,
+      "note": "",
+      "tags": [
+        "judiciary",
+        "separation-of-powers"
+      ],
+      "summary": "Courts are the weakest branch: no army, no money, only judgment, and they depend on the executive to enforce it.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "judiciary least dangerous neither force nor will but merely judgment"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the branch that commands no army and controls no money is the feeblest of the three"
+        },
+        {
+          "type": "oblique",
+          "q": "the reason judges cannot really impose anything by themselves"
+        }
+      ]
+    },
+    {
+      "id": "federalist-papers-10",
+      "anchor": "I go further, and affirm that bills of rights",
+      "sentences": 4,
+      "note": "Strange to read the case against the Bill of Rights from someone who helped build the thing it was added to.",
+      "tags": [
+        "bill-of-rights",
+        "constitution"
+      ],
+      "summary": "Listing protections invites the claim that government held authority to remove them, so a bill of rights is risky.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "bills of rights unnecessary and even dangerous colorable pretext liberty of the press"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why enumerating protections can backfire by implying an authority nobody ever handed over"
+        },
+        {
+          "type": "oblique",
+          "q": "the counterintuitive worry that spelling out freedoms makes them easier to lose"
+        }
+      ]
+    }
+  ]
+}

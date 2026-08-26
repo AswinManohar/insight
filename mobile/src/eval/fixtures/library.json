@@ -601,6 +601,892 @@
       ]
     },
     {
+      "id": "federalist-papers-01",
+      "slug": "federalist-papers",
+      "source": "The Federalist Papers",
+      "author": "Hamilton, Madison and Jay",
+      "kind": "book",
+      "text": "With equal pleasure I have as often taken notice that Providence has been pleased to give this one connected country to one united people--a people descended from the same ancestors, speaking the same language, professing the same religion, attached to the same principles of government, very similar in their manners and customs, and who, by their joint counsels, arms, and efforts, fighting side by side throughout a long and bloody war, have nobly established general liberty and independence.",
+      "note": "",
+      "tags": [
+        "union",
+        "national-identity"
+      ],
+      "summary": "Jay argues Americans were already one people, sharing ancestry, speech, faith and a war fought side by side.",
+      "chapter": "FEDERALIST No. 2",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "one connected country to one united people descended from the same ancestors"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the case that these states already formed a single nation rather than separate societies"
+        },
+        {
+          "type": "oblique",
+          "q": "the claim that we were never really strangers to each other"
+        }
+      ]
+    },
+    {
+      "id": "federalist-papers-02",
+      "slug": "federalist-papers",
+      "source": "The Federalist Papers",
+      "author": "Hamilton, Madison and Jay",
+      "kind": "book",
+      "text": "Safety from external danger is the most powerful director of national conduct. Even the ardent love of liberty will, after a time, give way to its dictates. The violent destruction of life and property incident to war, the continual effort and alarm attendant on a state of continual danger, will compel nations the most attached to liberty to resort for repose and security to institutions which have a tendency to destroy their civil and political rights. To be more safe, they at length become willing to run the risk of being less free.",
+      "note": "I underlined this the week a new emergency power passed with almost no argument. It reads less like history than like a forecast.",
+      "tags": [
+        "security",
+        "liberty",
+        "fear"
+      ],
+      "summary": "Fear of attack eventually outweighs love of liberty, and frightened nations trade freedom for institutions that promise protection.",
+      "chapter": "FEDERALIST No. 8",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "safety from external danger most powerful director of national conduct"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why a frightened population accepts restrictions it would otherwise refuse"
+        },
+        {
+          "type": "oblique",
+          "q": "the grim observation about what fear talks people into accepting"
+        }
+      ]
+    },
+    {
+      "id": "federalist-papers-03",
+      "slug": "federalist-papers",
+      "source": "The Federalist Papers",
+      "author": "Hamilton, Madison and Jay",
+      "kind": "book",
+      "text": "Liberty is to faction what air is to fire, an aliment without which it instantly expires.",
+      "note": "",
+      "tags": [
+        "faction",
+        "liberty"
+      ],
+      "summary": "Faction lives on liberty as fire lives on air, so removing the cause would destroy the thing worth keeping.",
+      "chapter": "FEDERALIST No. 10",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "liberty is to faction what air is to fire an aliment"
+        },
+        {
+          "type": "paraphrase",
+          "q": "abolishing the source of political division would cost more than the division itself"
+        },
+        {
+          "type": "oblique",
+          "q": "the comparison saying the remedy would be worse than the illness"
+        }
+      ]
+    },
+    {
+      "id": "federalist-papers-04",
+      "slug": "federalist-papers",
+      "source": "The Federalist Papers",
+      "author": "Hamilton, Madison and Jay",
+      "kind": "book",
+      "text": "The accumulation of all powers, legislative, executive, and judiciary, in the same hands, whether of one, a few, or many, and whether hereditary, self-appointed, or elective, may justly be pronounced the very definition of tyranny.",
+      "note": "",
+      "tags": [
+        "separation-of-powers",
+        "tyranny"
+      ],
+      "summary": "Concentrating lawmaking, enforcement and judgment in one set of hands is exactly what tyranny means, however those hands were chosen.",
+      "chapter": "FEDERALIST No. 47",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "accumulation of all powers legislative executive and judiciary in the same hands"
+        },
+        {
+          "type": "paraphrase",
+          "q": "putting every branch of authority under a single body amounts to despotism no matter how it was appointed"
+        },
+        {
+          "type": "oblique",
+          "q": "the line defining what a dictatorship actually is"
+        }
+      ]
+    },
+    {
+      "id": "federalist-papers-05",
+      "slug": "federalist-papers",
+      "source": "The Federalist Papers",
+      "author": "Hamilton, Madison and Jay",
+      "kind": "book",
+      "text": "If men were angels, no government would be necessary. If angels were to govern men, neither external nor internal controls on government would be necessary.",
+      "note": "The most honest sentence in the whole collection: it designs for the people we are, not the people we claim to be.",
+      "tags": [
+        "human-nature",
+        "checks-and-balances"
+      ],
+      "summary": "Government exists only because people are not angels, and it needs restraining because its officers are not either.",
+      "chapter": "FEDERALIST No. 51",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "if men were angels no government would be necessary"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the reason any state needs restraints placed upon itself"
+        },
+        {
+          "type": "oblique",
+          "q": "the famous remark about why we cannot simply trust people to behave"
+        }
+      ]
+    },
+    {
+      "id": "federalist-papers-06",
+      "slug": "federalist-papers",
+      "source": "The Federalist Papers",
+      "author": "Hamilton, Madison and Jay",
+      "kind": "book",
+      "text": "Had every Athenian citizen been a Socrates, every Athenian assembly would still have been a mob.",
+      "note": "",
+      "tags": [
+        "crowds",
+        "deliberation"
+      ],
+      "summary": "Even a gathering of the wisest individuals turns into a mob once the crowd is large enough.",
+      "chapter": "FEDERALIST No. 55",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "every Athenian citizen a Socrates every Athenian assembly a mob"
+        },
+        {
+          "type": "paraphrase",
+          "q": "large gatherings behave badly regardless of how sensible their members are"
+        },
+        {
+          "type": "oblique",
+          "q": "the jab about sheer numbers ruining group judgment however clever the individuals"
+        }
+      ]
+    },
+    {
+      "id": "federalist-papers-07",
+      "slug": "federalist-papers",
+      "source": "The Federalist Papers",
+      "author": "Hamilton, Madison and Jay",
+      "kind": "book",
+      "text": "It will be of little avail to the people, that the laws are made by men of their own choice, if the laws be so voluminous that they cannot be read, or so incoherent that they cannot be understood; if they be repealed or revised before they are promulgated, or undergo such incessant changes that no man, who knows what the law is to-day, can guess what it will be to-morrow. Law is defined to be a rule of action; but how can that be a rule, which is little known, and less fixed?",
+      "note": "I think about this every time a policy is rewritten before anyone has finished reading the last version.",
+      "tags": [
+        "law",
+        "instability"
+      ],
+      "summary": "Self-government means little if laws are too bulky, too muddled, or changed before anyone can learn them.",
+      "chapter": "FEDERALIST No. 62",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "laws so voluminous that they cannot be read or so incoherent that they cannot be understood"
+        },
+        {
+          "type": "paraphrase",
+          "q": "choosing your own legislators is worthless when the rules keep shifting faster than citizens can follow"
+        },
+        {
+          "type": "oblique",
+          "q": "the complaint about regulations nobody could realistically keep up with"
+        }
+      ]
+    },
+    {
+      "id": "federalist-papers-08",
+      "slug": "federalist-papers",
+      "source": "The Federalist Papers",
+      "author": "Hamilton, Madison and Jay",
+      "kind": "book",
+      "text": "Energy in the Executive is a leading character in the definition of good government. It is essential to the protection of the community against foreign attacks; it is not less essential to the steady administration of the laws; to the protection of property against those irregular and high-handed combinations which sometimes interrupt the ordinary course of justice; to the security of liberty against the enterprises and assaults of ambition, of faction, and of anarchy. Every man the least conversant in Roman history, knows how often that republic was obliged to take refuge in the absolute power of a single man, under the formidable title of Dictator, as well against the intrigues of ambitious individuals who aspired to the tyranny, and the seditions of whole classes of the community whose conduct threatened the existence of all government, as against the invasions of external enemies who menaced the conquest and destruction of Rome.",
+      "note": "Useful counterweight to my instinct that every office should be split up and slowed down.",
+      "tags": [
+        "executive",
+        "energy"
+      ],
+      "summary": "Vigour in the executive is essential to good government; Rome repeatedly fell back on one strong hand to survive.",
+      "chapter": "FEDERALIST No. 70",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "energy in the Executive is a leading character in the definition of good government"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why the office that carries out policy must be able to act quickly and decisively"
+        },
+        {
+          "type": "oblique",
+          "q": "the argument for putting one person in charge rather than a committee"
+        }
+      ]
+    },
+    {
+      "id": "federalist-papers-09",
+      "slug": "federalist-papers",
+      "source": "The Federalist Papers",
+      "author": "Hamilton, Madison and Jay",
+      "kind": "book",
+      "text": "Whoever attentively considers the different departments of power must perceive, that, in a government in which they are separated from each other, the judiciary, from the nature of its functions, will always be the least dangerous to the political rights of the Constitution; because it will be least in a capacity to annoy or injure them. The Executive not only dispenses the honors, but holds the sword of the community. The legislature not only commands the purse, but prescribes the rules by which the duties and rights of every citizen are to be regulated. The judiciary, on the contrary, has no influence over either the sword or the purse; no direction either of the strength or of the wealth of the society; and can take no active resolution whatever. It may truly be said to have neither FORCE nor WILL, but merely judgment; and must ultimately depend upon the aid of the executive arm even for the efficacy of its judgments.",
+      "note": "",
+      "tags": [
+        "judiciary",
+        "separation-of-powers"
+      ],
+      "summary": "Courts are the weakest branch: no army, no money, only judgment, and they depend on the executive to enforce it.",
+      "chapter": "FEDERALIST No. 78",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "judiciary least dangerous neither force nor will but merely judgment"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the branch that commands no army and controls no money is the feeblest of the three"
+        },
+        {
+          "type": "oblique",
+          "q": "the reason judges cannot really impose anything by themselves"
+        }
+      ]
+    },
+    {
+      "id": "federalist-papers-10",
+      "slug": "federalist-papers",
+      "source": "The Federalist Papers",
+      "author": "Hamilton, Madison and Jay",
+      "kind": "book",
+      "text": "I go further, and affirm that bills of rights, in the sense and to the extent in which they are contended for, are not only unnecessary in the proposed Constitution, but would even be dangerous. They would contain various exceptions to powers not granted; and, on this very account, would afford a colorable pretext to claim more than were granted. For why declare that things shall not be done which there is no power to do? Why, for instance, should it be said that the liberty of the press shall not be restrained, when no power is given by which restrictions may be imposed?",
+      "note": "Strange to read the case against the Bill of Rights from someone who helped build the thing it was added to.",
+      "tags": [
+        "bill-of-rights",
+        "constitution"
+      ],
+      "summary": "Listing protections invites the claim that government held authority to remove them, so a bill of rights is risky.",
+      "chapter": "FEDERALIST No. 84",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "bills of rights unnecessary and even dangerous colorable pretext liberty of the press"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why enumerating protections can backfire by implying an authority nobody ever handed over"
+        },
+        {
+          "type": "oblique",
+          "q": "the counterintuitive worry that spelling out freedoms makes them easier to lose"
+        }
+      ]
+    },
+    {
+      "id": "franklin-autobiography-01",
+      "slug": "franklin-autobiography",
+      "source": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "kind": "book",
+      "text": "So convenient a thing is it to be a _reasonable creature_, since it enables one to find or make a reason for everything one has a mind to do.",
+      "note": "I have caught myself doing exactly this, working backwards from what I already wanted.",
+      "tags": [
+        "rationalization",
+        "self-deception"
+      ],
+      "summary": "Reason mostly serves appetite: he found a justification for eating fish the moment he wanted to.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "so convenient a thing to be a reasonable creature make a reason"
+        },
+        {
+          "type": "paraphrase",
+          "q": "we can always talk ourselves into whatever we already wanted"
+        },
+        {
+          "type": "oblique",
+          "q": "the excuse he invented for going back on his diet"
+        }
+      ]
+    },
+    {
+      "id": "franklin-autobiography-02",
+      "slug": "franklin-autobiography",
+      "source": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "kind": "book",
+      "text": "It was about this time I conceived the bold and arduous project of arriving at moral perfection.",
+      "note": "",
+      "tags": [
+        "virtue",
+        "self-improvement"
+      ],
+      "summary": "As a young man he set out on a deliberate project to become morally faultless.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "bold and arduous project of arriving at moral perfection"
+        },
+        {
+          "type": "paraphrase",
+          "q": "he set out to stop making any mistakes at all"
+        },
+        {
+          "type": "oblique",
+          "q": "the ambitious self-improvement scheme he started young"
+        }
+      ]
+    },
+    {
+      "id": "franklin-autobiography-03",
+      "slug": "franklin-autobiography",
+      "source": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "kind": "book",
+      "text": "Human felicity is produced not so much by great pieces of good fortune that seldom happen, as by little advantages that occur every day.",
+      "note": "",
+      "tags": [
+        "happiness",
+        "small-things"
+      ],
+      "summary": "Happiness comes from small daily advantages rather than rare strokes of luck.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "human felicity great pieces of good fortune little advantages every day"
+        },
+        {
+          "type": "paraphrase",
+          "q": "wellbeing comes from small routine improvements rather than rare windfalls"
+        },
+        {
+          "type": "oblique",
+          "q": "the idea that ordinary comforts matter more than luck"
+        }
+      ]
+    },
+    {
+      "id": "franklin-autobiography-04",
+      "slug": "franklin-autobiography",
+      "source": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "kind": "book",
+      "text": "If you would know the Value of Money, go and try to borrow some; for, he that goes a borrowing goes a sorrowing.",
+      "note": "",
+      "tags": [
+        "debt",
+        "frugality"
+      ],
+      "summary": "Try borrowing money and you learn what it is really worth; debt brings sorrow.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "know the value of money go and try to borrow some borrowing sorrowing"
+        },
+        {
+          "type": "paraphrase",
+          "q": "asking people for a loan quickly teaches you what cash is really worth"
+        },
+        {
+          "type": "oblique",
+          "q": "the line about how debt makes you miserable"
+        }
+      ]
+    },
+    {
+      "id": "franklin-autobiography-05",
+      "slug": "franklin-autobiography",
+      "source": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "kind": "book",
+      "text": "In reality, there is, perhaps, no one of our natural passions so hard to subdue as _pride_. Disguise it, struggle with it, beat it down, stifle it, mortify it as much as one pleases, it is still alive, and will every now and then peep out and show itself; you will see it, perhaps, often in this history; for, even if I could conceive that I had compleatly overcome it, I should probably be proud of my humility.",
+      "note": "The last clause is the whole trap, and I recognise it every time I feel pleased with my own restraint.",
+      "tags": [
+        "pride",
+        "humility"
+      ],
+      "summary": "Pride is the hardest passion to kill and reappears even in satisfaction at having beaten it.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "no natural passion so hard to subdue as pride"
+        },
+        {
+          "type": "paraphrase",
+          "q": "vanity survives every attempt to crush it and returns disguised as modesty"
+        },
+        {
+          "type": "oblique",
+          "q": "the joke about being smug over how modest you are"
+        }
+      ]
+    },
+    {
+      "id": "franklin-autobiography-06",
+      "slug": "franklin-autobiography",
+      "source": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "kind": "book",
+      "text": "From a child I was fond of reading, and all the little money that came into my hands was ever laid out in books. Pleased with the _Pilgrim's Progress_, my first collection was of John Bunyan's works in separate little volumes.",
+      "note": "",
+      "tags": [
+        "reading",
+        "childhood"
+      ],
+      "summary": "He read compulsively from childhood, spending every coin he had on books.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "from a child fond of reading little money laid out in books"
+        },
+        {
+          "type": "paraphrase",
+          "q": "as a boy he spent everything he had on things to read"
+        },
+        {
+          "type": "oblique",
+          "q": "where his pocket cash always went when he was small"
+        }
+      ]
+    },
+    {
+      "id": "franklin-autobiography-07",
+      "slug": "franklin-autobiography",
+      "source": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "kind": "book",
+      "text": "In 1736 I lost one of my sons, a fine boy of four years old, by the small-pox, taken in the common way. I long regretted bitterly, and still regret that I had not given it to him by inoculation. This I mention for the sake of parents who omit that operation, on the supposition that they should never forgive themselves if a child died under it; my example showing that the regret may be the same either way, and that, therefore, the safer should be chosen.",
+      "note": "I read this the month my daughter was due, and it settled an argument I was having with myself.",
+      "tags": [
+        "grief",
+        "inoculation",
+        "regret"
+      ],
+      "summary": "He lost a son to smallpox for want of inoculation and urges parents to choose the safer risk.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "lost my son small-pox regretted not giving him inoculation"
+        },
+        {
+          "type": "paraphrase",
+          "q": "grief over skipping a preventive medical treatment for a young boy"
+        },
+        {
+          "type": "oblique",
+          "q": "the advice he gives other families about an irreversible choice"
+        }
+      ]
+    },
+    {
+      "id": "franklin-autobiography-08",
+      "slug": "franklin-autobiography",
+      "source": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "kind": "book",
+      "text": "I made it a rule to forbear all direct contradiction to the sentiments of others, and all positive assertion of my own. I even forbid myself, agreeably to the old laws of our Junto, the use of every word or expression in the language that imported a fix'd opinion, such as _certainly, undoubtedly_, etc., and I adopted, instead of them, _I conceive, I apprehend_, or _I imagine_ a thing to be so or so; or it _so appears to me at present_. When another asserted something that I thought an error, I deny'd myself the pleasure of contradicting him abruptly, and of showing immediately some absurdity in his proposition; and in answering I began by observing that in certain cases or circumstances his opinion would be right, but in the present case there _appear'd_ or _seem'd_ to me some difference, etc. I soon found the advantage of this change in my manner; the conversations I engag'd in went on more pleasantly. The modest way in which I propos'd my opinions procur'd them a readier reception and less contradiction; I had less mortification when I was found to be in the wrong, and I more easily prevail'd with others to give up their mistakes and join with me when I happened to be in the right.",
+      "note": "",
+      "tags": [
+        "persuasion",
+        "conversation"
+      ],
+      "summary": "By never flatly contradicting people and speaking tentatively, he found his opinions were accepted far more readily.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "forbear all direct contradiction I conceive I apprehend I imagine"
+        },
+        {
+          "type": "paraphrase",
+          "q": "how softening his phrasing let people accept ideas without a fight"
+        },
+        {
+          "type": "oblique",
+          "q": "the trick of never sounding too sure of yourself in a debate"
+        }
+      ]
+    },
+    {
+      "id": "franklin-autobiography-09",
+      "slug": "franklin-autobiography",
+      "source": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "kind": "book",
+      "text": "When I was a child of seven year old, my friends, on a holiday, filled my pocket with coppers. I went directly to a shop where they sold toys for children; and being charmed with the sound of a _whistle_, that I met by the way in the hands of another boy, I voluntarily offered and gave all my money for one. I then came home, and went whistling all over the house, much pleased with my _whistle_, but disturbing all the family. My brothers, and sisters, and cousins, understanding the bargain I had made, told me I had given four times as much for it as it was worth; put me in mind what good things I might have bought with the rest of the money; and laughed at me so much for my folly, that I cried with vexation; and the reflection gave me more chagrin than the _whistle_ gave me pleasure.",
+      "note": "A cheap lesson that I keep paying for again in adult versions.",
+      "tags": [
+        "value",
+        "regret",
+        "childhood"
+      ],
+      "summary": "A boy overpaid for a whistle and learned for life to weigh what things actually cost him.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "child of seven pocket filled with coppers gave all my money for a whistle"
+        },
+        {
+          "type": "paraphrase",
+          "q": "he vastly overpaid for a noisy trinket as a small kid and felt humiliated"
+        },
+        {
+          "type": "oblique",
+          "q": "the anecdote about regretting a childish purchase"
+        }
+      ]
+    },
+    {
+      "id": "franklin-autobiography-10",
+      "slug": "franklin-autobiography",
+      "source": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "kind": "book",
+      "text": "This article, therefore, cost me so much painful attention, and my faults in it vexed me so much, and I made so little progress in amendment, and had such frequent relapses, that I was almost ready to give up the attempt, and content myself with a faulty character in that respect, like the man who, in buying an ax of a smith, my neighbour, desired to have the whole of its surface as bright as the edge. The smith consented to grind it bright for him if he would turn the wheel; he turn'd, while the smith press'd the broad face of the ax hard and heavily on the stone, which made the turning of it very fatiguing. The man came every now and then from the wheel to see how the work went on, and at length would take his ax as it was, without farther grinding. \"No,\" said the smith, \"turn on, turn on; we shall have it bright by-and-by; as yet, it is only speckled.\" \"Yes,\" says the man, \"_but I think I like a speckled ax best_.\"",
+      "note": "The honest ending to a self-improvement plan: you decide the flaw was fine all along.",
+      "tags": [
+        "order",
+        "giving-up",
+        "habit"
+      ],
+      "summary": "Struggling with order, he nearly settled for a flawed character, like the man who decided he preferred a speckled ax.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "speckled ax best smith grind the whole surface bright"
+        },
+        {
+          "type": "paraphrase",
+          "q": "settling for a half-finished result once the effort stops feeling worth it"
+        },
+        {
+          "type": "oblique",
+          "q": "the parable where someone quits polishing and calls it fine"
+        }
+      ]
+    },
+    {
+      "id": "gervais-principle-01",
+      "slug": "gervais-principle",
+      "source": "The Gervais Principle",
+      "author": "Venkatesh Rao",
+      "kind": "essay",
+      "text": "Idealized organizations are not perfect. They are perfectly pathological.",
+      "note": "This reframed a lot of my frustration at work. I had been treating the mess as a bug.",
+      "tags": [
+        "organizations",
+        "dysfunction"
+      ],
+      "summary": "A perfectly run organisation is not free of dysfunction; dysfunction is exactly what it perfects.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "idealized organizations perfectly pathological"
+        },
+        {
+          "type": "paraphrase",
+          "q": "dysfunction is the built-in end state of a well-run company rather than a flaw in it"
+        },
+        {
+          "type": "oblique",
+          "q": "the claim that companies are broken by design"
+        }
+      ]
+    },
+    {
+      "id": "gervais-principle-02",
+      "slug": "gervais-principle",
+      "source": "The Gervais Principle",
+      "author": "Venkatesh Rao",
+      "kind": "essay",
+      "text": "The Losers are not social losers (as in the opposite of \"cool\"), but people who have struck bad bargains economically - giving up capitalist striving for steady paychecks.",
+      "note": "",
+      "tags": [
+        "losers",
+        "economic-bargain"
+      ],
+      "summary": "Losers in the hierarchy are people who traded a shot at capitalist upside for a reliable salary, not people who are uncool.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "losers are not social losers struck bad bargains paychecks"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the bottom tier of the pyramid is defined by an economic trade, a wage in exchange for ownership",
+          "relevant": [
+            "gervais-principle-02",
+            "gervais-principle-03"
+          ]
+        },
+        {
+          "type": "oblique",
+          "q": "what the word at the base of that triangle actually means"
+        }
+      ]
+    },
+    {
+      "id": "gervais-principle-03",
+      "slug": "gervais-principle",
+      "source": "The Gervais Principle",
+      "author": "Venkatesh Rao",
+      "kind": "essay",
+      "text": "They mortgage their lives away, and hope to die before their money runs out.",
+      "note": "The bleakest sentence in the essay, and the one I recognise in people I know.",
+      "tags": [
+        "debt",
+        "resignation"
+      ],
+      "summary": "Those who traded freedom for a salary spend their lives paying it down, hoping the money outlasts them.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "mortgage their lives away hope to die before the money runs out"
+        },
+        {
+          "type": "paraphrase",
+          "q": "they spend a whole career paying off a deal, betting the cash lasts long enough"
+        },
+        {
+          "type": "oblique",
+          "q": "the grim line about a working life running on borrowed time"
+        }
+      ]
+    },
+    {
+      "id": "gervais-principle-04",
+      "slug": "gervais-principle",
+      "source": "The Gervais Principle",
+      "author": "Venkatesh Rao",
+      "kind": "essay",
+      "text": "The Clueless are the ones who lack the competence to circulate freely through the economy (unlike Sociopaths and Losers), and build up a perverse sense of loyalty to the firm, even when events make it abundantly clear that the firm is not loyal to them. To sustain themselves, they must be capable of fashioning elaborate delusions based on idealized notions of the firm -- the perfectly pathological entities we mentioned. Unless squeezed out by forces they cannot resist, they hang on as long as possible, long after both Sociopaths and Losers have left (in Douglas Adams' vicious history of our planet, humanity was founded by a spaceship full of the Clueless, sent here by scheming Sociopaths). When cast adrift in the open ocean, they are the ones most likely to be utterly destroyed.",
+      "note": "",
+      "tags": [
+        "clueless",
+        "loyalty",
+        "delusion"
+      ],
+      "summary": "Middle managers stay loyal to a firm that is not loyal back, sustained by delusion, and are wrecked when it discards them.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "clueless perverse loyalty to the firm elaborate delusions"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the middle tier is unable to move between employers, so it invents reasons to believe in one"
+        },
+        {
+          "type": "oblique",
+          "q": "why the people stuck in the middle take it hardest when things fall apart"
+        }
+      ]
+    },
+    {
+      "id": "gervais-principle-05",
+      "slug": "gervais-principle",
+      "source": "The Gervais Principle",
+      "author": "Venkatesh Rao",
+      "kind": "essay",
+      "text": "Sociopaths, in their own best interests, knowingly promote over-performing losers into middle-management, groom under-performing losers into sociopaths, and leave the average bare-minimum-effort losers to fend for themselves.",
+      "note": "The whole essay hangs on this sentence. I copied it out before reading the rest.",
+      "tags": [
+        "gervais-principle",
+        "promotion",
+        "hierarchy"
+      ],
+      "summary": "Top players promote the hardest workers into dead-end management, groom cynical slackers as successors, and abandon everyone else.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "sociopaths promote over-performing losers into middle management groom under-performers"
+        },
+        {
+          "type": "paraphrase",
+          "q": "who gets pushed upward in a company and why the reason has nothing to do with merit",
+          "relevant": [
+            "gervais-principle-05",
+            "gervais-principle-06",
+            "gervais-principle-07"
+          ]
+        },
+        {
+          "type": "oblique",
+          "q": "the rule about who actually rises in a company"
+        }
+      ]
+    },
+    {
+      "id": "gervais-principle-06",
+      "slug": "gervais-principle",
+      "source": "The Gervais Principle",
+      "author": "Venkatesh Rao",
+      "kind": "essay",
+      "text": "Scott Adams, seeing a different flaw in the Peter Principle, proposed the Dilbert Principle: that companies tend to systematically promote their least-competent employees to middle management to limit the damage they can do. This again is untrue. The Gervais principle predicts the exact opposite: that the most competent ones will be promoted to middle management.",
+      "note": "",
+      "tags": [
+        "dilbert",
+        "promotion"
+      ],
+      "summary": "Contrary to Dilbert, firms promote their best performers into middle management, not their worst.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "dilbert principle least-competent employees promoted to middle management"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the popular claim that useless staff get kicked upstairs has it backwards"
+        },
+        {
+          "type": "oblique",
+          "q": "the passage disputing that cartoon strip's theory of who gets shunted upstairs"
+        }
+      ]
+    },
+    {
+      "id": "gervais-principle-07",
+      "slug": "gervais-principle",
+      "source": "The Gervais Principle",
+      "author": "Venkatesh Rao",
+      "kind": "essay",
+      "text": "So why is promoting over-performing Losers logical? The simple reason is that if you over-perform at the Loser level, it is clear that you are an idiot. You've already made a bad bargain, and now you're delivering more value than you need to, making your bargain even worse. Unless you very quickly demonstrate that you know your own value by successfully negotiating more money and/or power, you are marked out as an exploitable clueless Loser.",
+      "note": "Explains why the person doing the most work on a team is often the least protected.",
+      "tags": [
+        "overperformance",
+        "exploitation"
+      ],
+      "summary": "Working harder than your pay requires marks you as easy to exploit unless you immediately convert it into money or power.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "over-perform at the Loser level marked as an exploitable clueless Loser"
+        },
+        {
+          "type": "paraphrase",
+          "q": "doing extra unpaid work signals someone who can be taken advantage of"
+        },
+        {
+          "type": "oblique",
+          "q": "why effort past the minimum can backfire"
+        }
+      ]
+    },
+    {
+      "id": "gervais-principle-08",
+      "slug": "gervais-principle",
+      "source": "The Gervais Principle",
+      "author": "Venkatesh Rao",
+      "kind": "essay",
+      "text": "The career of the Loser is the easiest to understand. Having made a bad bargain, and not marked for either Clueless or Sociopath trajectories, he or she must make the best of a bad situation. The most rational thing to do is slack off and do the minimum necessary. Doing more would be a Clueless thing to do.",
+      "note": "",
+      "tags": [
+        "losers",
+        "minimum-effort"
+      ],
+      "summary": "Someone stuck at the bottom does the least they can get away with, which is the rational response to a bad deal.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "career of the Loser slack off do the minimum necessary"
+        },
+        {
+          "type": "paraphrase",
+          "q": "coasting is the sensible reply once you have accepted an unfair trade"
+        },
+        {
+          "type": "oblique",
+          "q": "why quiet coasting at work is sometimes the smart move"
+        }
+      ]
+    },
+    {
+      "id": "gervais-principle-09",
+      "slug": "gervais-principle",
+      "source": "The Gervais Principle",
+      "author": "Venkatesh Rao",
+      "kind": "essay",
+      "text": "The Sociopaths know that the only way to make an organization capable of survival is to buffer the intense chemistry between the producer-Losers and the leader-Sociopaths with enough Clueless padding in the middle to mitigate the risks of business. Without it, the company would explode like a nuclear bomb, rather than generate power steadily like a reactor. On the other hand, the business wouldn't survive very long without enough people actually thinking in cold, calculating ways.",
+      "note": "",
+      "tags": [
+        "middle-management",
+        "organizations"
+      ],
+      "summary": "A layer of middle managers absorbs the friction between owners and workers, turning an explosive mix into steady output.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "Clueless padding buffer between producer-Losers and leader-Sociopaths nuclear bomb reactor"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the tier at the centre exists to damp a reaction that could otherwise blow the firm apart"
+        },
+        {
+          "type": "oblique",
+          "q": "the analogy comparing a firm to a controlled atomic pile"
+        }
+      ]
+    },
+    {
+      "id": "gervais-principle-10",
+      "slug": "gervais-principle",
+      "source": "The Gervais Principle",
+      "author": "Venkatesh Rao",
+      "kind": "essay",
+      "text": "He is oblivious to the fact that the Sociopaths use Powertalk as a coded language with which to simultaneously sustain the (necessary) delusions of the Clueless and communicate with each other.",
+      "note": "I started hearing this in meetings and could not unhear it.",
+      "tags": [
+        "powertalk",
+        "language",
+        "power"
+      ],
+      "summary": "Executives speak in a code that flatters middle managers while carrying a second meaning only other executives hear.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "Powertalk coded language sustain the delusions of the Clueless"
+        },
+        {
+          "type": "paraphrase",
+          "q": "senior people talk in a way that means one thing to insiders and another to everyone below"
+        },
+        {
+          "type": "oblique",
+          "q": "the idea that bosses speak in two registers at once"
+        }
+      ]
+    },
+    {
       "id": "meditations-01",
       "slug": "meditations",
       "source": "Meditations",
@@ -1192,6 +2078,601 @@
       ]
     },
     {
+      "id": "origin-of-species-01",
+      "slug": "origin-of-species",
+      "source": "The Origin of Species",
+      "author": "Charles Darwin",
+      "kind": "book",
+      "text": "Man selects only for his own good; Nature only for that of the being which she tends.",
+      "note": "Reread this after an argument about pedigree dogs: what we breed for and what survival breeds for are not the same thing.",
+      "tags": [
+        "selection",
+        "breeding"
+      ],
+      "summary": "Breeders improve animals for human benefit; nature improves each creature only for its own advantage.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "man selects only for his own good nature only for the being she tends"
+        },
+        {
+          "type": "paraphrase",
+          "q": "who benefits when a breeder shapes an animal versus when the wild does"
+        },
+        {
+          "type": "oblique",
+          "q": "the line contrasting what a breeder wants with what the wild rewards"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-species-02",
+      "slug": "origin-of-species",
+      "source": "The Origin of Species",
+      "author": "Charles Darwin",
+      "kind": "book",
+      "text": "To suppose that the eye with all its inimitable contrivances for adjusting the focus to different distances, for admitting different amounts of light, and for the correction of spherical and chromatic aberration, could have been formed by natural selection, seems, I freely confess, absurd in the highest degree.",
+      "note": "",
+      "tags": [
+        "eye",
+        "complexity",
+        "doubt"
+      ],
+      "summary": "Darwin admits openly that the eye seems far too finely made to be a product of natural selection.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "eye inimitable contrivances focus spherical chromatic aberration absurd"
+        },
+        {
+          "type": "paraphrase",
+          "q": "he concedes that an organ this precise looks impossible to account for by gradual change",
+          "relevant": [
+            "origin-of-species-02",
+            "origin-of-species-04"
+          ]
+        },
+        {
+          "type": "oblique",
+          "q": "the admission that one body part looks too perfect to have come about slowly"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-species-03",
+      "slug": "origin-of-species",
+      "source": "The Origin of Species",
+      "author": "Charles Darwin",
+      "kind": "book",
+      "text": "As buds give rise by growth to fresh buds, and these, if vigorous, branch out and overtop on all sides many a feebler branch, so by generation I believe it has been with the great Tree of Life, which fills with its dead and broken branches the crust of the earth, and covers the surface with its ever-branching and beautiful ramifications.",
+      "note": "The single image that made descent click for me, and most of the tree turns out to be dead wood.",
+      "tags": [
+        "tree-of-life",
+        "descent",
+        "extinction"
+      ],
+      "summary": "Living things branch like a tree whose dead limbs are the extinct species buried in the ground.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "buds branch out great tree of life dead and broken branches crust of the earth"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the image of one spreading plant standing for how every organism is related"
+        },
+        {
+          "type": "oblique",
+          "q": "that famous image of everything alive sprouting from one trunk"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-species-04",
+      "slug": "origin-of-species",
+      "source": "The Origin of Species",
+      "author": "Charles Darwin",
+      "kind": "book",
+      "text": "If it could be demonstrated that any complex organ existed, which could not possibly have been formed by numerous, successive, slight modifications, my theory would absolutely break down.",
+      "note": "This is the sentence I quote whenever someone tells me evolution cannot be tested.",
+      "tags": [
+        "falsifiability",
+        "theory"
+      ],
+      "summary": "He names the finding that would refute him: an organ unreachable by many small inherited steps.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "complex organ numerous successive slight modifications theory would absolutely break down"
+        },
+        {
+          "type": "paraphrase",
+          "q": "he states the evidence that would destroy his argument outright"
+        },
+        {
+          "type": "oblique",
+          "q": "the line naming the one discovery that sinks his entire case"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-species-05",
+      "slug": "origin-of-species",
+      "source": "The Origin of Species",
+      "author": "Charles Darwin",
+      "kind": "book",
+      "text": "Hence, as more individuals are produced than can possibly survive, there must in every case be a struggle for existence, either one individual with another of the same species, or with the individuals of distinct species, or with the physical conditions of life. It is the doctrine of Malthus applied with manifold force to the whole animal and vegetable kingdoms; for in this case there can be no artificial increase of food, and no prudential restraint from marriage.",
+      "note": "",
+      "tags": [
+        "malthus",
+        "overpopulation",
+        "struggle"
+      ],
+      "summary": "More organisms are born than can survive, so competition is unavoidable: Malthus applied to every plant and animal.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "more individuals produced than can possibly survive struggle for existence doctrine of Malthus"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why rivalry becomes unavoidable when births outrun what the land offers"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit about too many mouths and never enough to go round"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-species-06",
+      "slug": "origin-of-species",
+      "source": "The Origin of Species",
+      "author": "Charles Darwin",
+      "kind": "book",
+      "text": "I will not attempt any definition of instinct. It would be easy to show that several distinct mental actions are commonly embraced by this term; but every one understands what is meant, when it is said that instinct impels the cuckoo to migrate and to lay her eggs in other birds’ nests. An action, which we ourselves require experience to enable us to perform, when performed by an animal, more especially by a very young one, without experience, and when performed by many individuals in the same way, without their knowing for what purpose it is performed, is usually said to be instinctive.",
+      "note": "",
+      "tags": [
+        "instinct",
+        "cuckoo"
+      ],
+      "summary": "He declines to define instinct, pointing instead to acts done correctly by inexperienced creatures that cannot know why.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "definition of instinct cuckoo migrate lay her eggs in other birds nests"
+        },
+        {
+          "type": "paraphrase",
+          "q": "what makes behaviour count as inborn rather than learned"
+        },
+        {
+          "type": "oblique",
+          "q": "the part where he refuses to pin down what a hardwired urge even is"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-species-07",
+      "slug": "origin-of-species",
+      "source": "The Origin of Species",
+      "author": "Charles Darwin",
+      "kind": "book",
+      "text": "Nothing is easier than to admit in words the truth of the universal struggle for life, or more difficult—at least I found it so—than constantly to bear this conclusion in mind. Yet unless it be thoroughly engrained in the mind, the whole economy of nature, with every fact on distribution, rarity, abundance, extinction, and variation, will be dimly seen or quite misunderstood.",
+      "note": "I catch myself doing exactly this, agreeing that nature is competitive and then looking at a garden as if it were peaceful.",
+      "tags": [
+        "struggle",
+        "attention"
+      ],
+      "summary": "Agreeing that everything competes is easy; holding that fact in view while observing nature is the hard part.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "nothing is easier than to admit in words the universal struggle for life difficult to bear in mind"
+        },
+        {
+          "type": "paraphrase",
+          "q": "agreeing costs little; keeping the idea alive while you watch a meadow is what fails"
+        },
+        {
+          "type": "oblique",
+          "q": "the warning that agreeing is not the same as remembering"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-species-08",
+      "slug": "origin-of-species",
+      "source": "The Origin of Species",
+      "author": "Charles Darwin",
+      "kind": "book",
+      "text": "For my part, following out Lyell’s metaphor, I look at the geological record as a history of the world imperfectly kept and written in a changing dialect. Of this history we possess the last volume alone, relating only to two or three countries. Of this volume, only here and there a short chapter has been preserved, and of each page, only here and there a few lines. Each word of the slowly-changing language, more or less different in the successive chapters, may represent the forms of life, which are entombed in our consecutive formations, and which falsely appear to have been abruptly introduced.",
+      "note": "",
+      "tags": [
+        "fossil-record",
+        "evidence"
+      ],
+      "summary": "Fossil evidence survives only in scraps, so gaps in it are expected rather than a case against gradual descent.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "geological record history of the world imperfectly kept written in a changing dialect last volume"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why absent fossils are exactly what a patchy archive should show"
+        },
+        {
+          "type": "oblique",
+          "q": "the comparison of rock layers to a book missing most of its pages"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-species-09",
+      "slug": "origin-of-species",
+      "source": "The Origin of Species",
+      "author": "Charles Darwin",
+      "kind": "book",
+      "text": "It is interesting to contemplate a tangled bank, clothed with many plants of many kinds, with birds singing on the bushes, with various insects flitting about, and with worms crawling through the damp earth, and to reflect that these elaborately constructed forms, so different from each other, and dependent upon each other in so complex a manner, have all been produced by laws acting around us. These laws, taken in the largest sense, being Growth with reproduction; Inheritance which is almost implied by reproduction; Variability from the indirect and direct action of the conditions of life, and from use and disuse; a Ratio of Increase so high as to lead to a Struggle for Life, and as a consequence to Natural Selection, entailing Divergence of Character and the Extinction of less improved forms. Thus, from the war of nature, from famine and death, the most exalted object which we are capable of conceiving, namely, the production of the higher animals, directly follows. There is grandeur in this view of life, with its several powers, having been originally breathed by the Creator into a few forms or into one; and that, whilst this planet has gone circling on according to the fixed law of gravity, from so simple a beginning endless forms most beautiful and most wonderful have been, and are being evolved.",
+      "note": "Read this one out loud on a walk and it still gets me.",
+      "tags": [
+        "grandeur",
+        "laws",
+        "ecology"
+      ],
+      "summary": "A handful of laws, working through famine and death, produce endless beautiful forms; Darwin finds that view grand.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "tangled bank worms crawling damp earth grandeur in this view of life endless forms most beautiful"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the closing image of ordinary undergrowth explained entirely by a short list of rules"
+        },
+        {
+          "type": "oblique",
+          "q": "the ending about a messy hedgerow and how much wonder it holds"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-species-10",
+      "slug": "origin-of-species",
+      "source": "The Origin of Species",
+      "author": "Charles Darwin",
+      "kind": "book",
+      "text": "In considering the distribution of organic beings over the face of the globe, the first great fact which strikes us is, that neither the similarity nor the dissimilarity of the inhabitants of various regions can be wholly accounted for by climatal and other physical conditions. Of late, almost every author who has studied the subject has come to this conclusion. The case of America alone would almost suffice to prove its truth; for if we exclude the arctic and northern temperate parts, all authors agree that one of the most fundamental divisions in geographical distribution is that between the New and Old Worlds; yet if we travel over the vast American continent, from the central parts of the United States to its extreme southern point, we meet with the most diversified conditions; humid districts, arid deserts, lofty mountains, grassy plains, forests, marshes, lakes and great rivers, under almost every temperature. There is hardly a climate or condition in the Old World which cannot be paralleled in the New—at least so closely as the same species generally require.",
+      "note": "",
+      "tags": [
+        "biogeography",
+        "climate"
+      ],
+      "summary": "Matching climates on separate continents hold utterly unlike creatures, so physical conditions alone cannot explain where life occurs.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "distribution of organic beings over the globe similarity dissimilarity of inhabitants climatal physical conditions"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why matching weather in two far apart lands still yields completely unlike creatures"
+        },
+        {
+          "type": "oblique",
+          "q": "the argument that where something lives depends more on history than on weather"
+        }
+      ]
+    },
+    {
+      "id": "pride-and-prejudice-01",
+      "slug": "pride-and-prejudice",
+      "source": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "kind": "book",
+      "text": "It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife.",
+      "note": "The most quoted sentence in English and I had forgotten it is a joke at the neighbours' expense, not the bachelor's.",
+      "tags": [
+        "marriage",
+        "irony"
+      ],
+      "summary": "Everyone around a rich bachelor decides on his behalf that he is looking for a wife.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "truth universally acknowledged single man good fortune want of a wife"
+        },
+        {
+          "type": "paraphrase",
+          "q": "society assumes every rich unmarried gentleman is shopping for a bride"
+        },
+        {
+          "type": "oblique",
+          "q": "the famous opening line everybody quotes about eligible bachelors"
+        }
+      ]
+    },
+    {
+      "id": "pride-and-prejudice-02",
+      "slug": "pride-and-prejudice",
+      "source": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "kind": "book",
+      "text": "Without thinking highly either of men or of matrimony, marriage had always been her object: it was the only honourable provision for well-educated young women of small fortune, and, however uncertain of giving happiness, must be their pleasantest preservative from want.",
+      "note": "",
+      "tags": [
+        "marriage",
+        "security",
+        "pragmatism"
+      ],
+      "summary": "For an educated woman with no money, a husband was the only respectable defence against poverty.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "marriage her object only honourable provision well-educated young women small fortune"
+        },
+        {
+          "type": "paraphrase",
+          "q": "she wed for financial safety rather than affection"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit explaining why a sensible friend settled for a dull husband"
+        }
+      ]
+    },
+    {
+      "id": "pride-and-prejudice-03",
+      "slug": "pride-and-prejudice",
+      "source": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "kind": "book",
+      "text": "Happiness in marriage is entirely a matter of chance.",
+      "note": "I disagreed with this at twenty and I am no longer sure I do.",
+      "tags": [
+        "marriage",
+        "luck"
+      ],
+      "summary": "Marital happiness is luck, and no amount of courtship can predict it.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "happiness in marriage entirely a matter of chance"
+        },
+        {
+          "type": "paraphrase",
+          "q": "whether a union turns out well is mostly luck"
+        },
+        {
+          "type": "oblique",
+          "q": "someone arguing that wedding well is basically a coin toss"
+        }
+      ]
+    },
+    {
+      "id": "pride-and-prejudice-04",
+      "slug": "pride-and-prejudice",
+      "source": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "kind": "book",
+      "text": "The more I see of the world the more am I dissatisfied with it; and every day confirms my belief of the inconsistency of all human characters, and of the little dependence that can be placed on the appearance of either merit or sense.",
+      "note": "",
+      "tags": [
+        "disillusionment",
+        "character"
+      ],
+      "summary": "The longer she watches people, the less she trusts anyone to be consistent or as good as they seem.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "the more I see of the world dissatisfied inconsistency of all human characters"
+        },
+        {
+          "type": "paraphrase",
+          "q": "growing older has taught her to distrust how people present themselves"
+        },
+        {
+          "type": "oblique",
+          "q": "that line about losing faith in people as you get older"
+        }
+      ]
+    },
+    {
+      "id": "pride-and-prejudice-05",
+      "slug": "pride-and-prejudice",
+      "source": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "kind": "book",
+      "text": "Vanity and pride are different things, though the words are often used synonymously. A person may be proud without being vain. Pride relates more to our opinion of ourselves; vanity to what we would have others think of us.”",
+      "note": "I have used this distinction in arguments more than once and never credited the source.",
+      "tags": [
+        "pride",
+        "vanity"
+      ],
+      "summary": "Pride is your own estimate of yourself; vanity is your hunger for everyone else's.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "vanity and pride are different things proud without being vain"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the difference between valuing yourself and needing to be admired"
+        },
+        {
+          "type": "oblique",
+          "q": "someone drawing a fine distinction between two terms we treat as identical"
+        }
+      ]
+    },
+    {
+      "id": "pride-and-prejudice-06",
+      "slug": "pride-and-prejudice",
+      "source": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "kind": "book",
+      "text": "In vain have I struggled. It will not do. My feelings will not be repressed.",
+      "note": "",
+      "tags": [
+        "confession",
+        "love"
+      ],
+      "summary": "He admits he fought his own attachment to her and lost.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "in vain have I struggled my feelings will not be repressed"
+        },
+        {
+          "type": "paraphrase",
+          "q": "he admits he can no longer hold back what he feels"
+        },
+        {
+          "type": "oblique",
+          "q": "the abrupt opening of a disastrous first proposal"
+        }
+      ]
+    },
+    {
+      "id": "pride-and-prejudice-07",
+      "slug": "pride-and-prejudice",
+      "source": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "kind": "book",
+      "text": "She began now to comprehend that he was exactly the man who, in disposition and talents, would most suit her. His understanding and temper, though unlike her own, would have answered all her wishes. It was an union that must have been to the advantage of both: by her ease and liveliness, his mind might have been softened, his manners improved; and from his judgment, information, and knowledge of the world, she must have received benefit of greater importance.",
+      "note": "",
+      "tags": [
+        "regret",
+        "compatibility"
+      ],
+      "summary": "She sees too late that his character and hers would have corrected each other.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "exactly the man who in disposition and talents would most suit her"
+        },
+        {
+          "type": "paraphrase",
+          "q": "she recognises the pairing could have worked to the good of each side"
+        },
+        {
+          "type": "oblique",
+          "q": "the moment she admits the match she turned down was the right one",
+          "relevant": [
+            "pride-and-prejudice-07",
+            "pride-and-prejudice-10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pride-and-prejudice-08",
+      "slug": "pride-and-prejudice",
+      "source": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "kind": "book",
+      "text": "Between him and Darcy there was a very steady friendship, in spite of a great opposition of character. Bingley was endeared to Darcy by the easiness, openness, and ductility of his temper, though no disposition could offer a greater contrast to his own, and though with his own he never appeared dissatisfied. On the strength of Darcy’s regard, Bingley had the firmest reliance, and of his judgment the highest opinion. In understanding, Darcy was the superior. Bingley was by no means deficient; but Darcy was clever. He was at the same time haughty, reserved, and fastidious; and his manners, though well bred, were not inviting. In that respect his friend had greatly the advantage. Bingley was sure of being liked wherever he appeared; Darcy was continually giving offence.",
+      "note": "A whole friendship sketched in eight sentences, and both men are complete by the end of it.",
+      "tags": [
+        "friendship",
+        "temperament",
+        "contrast"
+      ],
+      "summary": "Two close friends of opposite temper: one cleverer but forbidding, the other less able but liked everywhere.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "steady friendship opposition of character haughty reserved and fastidious giving offence"
+        },
+        {
+          "type": "paraphrase",
+          "q": "an unlikely pair whose sociability and coldness balance each side"
+        },
+        {
+          "type": "oblique",
+          "q": "the comparison of two men who get along despite opposite personalities"
+        }
+      ]
+    },
+    {
+      "id": "pride-and-prejudice-09",
+      "slug": "pride-and-prejudice",
+      "source": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "kind": "book",
+      "text": "When Elizabeth had rejoiced over Wickham’s departure, she found little other cause for satisfaction in the loss of the regiment. Their parties abroad were less varied than before; and at home she had a mother and sister, whose constant repinings at the dulness of everything around them threw a real gloom over their domestic circle; and, though Kitty might in time regain her natural degree of sense, since the disturbers of her brain were removed, her other sister, from whose disposition greater evil might be apprehended, was likely to be hardened in all her folly and assurance, by a situation of such double danger as a watering-place and a camp. Upon the whole, therefore, she found, what has been sometimes found before, that an event to which she had looked forward with impatient desire, did not, in taking place, bring all the satisfaction she had promised herself. It was consequently necessary to name some other period for the commencement of actual felicity; to have some other point on which her wishes and hopes might be fixed, and by again enjoying the pleasure of anticipation, console herself for the present, and prepare for another disappointment. Her tour to the Lakes was now the object of her happiest thoughts: it was her best consolation for all the uncomfortable hours which the discontentedness of her mother and Kitty made inevitable; and could she have included Jane in the scheme, every part of it would have been perfect.",
+      "note": "This is the clearest description I have read of my own habit of moving the finish line the moment I reach it.",
+      "tags": [
+        "anticipation",
+        "disappointment"
+      ],
+      "summary": "Getting what she had longed for felt flat, so she at once fixed her hopes on the next thing.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "an event looked forward to with impatient desire did not bring all the satisfaction"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the thing she craved arrived and fell flat, so she craved the next"
+        },
+        {
+          "type": "oblique",
+          "q": "why looking ahead to a treat beats having it"
+        }
+      ]
+    },
+    {
+      "id": "pride-and-prejudice-10",
+      "slug": "pride-and-prejudice",
+      "source": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "kind": "book",
+      "text": "From such a connection she could not wonder that he should shrink. The wish of procuring her regard, which she had assured herself of his feeling in Derbyshire, could not in rational expectation survive such a blow as this. She was humbled, she was grieved; she repented, though she hardly knew of what. She became jealous of his esteem, when she could no longer hope to be benefited by it. She wanted to hear of him, when there seemed the least chance of gaining intelligence. She was convinced that she could have been happy with him, when it was no longer likely they should meet.",
+      "note": "",
+      "tags": [
+        "regret",
+        "love",
+        "loss"
+      ],
+      "summary": "Only once his affection seemed gone for good did she understand how much she had wanted it.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "she became jealous of his esteem when she could no longer hope to be benefited"
+        },
+        {
+          "type": "paraphrase",
+          "q": "his good opinion started to matter precisely once it was beyond reach"
+        },
+        {
+          "type": "oblique",
+          "q": "the passage about valuing someone only after the door closes"
+        }
+      ]
+    },
+    {
       "id": "product-market-fit-01",
       "slug": "product-market-fit",
       "source": "Product/Market Fit",
@@ -1484,6 +2965,599 @@
         {
           "type": "oblique",
           "q": "the reassuring ending for people whose idea hasn't taken off"
+        }
+      ]
+    },
+    {
+      "id": "salary-negotiation-01",
+      "slug": "salary-negotiation",
+      "source": "Salary Negotiation",
+      "author": "Patrick McKenzie",
+      "kind": "essay",
+      "text": "Your salary negotiation — which routinely takes less than 5 minutes to conclude — has an outsized influence on what your compensation is.",
+      "note": "I spent six weeks on the interview loop and about four minutes on the part that actually set my pay.",
+      "tags": [
+        "compensation",
+        "leverage"
+      ],
+      "summary": "A conversation lasting only a few minutes decides a disproportionate share of what you earn.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "salary negotiation five minutes outsized influence compensation"
+        },
+        {
+          "type": "paraphrase",
+          "q": "a brief exchange that shapes how much money you make for years"
+        },
+        {
+          "type": "oblique",
+          "q": "the short talk that ends up deciding most of my income"
+        }
+      ]
+    },
+    {
+      "id": "salary-negotiation-02",
+      "slug": "salary-negotiation",
+      "source": "Salary Negotiation",
+      "author": "Patrick McKenzie",
+      "kind": "essay",
+      "text": "Virtually any amount of money available to you personally is mouse droppings to your prospective employer .",
+      "note": "",
+      "tags": [
+        "employer-costs",
+        "asking"
+      ],
+      "summary": "Sums that feel large to you are trivial to the company, so asking for them causes no offence.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "virtually any amount of money is mouse droppings to your prospective employer"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the raise you want is a rounding error on the company books"
+        },
+        {
+          "type": "oblique",
+          "q": "why a firm barely notices the extra few thousand I asked for"
+        }
+      ]
+    },
+    {
+      "id": "salary-negotiation-03",
+      "slug": "salary-negotiation",
+      "source": "Salary Negotiation",
+      "author": "Patrick McKenzie",
+      "kind": "essay",
+      "text": "You will not be blackballed for negotiating.",
+      "note": "This is the sentence I reread every time I convince myself that pushing back will cost me the job.",
+      "tags": [
+        "fear",
+        "reputation"
+      ],
+      "summary": "Bargaining over an offer does not get you quietly blacklisted; nobody holds it against you afterwards.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "you will not be blackballed for negotiating"
+        },
+        {
+          "type": "paraphrase",
+          "q": "asking for more money never gets you quietly ruled out of the industry",
+          "relevant": [
+            "salary-negotiation-03",
+            "salary-negotiation-08"
+          ]
+        },
+        {
+          "type": "oblique",
+          "q": "does pushing back on an offer get you quietly punished afterwards"
+        }
+      ]
+    },
+    {
+      "id": "salary-negotiation-04",
+      "slug": "salary-negotiation",
+      "source": "Salary Negotiation",
+      "author": "Patrick McKenzie",
+      "kind": "essay",
+      "text": "It is a seller’s market for talent right now: sell to someone who is happy to buy.",
+      "note": "",
+      "tags": [
+        "market",
+        "walking-away"
+      ],
+      "summary": "Skilled workers are in demand, so hold out for an employer who is glad to hire you.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "seller's market for talent sell to someone who is happy to buy"
+        },
+        {
+          "type": "paraphrase",
+          "q": "demand for skilled people is high, so choose an employer eager to hire you"
+        },
+        {
+          "type": "oblique",
+          "q": "the line about conditions favouring workers over companies"
+        }
+      ]
+    },
+    {
+      "id": "salary-negotiation-05",
+      "slug": "salary-negotiation",
+      "source": "Salary Negotiation",
+      "author": "Patrick McKenzie",
+      "kind": "essay",
+      "text": "First, get into the habit of seeing employees like employers see them: in terms of fully-loaded costs. To hire someone you need to pay for their salary, true, but you also have taxes, a benefits package, employer contributions to retirement, healthcare, that free soda your HR department loves mentioning in the job ads, and what have you.",
+      "note": "Reframing my salary as roughly half of what I cost made the number feel much less enormous.",
+      "tags": [
+        "fully-loaded-cost",
+        "employer-view"
+      ],
+      "summary": "An employee's real price to a company includes taxes, benefits and perks, not only the wage on the offer.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "fully-loaded costs employees taxes benefits package retirement healthcare"
+        },
+        {
+          "type": "paraphrase",
+          "q": "what a worker actually sets a firm back beyond the headline wage"
+        },
+        {
+          "type": "oblique",
+          "q": "the part about how much a new worker really sets a business back each year"
+        }
+      ]
+    },
+    {
+      "id": "salary-negotiation-06",
+      "slug": "salary-negotiation",
+      "source": "Salary Negotiation",
+      "author": "Patrick McKenzie",
+      "kind": "essay",
+      "text": "You know what people find persuasive? Their own words. People love their own words.",
+      "note": "",
+      "tags": [
+        "persuasion",
+        "language"
+      ],
+      "summary": "People are most convinced by their own phrasing, so echo the language they used back to them.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "you know what people find persuasive their own words"
+        },
+        {
+          "type": "paraphrase",
+          "q": "repeat the exact language someone used and they agree more readily"
+        },
+        {
+          "type": "oblique",
+          "q": "the trick about mirroring somebody's phrasing back at them"
+        }
+      ]
+    },
+    {
+      "id": "salary-negotiation-07",
+      "slug": "salary-negotiation",
+      "source": "Salary Negotiation",
+      "author": "Patrick McKenzie",
+      "kind": "essay",
+      "text": "Every handbook on negotiation and every blog post will tell you not to give a number first. This advice is almost always right. It is so right, you have to construct crazy hypotheticals to find edge cases where it would not be right.",
+      "note": "",
+      "tags": [
+        "anchoring",
+        "first-number"
+      ],
+      "summary": "Never name a figure first; the rule holds except in contrived edge cases.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "every handbook says do not give a number first"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why you should let the other side put a figure on the table before you do",
+          "relevant": [
+            "salary-negotiation-07",
+            "salary-negotiation-09"
+          ]
+        },
+        {
+          "type": "oblique",
+          "q": "the rule about who should name a price at the start"
+        }
+      ]
+    },
+    {
+      "id": "salary-negotiation-08",
+      "slug": "salary-negotiation",
+      "source": "Salary Negotiation",
+      "author": "Patrick McKenzie",
+      "kind": "essay",
+      "text": "The second implication is that the inner serf worrying “If I even attempt to negotiate this, the deal will fall through” is worrying for nothing. They’ve got thousands invested in this discussion by this point. They want you. The absolute worst outcome of negotiating an offer in good faith is that you will get exactly the contents of that offer. Let me say that again for emphasis: negotiating never makes (worthwhile) offers worse . This means you need what political scientists call a commitment strategy: you always, as a matter of policy, negotiate all offers.",
+      "note": "The commitment-strategy framing is what finally made me stop deciding case by case whether to negotiate.",
+      "tags": [
+        "commitment-strategy",
+        "sunk-cost"
+      ],
+      "summary": "The company has already sunk money into you, so bargaining in good faith can only leave the offer unchanged or better.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "negotiating never makes worthwhile offers worse commitment strategy"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the downside of asking for more is simply keeping what they already put on the table"
+        },
+        {
+          "type": "oblique",
+          "q": "why haggling can't cost me anything once they have decided to hire me",
+          "relevant": [
+            "salary-negotiation-08",
+            "salary-negotiation-03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salary-negotiation-09",
+      "slug": "salary-negotiation",
+      "source": "Salary Negotiation",
+      "author": "Patrick McKenzie",
+      "kind": "essay",
+      "text": "Ramit Sethi (more on him later) introduced me to a concept that he calls Competence Triggers: basically, if you have to judge someone’s skill based on a series of brief interactions, you’re going to pattern match their behavior against other people who you like. When people with hiring authority think of winners, they think of people like them who live and breathe this business thing. They negotiate things as a matter of course: that is a major portion of the value they bring to the company. Volunteering a number when asked says the same thing to people with hiring authority that flunking FizzBuzz says to an engineer: this person may be a wonderful snowflake in other regards, but on the thing I care about, they’re catastrophically incompetent. It will also cause them to retroactively question competencies they’d previously credited you with.",
+      "note": "",
+      "tags": [
+        "competence-triggers",
+        "perception"
+      ],
+      "summary": "Hiring managers read a refusal to bargain as incompetence, because the people they respect treat dealmaking as routine.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "competence triggers volunteering a number flunking fizzbuzz hiring authority"
+        },
+        {
+          "type": "paraphrase",
+          "q": "caving instantly on money makes decision makers doubt your other abilities"
+        },
+        {
+          "type": "oblique",
+          "q": "why a quick yes to the first offer damages how they see you"
+        }
+      ]
+    },
+    {
+      "id": "salary-negotiation-10",
+      "slug": "salary-negotiation",
+      "source": "Salary Negotiation",
+      "author": "Patrick McKenzie",
+      "kind": "essay",
+      "text": "You should steal this tactic. You are an expert in your own skill set, life story, and (ideally) value you can create for the company. However, the person you are talking to is not. If they ever resist about something which you want, consider reaching into the treasure chest that they are buying mostly blind and revealing one of the many glittering jewels inside. They are going to get them all anyhow if they buy the chest, but each one you bring out decreases the perceived risk of buying it and therefor increases its perceived value.",
+      "note": "I now keep two or three achievements in reserve specifically for the moment the number stalls.",
+      "tags": [
+        "framing",
+        "perceived-value"
+      ],
+      "summary": "When they push back, reveal another strength they had not priced in; each disclosure lowers their risk and raises your worth.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "treasure chest glittering jewels perceived risk perceived value"
+        },
+        {
+          "type": "paraphrase",
+          "q": "hold some of your strengths in reserve and disclose them when the other side pushes back"
+        },
+        {
+          "type": "oblique",
+          "q": "the metaphor about holding a few good cards until they hesitate"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-01",
+      "slug": "sherlock-holmes",
+      "source": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "kind": "book",
+      "text": "You see, but you do not observe. The distinction is clear.",
+      "note": "I reread this every time I catch myself scanning a page instead of actually reading it.",
+      "tags": [
+        "observation",
+        "attention"
+      ],
+      "summary": "Passing something a hundred times is not the same as noticing it; attention, not eyesight, is the difference.",
+      "chapter": "I. A SCANDAL IN BOHEMIA",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "you see but you do not observe the distinction is clear"
+        },
+        {
+          "type": "paraphrase",
+          "q": "looking at something is different from taking in what it contains"
+        },
+        {
+          "type": "oblique",
+          "q": "the difference between glancing at things and actually paying attention"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-02",
+      "slug": "sherlock-holmes",
+      "source": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "kind": "book",
+      "text": "It is a capital mistake to theorise before one has data. Insensibly one begins to twist facts to suit theories, instead of theories to suit facts.",
+      "note": "",
+      "tags": [
+        "evidence",
+        "reasoning"
+      ],
+      "summary": "Forming a theory before gathering evidence makes you bend the facts until they fit the theory.",
+      "chapter": "I. A SCANDAL IN BOHEMIA",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "capital mistake to theorise before one has data twist facts to suit theories"
+        },
+        {
+          "type": "paraphrase",
+          "q": "building an explanation first quietly corrupts how you read the evidence"
+        },
+        {
+          "type": "oblique",
+          "q": "the warning about deciding your conclusion in advance"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-03",
+      "slug": "sherlock-holmes",
+      "source": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "kind": "book",
+      "text": "As a rule,” said Holmes, “the more bizarre a thing is the less mysterious it proves to be.",
+      "note": "",
+      "tags": [
+        "crime",
+        "deduction"
+      ],
+      "summary": "The stranger a case looks, the more easily it usually gives way under examination.",
+      "chapter": "II. THE RED-HEADED LEAGUE",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "as a rule the more bizarre a thing is the less mysterious it proves to be"
+        },
+        {
+          "type": "paraphrase",
+          "q": "outlandish cases tend to be easier to solve than dull ones"
+        },
+        {
+          "type": "oblique",
+          "q": "the idea that ordinary crimes are the hardest ones to crack"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-04",
+      "slug": "sherlock-holmes",
+      "source": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "kind": "book",
+      "text": "It is quite a three pipe problem, and I beg that you won’t speak to me for fifty minutes.”",
+      "note": "I have started calling my hardest work sessions three-pipe problems, which helps more than it should.",
+      "tags": [
+        "concentration",
+        "method"
+      ],
+      "summary": "He measures a case by how long he must sit smoking in unbroken silence.",
+      "chapter": "II. THE RED-HEADED LEAGUE",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "three pipe problem beg that you won't speak to me for fifty minutes"
+        },
+        {
+          "type": "paraphrase",
+          "q": "he asks to be left alone in silence while he thinks it through"
+        },
+        {
+          "type": "oblique",
+          "q": "how he measured the difficulty of a case by tobacco"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-05",
+      "slug": "sherlock-holmes",
+      "source": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "kind": "book",
+      "text": "My dear fellow,” said Sherlock Holmes as we sat on either side of the fire in his lodgings at Baker Street, “life is infinitely stranger than anything which the mind of man could invent. We would not dare to conceive the things which are really mere commonplaces of existence.",
+      "note": "This is why I stopped apologising for the coincidences in the stories I tell about my own life.",
+      "tags": [
+        "reality",
+        "imagination"
+      ],
+      "summary": "Real life throws up things far stranger than anything a writer would dare to invent.",
+      "chapter": "III. A CASE OF IDENTITY",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "life is infinitely stranger than anything which the mind of man could invent"
+        },
+        {
+          "type": "paraphrase",
+          "q": "reality produces situations no novelist would risk putting on the page"
+        },
+        {
+          "type": "oblique",
+          "q": "the claim that truth beats fiction for sheer oddity"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-06",
+      "slug": "sherlock-holmes",
+      "source": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "kind": "book",
+      "text": "It has long been an axiom of mine that the little things are infinitely the most important.",
+      "note": "",
+      "tags": [
+        "detail",
+        "method"
+      ],
+      "summary": "The smallest, most easily dismissed particulars are the ones that carry the greatest weight.",
+      "chapter": "III. A CASE OF IDENTITY",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "long been an axiom of mine that the little things are infinitely the most important"
+        },
+        {
+          "type": "paraphrase",
+          "q": "tiny particulars matter far more than the large obvious ones"
+        },
+        {
+          "type": "oblique",
+          "q": "the idea that trivial-seeming particulars decide everything"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-07",
+      "slug": "sherlock-holmes",
+      "source": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "kind": "book",
+      "text": "There is nothing more deceptive than an obvious fact,” he answered, laughing.",
+      "note": "",
+      "tags": [
+        "evidence",
+        "assumptions"
+      ],
+      "summary": "Something that looks self-evident is the most misleading thing a case can offer.",
+      "chapter": "IV. THE BOSCOMBE VALLEY MYSTERY",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "nothing more deceptive than an obvious fact"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the plainest-seeming evidence is what most reliably leads you astray"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit warning that easy answers are usually traps"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-08",
+      "slug": "sherlock-holmes",
+      "source": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "kind": "book",
+      "text": "The ideal reasoner,” he remarked, “would, when he had once been shown a single fact in all its bearings, deduce from it not only all the chain of events which led up to it but also all the results which would follow from it. As Cuvier could correctly describe a whole animal by the contemplation of a single bone, so the observer who has thoroughly understood one link in a series of incidents should be able to accurately state all the other ones, both before and after. We have not yet grasped the results which the reason alone can attain to. Problems may be solved in the study which have baffled all those who have sought a solution by the aid of their senses. To carry the art, however, to its highest pitch, it is necessary that the reasoner should be able to utilise all the facts which have come to his knowledge; and this in itself implies, as you will readily see, a possession of all knowledge, which, even in these days of free education and encyclopædias, is a somewhat rare accomplishment.",
+      "note": "The Cuvier comparison does all the work here; it makes an impossible standard feel almost reachable.",
+      "tags": [
+        "deduction",
+        "inference"
+      ],
+      "summary": "A perfect reasoner would work an entire chain of causes and consequences out of one thoroughly understood fact.",
+      "chapter": "V. THE FIVE ORANGE PIPS",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "the ideal reasoner shown a single fact in all its bearings deduce the whole chain of events"
+        },
+        {
+          "type": "paraphrase",
+          "q": "someone thinking well enough could unfold everything before and after from a single understood detail"
+        },
+        {
+          "type": "oblique",
+          "q": "that passage about perfect inference from a tiny scrap"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-09",
+      "slug": "sherlock-holmes",
+      "source": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "kind": "book",
+      "text": "Upper Swandam Lane is a vile alley lurking behind the high wharves which line the north side of the river to the east of London Bridge. Between a slop-shop and a gin-shop, approached by a steep flight of steps leading down to a black gap like the mouth of a cave, I found the den of which I was in search. Ordering my cab to wait, I passed down the steps, worn hollow in the centre by the ceaseless tread of drunken feet; and by the light of a flickering oil-lamp above the door I found the latch and made my way into a long, low room, thick and heavy with the brown opium smoke, and terraced with wooden berths, like the forecastle of an emigrant ship. Through the gloom one could dimly catch a glimpse of bodies lying in strange fantastic poses, bowed shoulders, bent knees, heads thrown back, and chins pointing upward, with here and there a dark, lack-lustre eye turned upon the newcomer.",
+      "note": "",
+      "tags": [
+        "london",
+        "opium",
+        "description"
+      ],
+      "summary": "Watson descends from a squalid riverside alley into an opium den full of smoke, wooden berths and stupefied bodies.",
+      "chapter": "VI. THE MAN WITH THE TWISTED LIP",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "Upper Swandam Lane vile alley opium den wooden berths forecastle of an emigrant ship"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the narrator goes down some steps into a dim dockside drug house"
+        },
+        {
+          "type": "oblique",
+          "q": "the description of that grim waterfront drug place he visited"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-10",
+      "slug": "sherlock-holmes",
+      "source": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "kind": "book",
+      "text": "Crime is common. Logic is rare. Therefore it is upon the logic rather than upon the crime that you should dwell. You have degraded what should have been a course of lectures into a series of tales.”",
+      "note": "A useful sting: I write up my own projects the same way, all incident and no reasoning.",
+      "tags": [
+        "logic",
+        "storytelling"
+      ],
+      "summary": "Detection is worth attention as reasoning, not as sensation, and he faults Watson for writing tales instead of lessons.",
+      "chapter": "XII. THE ADVENTURE OF THE COPPER BEECHES",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "crime is common logic is rare dwell upon the logic course of lectures series of tales"
+        },
+        {
+          "type": "paraphrase",
+          "q": "he wanted the thinking emphasised instead of the dramatic incidents"
+        },
+        {
+          "type": "oblique",
+          "q": "his complaint that the write-ups chased drama over method"
         }
       ]
     },
@@ -2285,7 +4359,7 @@
         "eternity"
       ],
       "summary": "Time is a shallow stream to fish in while eternity stays underneath.",
-      "chapter": "Reading",
+      "chapter": "Where I Lived, and What I Lived For",
       "questions": [
         {
           "type": "lexical",

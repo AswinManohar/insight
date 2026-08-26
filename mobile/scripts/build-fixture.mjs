@@ -35,12 +35,19 @@ function corpusBody(slug) {
   return raw.slice(raw.indexOf('\n', s) + 1, e)
 }
 
-/** Chapter headings appear as standalone lines; the table of contents repeats them up front. */
+/**
+ * Chapter headings appear as standalone lines; the table of contents repeats them up front.
+ *
+ * Split on '\n' rather than /\r?\n/ so `line.length` still counts the '\r' on CRLF corpora —
+ * every file in eval-corpus/ is CRLF, and stripping the '\r' while advancing the offset by only
+ * one character drifts by a character per line (~9,000 characters deep into Walden), which
+ * silently files passages under the wrong chapter.
+ */
 function chapterIndex(body, names, tocEnd) {
   if (!names || names.length === 0) return []
   const out = []
   let off = 0
-  for (const line of body.split(/\r?\n/)) {
+  for (const line of body.split('\n')) {
     const t = line.trim()
     if (t !== '' && names.includes(t) && off > tocEnd) out.push([t, off])
     off += line.length + 1

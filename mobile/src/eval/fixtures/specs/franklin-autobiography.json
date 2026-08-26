@@ -1,0 +1,261 @@
+{
+  "slug": "franklin-autobiography",
+  "source": "The Autobiography of Benjamin Franklin",
+  "author": "Benjamin Franklin",
+  "kind": "book",
+  "highlights": [
+    {
+      "id": "franklin-autobiography-01",
+      "anchor": "So convenient a thing is it to be a",
+      "sentences": 1,
+      "note": "I have caught myself doing exactly this, working backwards from what I already wanted.",
+      "tags": [
+        "rationalization",
+        "self-deception"
+      ],
+      "summary": "Reason mostly serves appetite: he found a justification for eating fish the moment he wanted to.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "so convenient a thing to be a reasonable creature make a reason"
+        },
+        {
+          "type": "paraphrase",
+          "q": "we can always talk ourselves into whatever we already wanted"
+        },
+        {
+          "type": "oblique",
+          "q": "the excuse he invented for going back on his diet"
+        }
+      ]
+    },
+    {
+      "id": "franklin-autobiography-02",
+      "anchor": "It was about this time I conceived the bold and arduous project",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "virtue",
+        "self-improvement"
+      ],
+      "summary": "As a young man he set out on a deliberate project to become morally faultless.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "bold and arduous project of arriving at moral perfection"
+        },
+        {
+          "type": "paraphrase",
+          "q": "he set out to stop making any mistakes at all"
+        },
+        {
+          "type": "oblique",
+          "q": "the ambitious self-improvement scheme he started young"
+        }
+      ]
+    },
+    {
+      "id": "franklin-autobiography-03",
+      "anchor": "Human felicity is produced not",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "happiness",
+        "small-things"
+      ],
+      "summary": "Happiness comes from small daily advantages rather than rare strokes of luck.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "human felicity great pieces of good fortune little advantages every day"
+        },
+        {
+          "type": "paraphrase",
+          "q": "wellbeing comes from small routine improvements rather than rare windfalls"
+        },
+        {
+          "type": "oblique",
+          "q": "the idea that ordinary comforts matter more than luck"
+        }
+      ]
+    },
+    {
+      "id": "franklin-autobiography-04",
+      "anchor": "If you would know the Value of Money",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "debt",
+        "frugality"
+      ],
+      "summary": "Try borrowing money and you learn what it is really worth; debt brings sorrow.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "know the value of money go and try to borrow some borrowing sorrowing"
+        },
+        {
+          "type": "paraphrase",
+          "q": "asking people for a loan quickly teaches you what cash is really worth"
+        },
+        {
+          "type": "oblique",
+          "q": "the line about how debt makes you miserable"
+        }
+      ]
+    },
+    {
+      "id": "franklin-autobiography-05",
+      "anchor": "In reality, there is, perhaps, no one of our natural passions",
+      "sentences": 2,
+      "note": "The last clause is the whole trap, and I recognise it every time I feel pleased with my own restraint.",
+      "tags": [
+        "pride",
+        "humility"
+      ],
+      "summary": "Pride is the hardest passion to kill and reappears even in satisfaction at having beaten it.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "no natural passion so hard to subdue as pride"
+        },
+        {
+          "type": "paraphrase",
+          "q": "vanity survives every attempt to crush it and returns disguised as modesty"
+        },
+        {
+          "type": "oblique",
+          "q": "the joke about being smug over how modest you are"
+        }
+      ]
+    },
+    {
+      "id": "franklin-autobiography-06",
+      "anchor": "From a child I was fond of reading",
+      "sentences": 2,
+      "note": "",
+      "tags": [
+        "reading",
+        "childhood"
+      ],
+      "summary": "He read compulsively from childhood, spending every coin he had on books.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "from a child fond of reading little money laid out in books"
+        },
+        {
+          "type": "paraphrase",
+          "q": "as a boy he spent everything he had on things to read"
+        },
+        {
+          "type": "oblique",
+          "q": "where his pocket cash always went when he was small"
+        }
+      ]
+    },
+    {
+      "id": "franklin-autobiography-07",
+      "anchor": "In 1736 I lost one of my sons",
+      "sentences": 3,
+      "note": "I read this the month my daughter was due, and it settled an argument I was having with myself.",
+      "tags": [
+        "grief",
+        "inoculation",
+        "regret"
+      ],
+      "summary": "He lost a son to smallpox for want of inoculation and urges parents to choose the safer risk.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "lost my son small-pox regretted not giving him inoculation"
+        },
+        {
+          "type": "paraphrase",
+          "q": "grief over skipping a preventive medical treatment for a young boy"
+        },
+        {
+          "type": "oblique",
+          "q": "the advice he gives other families about an irreversible choice"
+        }
+      ]
+    },
+    {
+      "id": "franklin-autobiography-08",
+      "anchor": "I made it a rule to forbear all direct contradiction",
+      "sentences": 5,
+      "note": "",
+      "tags": [
+        "persuasion",
+        "conversation"
+      ],
+      "summary": "By never flatly contradicting people and speaking tentatively, he found his opinions were accepted far more readily.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "forbear all direct contradiction I conceive I apprehend I imagine"
+        },
+        {
+          "type": "paraphrase",
+          "q": "how softening his phrasing let people accept ideas without a fight"
+        },
+        {
+          "type": "oblique",
+          "q": "the trick of never sounding too sure of yourself in a debate"
+        }
+      ]
+    },
+    {
+      "id": "franklin-autobiography-09",
+      "anchor": "When I was a child of seven year old",
+      "sentences": 4,
+      "note": "A cheap lesson that I keep paying for again in adult versions.",
+      "tags": [
+        "value",
+        "regret",
+        "childhood"
+      ],
+      "summary": "A boy overpaid for a whistle and learned for life to weigh what things actually cost him.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "child of seven pocket filled with coppers gave all my money for a whistle"
+        },
+        {
+          "type": "paraphrase",
+          "q": "he vastly overpaid for a noisy trinket as a small kid and felt humiliated"
+        },
+        {
+          "type": "oblique",
+          "q": "the anecdote about regretting a childish purchase"
+        }
+      ]
+    },
+    {
+      "id": "franklin-autobiography-10",
+      "anchor": "This article, therefore, cost me so much painful attention",
+      "sentences": 5,
+      "note": "The honest ending to a self-improvement plan: you decide the flaw was fine all along.",
+      "tags": [
+        "order",
+        "giving-up",
+        "habit"
+      ],
+      "summary": "Struggling with order, he nearly settled for a flawed character, like the man who decided he preferred a speckled ax.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "speckled ax best smith grind the whole surface bright"
+        },
+        {
+          "type": "paraphrase",
+          "q": "settling for a half-finished result once the effort stops feeling worth it"
+        },
+        {
+          "type": "oblique",
+          "q": "the parable where someone quits polishing and calls it fine"
+        }
+      ]
+    }
+  ]
+}

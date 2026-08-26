@@ -1,0 +1,273 @@
+{
+  "slug": "sherlock-holmes",
+  "source": "The Adventures of Sherlock Holmes",
+  "author": "Arthur Conan Doyle",
+  "kind": "book",
+  "chapterNames": [
+    "I. A SCANDAL IN BOHEMIA",
+    "II. THE RED-HEADED LEAGUE",
+    "III. A CASE OF IDENTITY",
+    "IV. THE BOSCOMBE VALLEY MYSTERY",
+    "V. THE FIVE ORANGE PIPS",
+    "VI. THE MAN WITH THE TWISTED LIP",
+    "VII. THE ADVENTURE OF THE BLUE CARBUNCLE",
+    "VIII. THE ADVENTURE OF THE SPECKLED BAND",
+    "IX. THE ADVENTURE OF THE ENGINEER’S THUMB",
+    "X. THE ADVENTURE OF THE NOBLE BACHELOR",
+    "XI. THE ADVENTURE OF THE BERYL CORONET",
+    "XII. THE ADVENTURE OF THE COPPER BEECHES"
+  ],
+  "highlights": [
+    {
+      "id": "sherlock-holmes-01",
+      "anchor": "You see, but you do not observe",
+      "sentences": 2,
+      "note": "I reread this every time I catch myself scanning a page instead of actually reading it.",
+      "tags": [
+        "observation",
+        "attention"
+      ],
+      "summary": "Passing something a hundred times is not the same as noticing it; attention, not eyesight, is the difference.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "you see but you do not observe the distinction is clear"
+        },
+        {
+          "type": "paraphrase",
+          "q": "looking at something is different from taking in what it contains"
+        },
+        {
+          "type": "oblique",
+          "q": "the difference between glancing at things and actually paying attention"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-02",
+      "anchor": "It is a capital mistake to theorise",
+      "sentences": 2,
+      "note": "",
+      "tags": [
+        "evidence",
+        "reasoning"
+      ],
+      "summary": "Forming a theory before gathering evidence makes you bend the facts until they fit the theory.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "capital mistake to theorise before one has data twist facts to suit theories"
+        },
+        {
+          "type": "paraphrase",
+          "q": "building an explanation first quietly corrupts how you read the evidence"
+        },
+        {
+          "type": "oblique",
+          "q": "the warning about deciding your conclusion in advance"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-03",
+      "anchor": "As a rule,” said Holmes",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "crime",
+        "deduction"
+      ],
+      "summary": "The stranger a case looks, the more easily it usually gives way under examination.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "as a rule the more bizarre a thing is the less mysterious it proves to be"
+        },
+        {
+          "type": "paraphrase",
+          "q": "outlandish cases tend to be easier to solve than dull ones"
+        },
+        {
+          "type": "oblique",
+          "q": "the idea that ordinary crimes are the hardest ones to crack"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-04",
+      "anchor": "It is quite a three pipe problem",
+      "sentences": 1,
+      "note": "I have started calling my hardest work sessions three-pipe problems, which helps more than it should.",
+      "tags": [
+        "concentration",
+        "method"
+      ],
+      "summary": "He measures a case by how long he must sit smoking in unbroken silence.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "three pipe problem beg that you won't speak to me for fifty minutes"
+        },
+        {
+          "type": "paraphrase",
+          "q": "he asks to be left alone in silence while he thinks it through"
+        },
+        {
+          "type": "oblique",
+          "q": "how he measured the difficulty of a case by tobacco"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-05",
+      "anchor": "My dear fellow,” said Sherlock Holmes",
+      "sentences": 2,
+      "note": "This is why I stopped apologising for the coincidences in the stories I tell about my own life.",
+      "tags": [
+        "reality",
+        "imagination"
+      ],
+      "summary": "Real life throws up things far stranger than anything a writer would dare to invent.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "life is infinitely stranger than anything which the mind of man could invent"
+        },
+        {
+          "type": "paraphrase",
+          "q": "reality produces situations no novelist would risk putting on the page"
+        },
+        {
+          "type": "oblique",
+          "q": "the claim that truth beats fiction for sheer oddity"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-06",
+      "anchor": "It has long been an axiom of mine",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "detail",
+        "method"
+      ],
+      "summary": "The smallest, most easily dismissed particulars are the ones that carry the greatest weight.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "long been an axiom of mine that the little things are infinitely the most important"
+        },
+        {
+          "type": "paraphrase",
+          "q": "tiny particulars matter far more than the large obvious ones"
+        },
+        {
+          "type": "oblique",
+          "q": "the idea that trivial-seeming particulars decide everything"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-07",
+      "anchor": "There is nothing more deceptive than an obvious fact",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "evidence",
+        "assumptions"
+      ],
+      "summary": "Something that looks self-evident is the most misleading thing a case can offer.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "nothing more deceptive than an obvious fact"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the plainest-seeming evidence is what most reliably leads you astray"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit warning that easy answers are usually traps"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-08",
+      "anchor": "The ideal reasoner,” he remarked",
+      "sentences": 5,
+      "note": "The Cuvier comparison does all the work here; it makes an impossible standard feel almost reachable.",
+      "tags": [
+        "deduction",
+        "inference"
+      ],
+      "summary": "A perfect reasoner would work an entire chain of causes and consequences out of one thoroughly understood fact.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "the ideal reasoner shown a single fact in all its bearings deduce the whole chain of events"
+        },
+        {
+          "type": "paraphrase",
+          "q": "someone thinking well enough could unfold everything before and after from a single understood detail"
+        },
+        {
+          "type": "oblique",
+          "q": "that passage about perfect inference from a tiny scrap"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-09",
+      "anchor": "Upper Swandam Lane is a vile alley",
+      "sentences": 4,
+      "note": "",
+      "tags": [
+        "london",
+        "opium",
+        "description"
+      ],
+      "summary": "Watson descends from a squalid riverside alley into an opium den full of smoke, wooden berths and stupefied bodies.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "Upper Swandam Lane vile alley opium den wooden berths forecastle of an emigrant ship"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the narrator goes down some steps into a dim dockside drug house"
+        },
+        {
+          "type": "oblique",
+          "q": "the description of that grim waterfront drug place he visited"
+        }
+      ]
+    },
+    {
+      "id": "sherlock-holmes-10",
+      "anchor": "Crime is common. Logic is rare.",
+      "sentences": 4,
+      "note": "A useful sting: I write up my own projects the same way, all incident and no reasoning.",
+      "tags": [
+        "logic",
+        "storytelling"
+      ],
+      "summary": "Detection is worth attention as reasoning, not as sensation, and he faults Watson for writing tales instead of lessons.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "crime is common logic is rare dwell upon the logic course of lectures series of tales"
+        },
+        {
+          "type": "paraphrase",
+          "q": "he wanted the thinking emphasised instead of the dramatic incidents"
+        },
+        {
+          "type": "oblique",
+          "q": "his complaint that the write-ups chased drama over method"
+        }
+      ]
+    }
+  ]
+}

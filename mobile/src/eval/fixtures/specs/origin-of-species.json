@@ -1,0 +1,266 @@
+{
+  "slug": "origin-of-species",
+  "source": "The Origin of Species",
+  "author": "Charles Darwin",
+  "kind": "book",
+  "highlights": [
+    {
+      "id": "origin-of-species-01",
+      "anchor": "Man selects only for his own good",
+      "sentences": 1,
+      "note": "Reread this after an argument about pedigree dogs: what we breed for and what survival breeds for are not the same thing.",
+      "tags": [
+        "selection",
+        "breeding"
+      ],
+      "summary": "Breeders improve animals for human benefit; nature improves each creature only for its own advantage.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "man selects only for his own good nature only for the being she tends"
+        },
+        {
+          "type": "paraphrase",
+          "q": "who benefits when a breeder shapes an animal versus when the wild does"
+        },
+        {
+          "type": "oblique",
+          "q": "the line contrasting what a breeder wants with what the wild rewards"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-species-02",
+      "anchor": "To suppose that the eye with all its inimitable contrivances",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "eye",
+        "complexity",
+        "doubt"
+      ],
+      "summary": "Darwin admits openly that the eye seems far too finely made to be a product of natural selection.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "eye inimitable contrivances focus spherical chromatic aberration absurd"
+        },
+        {
+          "type": "paraphrase",
+          "q": "he concedes that an organ this precise looks impossible to account for by gradual change",
+          "relevant": [
+            "origin-of-species-02",
+            "origin-of-species-04"
+          ]
+        },
+        {
+          "type": "oblique",
+          "q": "the admission that one body part looks too perfect to have come about slowly"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-species-03",
+      "anchor": "As buds give rise by growth to fresh buds",
+      "sentences": 1,
+      "note": "The single image that made descent click for me, and most of the tree turns out to be dead wood.",
+      "tags": [
+        "tree-of-life",
+        "descent",
+        "extinction"
+      ],
+      "summary": "Living things branch like a tree whose dead limbs are the extinct species buried in the ground.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "buds branch out great tree of life dead and broken branches crust of the earth"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the image of one spreading plant standing for how every organism is related"
+        },
+        {
+          "type": "oblique",
+          "q": "that famous image of everything alive sprouting from one trunk"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-species-04",
+      "anchor": "If it could be demonstrated that any complex organ existed",
+      "sentences": 1,
+      "note": "This is the sentence I quote whenever someone tells me evolution cannot be tested.",
+      "tags": [
+        "falsifiability",
+        "theory"
+      ],
+      "summary": "He names the finding that would refute him: an organ unreachable by many small inherited steps.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "complex organ numerous successive slight modifications theory would absolutely break down"
+        },
+        {
+          "type": "paraphrase",
+          "q": "he states the evidence that would destroy his argument outright"
+        },
+        {
+          "type": "oblique",
+          "q": "the line naming the one discovery that sinks his entire case"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-species-05",
+      "anchor": "Hence, as more individuals are produced than can possibly survive",
+      "sentences": 2,
+      "note": "",
+      "tags": [
+        "malthus",
+        "overpopulation",
+        "struggle"
+      ],
+      "summary": "More organisms are born than can survive, so competition is unavoidable: Malthus applied to every plant and animal.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "more individuals produced than can possibly survive struggle for existence doctrine of Malthus"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why rivalry becomes unavoidable when births outrun what the land offers"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit about too many mouths and never enough to go round"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-species-06",
+      "anchor": "I will not attempt any definition of instinct.",
+      "sentences": 3,
+      "note": "",
+      "tags": [
+        "instinct",
+        "cuckoo"
+      ],
+      "summary": "He declines to define instinct, pointing instead to acts done correctly by inexperienced creatures that cannot know why.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "definition of instinct cuckoo migrate lay her eggs in other birds nests"
+        },
+        {
+          "type": "paraphrase",
+          "q": "what makes behaviour count as inborn rather than learned"
+        },
+        {
+          "type": "oblique",
+          "q": "the part where he refuses to pin down what a hardwired urge even is"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-species-07",
+      "anchor": "Nothing is easier than to admit in words",
+      "sentences": 2,
+      "note": "I catch myself doing exactly this, agreeing that nature is competitive and then looking at a garden as if it were peaceful.",
+      "tags": [
+        "struggle",
+        "attention"
+      ],
+      "summary": "Agreeing that everything competes is easy; holding that fact in view while observing nature is the hard part.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "nothing is easier than to admit in words the universal struggle for life difficult to bear in mind"
+        },
+        {
+          "type": "paraphrase",
+          "q": "agreeing costs little; keeping the idea alive while you watch a meadow is what fails"
+        },
+        {
+          "type": "oblique",
+          "q": "the warning that agreeing is not the same as remembering"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-species-08",
+      "anchor": "For my part, following out Lyell’s metaphor",
+      "sentences": 4,
+      "note": "",
+      "tags": [
+        "fossil-record",
+        "evidence"
+      ],
+      "summary": "Fossil evidence survives only in scraps, so gaps in it are expected rather than a case against gradual descent.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "geological record history of the world imperfectly kept written in a changing dialect last volume"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why absent fossils are exactly what a patchy archive should show"
+        },
+        {
+          "type": "oblique",
+          "q": "the comparison of rock layers to a book missing most of its pages"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-species-09",
+      "anchor": "It is interesting to contemplate a tangled bank",
+      "sentences": 4,
+      "note": "Read this one out loud on a walk and it still gets me.",
+      "tags": [
+        "grandeur",
+        "laws",
+        "ecology"
+      ],
+      "summary": "A handful of laws, working through famine and death, produce endless beautiful forms; Darwin finds that view grand.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "tangled bank worms crawling damp earth grandeur in this view of life endless forms most beautiful"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the closing image of ordinary undergrowth explained entirely by a short list of rules"
+        },
+        {
+          "type": "oblique",
+          "q": "the ending about a messy hedgerow and how much wonder it holds"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-species-10",
+      "anchor": "In considering the distribution of organic beings over the face of the globe",
+      "sentences": 4,
+      "note": "",
+      "tags": [
+        "biogeography",
+        "climate"
+      ],
+      "summary": "Matching climates on separate continents hold utterly unlike creatures, so physical conditions alone cannot explain where life occurs.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "distribution of organic beings over the globe similarity dissimilarity of inhabitants climatal physical conditions"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why matching weather in two far apart lands still yields completely unlike creatures"
+        },
+        {
+          "type": "oblique",
+          "q": "the argument that where something lives depends more on history than on weather"
+        }
+      ]
+    }
+  ]
+}

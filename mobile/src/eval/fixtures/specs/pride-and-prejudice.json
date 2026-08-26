@@ -1,0 +1,265 @@
+{
+  "slug": "pride-and-prejudice",
+  "source": "Pride and Prejudice",
+  "author": "Jane Austen",
+  "kind": "book",
+  "highlights": [
+    {
+      "id": "pride-and-prejudice-01",
+      "anchor": "It is a truth universally acknowledged",
+      "sentences": 1,
+      "note": "The most quoted sentence in English and I had forgotten it is a joke at the neighbours' expense, not the bachelor's.",
+      "tags": [
+        "marriage",
+        "irony"
+      ],
+      "summary": "Everyone around a rich bachelor decides on his behalf that he is looking for a wife.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "truth universally acknowledged single man good fortune want of a wife"
+        },
+        {
+          "type": "paraphrase",
+          "q": "society assumes every rich unmarried gentleman is shopping for a bride"
+        },
+        {
+          "type": "oblique",
+          "q": "the famous opening line everybody quotes about eligible bachelors"
+        }
+      ]
+    },
+    {
+      "id": "pride-and-prejudice-02",
+      "anchor": "Without thinking highly either of men or of matrimony",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "marriage",
+        "security",
+        "pragmatism"
+      ],
+      "summary": "For an educated woman with no money, a husband was the only respectable defence against poverty.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "marriage her object only honourable provision well-educated young women small fortune"
+        },
+        {
+          "type": "paraphrase",
+          "q": "she wed for financial safety rather than affection"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit explaining why a sensible friend settled for a dull husband"
+        }
+      ]
+    },
+    {
+      "id": "pride-and-prejudice-03",
+      "anchor": "Happiness in marriage is entirely a matter of chance.",
+      "sentences": 1,
+      "note": "I disagreed with this at twenty and I am no longer sure I do.",
+      "tags": [
+        "marriage",
+        "luck"
+      ],
+      "summary": "Marital happiness is luck, and no amount of courtship can predict it.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "happiness in marriage entirely a matter of chance"
+        },
+        {
+          "type": "paraphrase",
+          "q": "whether a union turns out well is mostly luck"
+        },
+        {
+          "type": "oblique",
+          "q": "someone arguing that wedding well is basically a coin toss"
+        }
+      ]
+    },
+    {
+      "id": "pride-and-prejudice-04",
+      "anchor": "The more I see of the world the more am I dissatisfied",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "disillusionment",
+        "character"
+      ],
+      "summary": "The longer she watches people, the less she trusts anyone to be consistent or as good as they seem.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "the more I see of the world dissatisfied inconsistency of all human characters"
+        },
+        {
+          "type": "paraphrase",
+          "q": "growing older has taught her to distrust how people present themselves"
+        },
+        {
+          "type": "oblique",
+          "q": "that line about losing faith in people as you get older"
+        }
+      ]
+    },
+    {
+      "id": "pride-and-prejudice-05",
+      "anchor": "Vanity and pride are different things",
+      "sentences": 3,
+      "note": "I have used this distinction in arguments more than once and never credited the source.",
+      "tags": [
+        "pride",
+        "vanity"
+      ],
+      "summary": "Pride is your own estimate of yourself; vanity is your hunger for everyone else's.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "vanity and pride are different things proud without being vain"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the difference between valuing yourself and needing to be admired"
+        },
+        {
+          "type": "oblique",
+          "q": "someone drawing a fine distinction between two terms we treat as identical"
+        }
+      ]
+    },
+    {
+      "id": "pride-and-prejudice-06",
+      "anchor": "In vain have I struggled.",
+      "sentences": 3,
+      "note": "",
+      "tags": [
+        "confession",
+        "love"
+      ],
+      "summary": "He admits he fought his own attachment to her and lost.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "in vain have I struggled my feelings will not be repressed"
+        },
+        {
+          "type": "paraphrase",
+          "q": "he admits he can no longer hold back what he feels"
+        },
+        {
+          "type": "oblique",
+          "q": "the abrupt opening of a disastrous first proposal"
+        }
+      ]
+    },
+    {
+      "id": "pride-and-prejudice-07",
+      "anchor": "She began now to comprehend that he was exactly the man",
+      "sentences": 3,
+      "note": "",
+      "tags": [
+        "regret",
+        "compatibility"
+      ],
+      "summary": "She sees too late that his character and hers would have corrected each other.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "exactly the man who in disposition and talents would most suit her"
+        },
+        {
+          "type": "paraphrase",
+          "q": "she recognises the pairing could have worked to the good of each side"
+        },
+        {
+          "type": "oblique",
+          "q": "the moment she admits the match she turned down was the right one",
+          "relevant": [
+            "pride-and-prejudice-07",
+            "pride-and-prejudice-10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pride-and-prejudice-08",
+      "anchor": "Between him and Darcy there was a very steady friendship",
+      "sentences": 8,
+      "note": "A whole friendship sketched in eight sentences, and both men are complete by the end of it.",
+      "tags": [
+        "friendship",
+        "temperament",
+        "contrast"
+      ],
+      "summary": "Two close friends of opposite temper: one cleverer but forbidding, the other less able but liked everywhere.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "steady friendship opposition of character haughty reserved and fastidious giving offence"
+        },
+        {
+          "type": "paraphrase",
+          "q": "an unlikely pair whose sociability and coldness balance each side"
+        },
+        {
+          "type": "oblique",
+          "q": "the comparison of two men who get along despite opposite personalities"
+        }
+      ]
+    },
+    {
+      "id": "pride-and-prejudice-09",
+      "anchor": "When Elizabeth had rejoiced over Wickham",
+      "sentences": 5,
+      "note": "This is the clearest description I have read of my own habit of moving the finish line the moment I reach it.",
+      "tags": [
+        "anticipation",
+        "disappointment"
+      ],
+      "summary": "Getting what she had longed for felt flat, so she at once fixed her hopes on the next thing.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "an event looked forward to with impatient desire did not bring all the satisfaction"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the thing she craved arrived and fell flat, so she craved the next"
+        },
+        {
+          "type": "oblique",
+          "q": "why looking ahead to a treat beats having it"
+        }
+      ]
+    },
+    {
+      "id": "pride-and-prejudice-10",
+      "anchor": "From such a connection she could not wonder that he should shrink.",
+      "sentences": 6,
+      "note": "",
+      "tags": [
+        "regret",
+        "love",
+        "loss"
+      ],
+      "summary": "Only once his affection seemed gone for good did she understand how much she had wanted it.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "she became jealous of his esteem when she could no longer hope to be benefited"
+        },
+        {
+          "type": "paraphrase",
+          "q": "his good opinion started to matter precisely once it was beyond reach"
+        },
+        {
+          "type": "oblique",
+          "q": "the passage about valuing someone only after the door closes"
+        }
+      ]
+    }
+  ]
+}

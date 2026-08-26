@@ -1,0 +1,270 @@
+{
+  "slug": "salary-negotiation",
+  "source": "Salary Negotiation",
+  "author": "Patrick McKenzie",
+  "kind": "essay",
+  "highlights": [
+    {
+      "id": "salary-negotiation-01",
+      "anchor": "Your salary negotiation — which routinely takes less than 5 minutes",
+      "sentences": 1,
+      "note": "I spent six weeks on the interview loop and about four minutes on the part that actually set my pay.",
+      "tags": [
+        "compensation",
+        "leverage"
+      ],
+      "summary": "A conversation lasting only a few minutes decides a disproportionate share of what you earn.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "salary negotiation five minutes outsized influence compensation"
+        },
+        {
+          "type": "paraphrase",
+          "q": "a brief exchange that shapes how much money you make for years"
+        },
+        {
+          "type": "oblique",
+          "q": "the short talk that ends up deciding most of my income"
+        }
+      ]
+    },
+    {
+      "id": "salary-negotiation-02",
+      "anchor": "Virtually any amount of money available to you personally",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "employer-costs",
+        "asking"
+      ],
+      "summary": "Sums that feel large to you are trivial to the company, so asking for them causes no offence.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "virtually any amount of money is mouse droppings to your prospective employer"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the raise you want is a rounding error on the company books"
+        },
+        {
+          "type": "oblique",
+          "q": "why a firm barely notices the extra few thousand I asked for"
+        }
+      ]
+    },
+    {
+      "id": "salary-negotiation-03",
+      "anchor": "You will not be blackballed for negotiating.",
+      "sentences": 1,
+      "note": "This is the sentence I reread every time I convince myself that pushing back will cost me the job.",
+      "tags": [
+        "fear",
+        "reputation"
+      ],
+      "summary": "Bargaining over an offer does not get you quietly blacklisted; nobody holds it against you afterwards.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "you will not be blackballed for negotiating"
+        },
+        {
+          "type": "paraphrase",
+          "q": "asking for more money never gets you quietly ruled out of the industry",
+          "relevant": [
+            "salary-negotiation-03",
+            "salary-negotiation-08"
+          ]
+        },
+        {
+          "type": "oblique",
+          "q": "does pushing back on an offer get you quietly punished afterwards"
+        }
+      ]
+    },
+    {
+      "id": "salary-negotiation-04",
+      "anchor": "It is a seller’s market for talent right now",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "market",
+        "walking-away"
+      ],
+      "summary": "Skilled workers are in demand, so hold out for an employer who is glad to hire you.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "seller's market for talent sell to someone who is happy to buy"
+        },
+        {
+          "type": "paraphrase",
+          "q": "demand for skilled people is high, so choose an employer eager to hire you"
+        },
+        {
+          "type": "oblique",
+          "q": "the line about conditions favouring workers over companies"
+        }
+      ]
+    },
+    {
+      "id": "salary-negotiation-05",
+      "anchor": "First, get into the habit of seeing employees like employers see them",
+      "sentences": 2,
+      "note": "Reframing my salary as roughly half of what I cost made the number feel much less enormous.",
+      "tags": [
+        "fully-loaded-cost",
+        "employer-view"
+      ],
+      "summary": "An employee's real price to a company includes taxes, benefits and perks, not only the wage on the offer.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "fully-loaded costs employees taxes benefits package retirement healthcare"
+        },
+        {
+          "type": "paraphrase",
+          "q": "what a worker actually sets a firm back beyond the headline wage"
+        },
+        {
+          "type": "oblique",
+          "q": "the part about how much a new worker really sets a business back each year"
+        }
+      ]
+    },
+    {
+      "id": "salary-negotiation-06",
+      "anchor": "You know what people find persuasive?",
+      "sentences": 3,
+      "note": "",
+      "tags": [
+        "persuasion",
+        "language"
+      ],
+      "summary": "People are most convinced by their own phrasing, so echo the language they used back to them.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "you know what people find persuasive their own words"
+        },
+        {
+          "type": "paraphrase",
+          "q": "repeat the exact language someone used and they agree more readily"
+        },
+        {
+          "type": "oblique",
+          "q": "the trick about mirroring somebody's phrasing back at them"
+        }
+      ]
+    },
+    {
+      "id": "salary-negotiation-07",
+      "anchor": "Every handbook on negotiation and every blog post",
+      "sentences": 3,
+      "note": "",
+      "tags": [
+        "anchoring",
+        "first-number"
+      ],
+      "summary": "Never name a figure first; the rule holds except in contrived edge cases.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "every handbook says do not give a number first"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why you should let the other side put a figure on the table before you do",
+          "relevant": [
+            "salary-negotiation-07",
+            "salary-negotiation-09"
+          ]
+        },
+        {
+          "type": "oblique",
+          "q": "the rule about who should name a price at the start"
+        }
+      ]
+    },
+    {
+      "id": "salary-negotiation-08",
+      "anchor": "The second implication is that the inner serf",
+      "sentences": 6,
+      "note": "The commitment-strategy framing is what finally made me stop deciding case by case whether to negotiate.",
+      "tags": [
+        "commitment-strategy",
+        "sunk-cost"
+      ],
+      "summary": "The company has already sunk money into you, so bargaining in good faith can only leave the offer unchanged or better.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "negotiating never makes worthwhile offers worse commitment strategy"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the downside of asking for more is simply keeping what they already put on the table"
+        },
+        {
+          "type": "oblique",
+          "q": "why haggling can't cost me anything once they have decided to hire me",
+          "relevant": [
+            "salary-negotiation-08",
+            "salary-negotiation-03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salary-negotiation-09",
+      "anchor": "Ramit Sethi (more on him later) introduced me",
+      "sentences": 5,
+      "note": "",
+      "tags": [
+        "competence-triggers",
+        "perception"
+      ],
+      "summary": "Hiring managers read a refusal to bargain as incompetence, because the people they respect treat dealmaking as routine.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "competence triggers volunteering a number flunking fizzbuzz hiring authority"
+        },
+        {
+          "type": "paraphrase",
+          "q": "caving instantly on money makes decision makers doubt your other abilities"
+        },
+        {
+          "type": "oblique",
+          "q": "why a quick yes to the first offer damages how they see you"
+        }
+      ]
+    },
+    {
+      "id": "salary-negotiation-10",
+      "anchor": "You should steal this tactic.",
+      "sentences": 5,
+      "note": "I now keep two or three achievements in reserve specifically for the moment the number stalls.",
+      "tags": [
+        "framing",
+        "perceived-value"
+      ],
+      "summary": "When they push back, reveal another strength they had not priced in; each disclosure lowers their risk and raises your worth.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "treasure chest glittering jewels perceived risk perceived value"
+        },
+        {
+          "type": "paraphrase",
+          "q": "hold some of your strengths in reserve and disclose them when the other side pushes back"
+        },
+        {
+          "type": "oblique",
+          "q": "the metaphor about holding a few good cards until they hesitate"
+        }
+      ]
+    }
+  ]
+}

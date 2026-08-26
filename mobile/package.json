@@ -1,0 +1,56 @@
+{
+  "name": "mobile",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "dependencies": {
+    "@op-engineering/op-sqlite": "^18.1.4",
+    "@react-native-ml-kit/text-recognition": "^2.0.0",
+    "@shopify/react-native-skia": "2.6.2",
+    "expo": "~57.0.16",
+    "expo-dev-client": "~57.0.15",
+    "expo-router": "~57.0.16",
+    "expo-status-bar": "~57.0.1",
+    "react": "19.2.3",
+    "react-native": "0.86.2",
+    "react-native-gesture-handler": "~2.32.0",
+    "react-native-nitro-image": "^0.15.2",
+    "react-native-nitro-modules": "^0.37.0",
+    "react-native-reanimated": "4.5.1",
+    "react-native-safe-area-context": "~5.7.0",
+    "react-native-screens": "~4.26.0",
+    "react-native-vision-camera": "^5.2.3",
+    "react-native-worklets": "0.10.1"
+  },
+  "devDependencies": {
+    "@huggingface/transformers": "4.2.0",
+    "@types/jest": "^30.0.0",
+    "@types/react": "~19.2.2",
+    "babel-preset-expo": "~57.0.8",
+    "jest": "^30.4.2",
+    "ts-jest": "^29.4.12",
+    "tsx": "^4.23.12",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "test": "jest",
+    "models:fetch": "node scripts/fetch-models.mjs",
+    "eval": "tsx src/eval/run.ts"
+  },
+  "private": true,
+  "op-sqlite": {
+    "fts5": true
+  },
+  "allowScripts": {
+    "@shopify/react-native-skia@2.6.2": true,
+    "@firebase/util@1.15.2": true,
+    "protobufjs@7.6.5": true,
+    "unrs-resolver@1.12.2": true,
+    "onnxruntime-node@1.24.3": true,
+    "sharp@0.34.5": true,
+    "esbuild@0.28.2": true
+  }
+}

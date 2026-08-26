@@ -1,3 +1,24 @@
 {
-  "questions": []
+  "questions": [
+    { "q": "the bit about how living under constant threat makes a people slowly accept being ruled harder just to feel protected", "goldId": "federalist-papers-02" },
+    { "q": "that line about how none of the machinery of oversight would be needed if people were basically good", "goldId": "federalist-papers-05" },
+    { "q": "something about how it doesn't matter that you picked who writes the rulebook if it's too huge and keeps flipping for anyone to actually follow", "goldId": "federalist-papers-07" },
+    { "q": "that dry joke about how thinking beings can always talk themselves into whatever they already wanted to do", "goldId": "franklin-autobiography-01" },
+    { "q": "the habit of hedging everything you state so nobody digs in against you, and you end up winning people over by never arguing", "goldId": "franklin-autobiography-08" },
+    { "q": "the story about a kid overpaying wildly for a trinket — the ridicule taught a lesson the joy never did", "goldId": "franklin-autobiography-09" },
+    { "q": "giving up halfway on fixing yourself and deciding the flaws are kind of fine actually", "goldId": "franklin-autobiography-10" },
+    { "q": "why doing extra at the bottom rung just signals someone underpriced and ripe to be squeezed", "goldId": "gervais-principle-07" },
+    { "q": "that you don't actually need the cabin getaway everyone daydreams about — the restful spot is inside your head already", "goldId": "meditations-08" },
+    { "q": "the pep talk for when the alarm goes off and you'd rather stay under the covers than do what you were made for", "goldId": "meditations-09" },
+    { "q": "the argument that pressure from everyone around you cuts deeper and is harder to slip away from, versus an actual dictator", "goldId": "on-liberty-09" },
+    { "q": "how we stop examining beliefs once they feel settled, like falling asleep on them", "goldId": "on-liberty-06" },
+    { "q": "the image of earth's deep archive as a mostly lost manuscript, only scattered scraps surviving, written in a drifting tongue", "goldId": "origin-of-species-08" },
+    { "q": "even the guy who came up with it admitted the claim that sight arose step by step sounds crazy at first", "goldId": "origin-of-species-02" },
+    { "q": "the distinction between caring about your own view of yourself versus needing everyone else to admire you", "goldId": "pride-and-prejudice-05" },
+    { "q": "the war story of a tiny crew drowning once demand spiked, and onboarding fresh hands took forever and slowed everybody down", "goldId": "product-market-fit-05" },
+    { "q": "about to talk pay and terrified of blowing it — the piece saying the worst case is just what's already on the table", "goldId": "salary-negotiation-08" },
+    { "q": "the warning about forming your explanation first and then bending the evidence to match it", "goldId": "sherlock-holmes-02" },
+    { "q": "the thing about how a bowl or a wheel only works because of the void at its center", "goldId": "tao-te-ching-01" },
+    { "q": "why shaking up the established way earns fierce opposition from its winners and only tepid backing from its future beneficiaries", "goldId": "the-prince-06" }
+  ]
 }

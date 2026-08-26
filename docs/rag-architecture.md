@@ -463,6 +463,33 @@ Format: **date · question → decision · why · status**.
   set before adoption. Neither won, so no such debt was taken on. Reproduce: `npm run eval`
   (fusion arms are permanent residents of the report).
 
+### 2026-08-27 · "The held-out set has run. Does the context win survive blind questions?"
+- **Setup:** 20 questions written under the blind protocol — a fresh agent given only
+  `{id, source, author, text}` (no questions, tags, notes or summaries), zero-content-word
+  overlap machine-enforced (5 leaks caught and rewritten), 12 sources covered. All in the
+  months-later, half-remembered register — the hardest, most oblique end of the query mix.
+- **Result: the +12-point context win does NOT reproduce.** `contextual-whole` ties `whole` at
+  R@1 0.500 and falls *below* it on R@5 (0.750 vs 0.800); plain `window-max` and
+  `composite-whole` top the table at 0.900. `context-max` stays ≥ `whole` (R@5 0.850 vs 0.800)
+  and keeps the best separation, but the large advantage is gone.
+- **Read with both caveats:** n=20, so one question is 5 points and the arm ordering here is
+  noise — but the main set's oblique gap (0.647 vs 0.493 R@5) predicted the context arms ~3
+  questions ahead, and they came out behind. The direction is informative even though the
+  magnitude is not.
+- **Likely mechanism — the one the held-out set exists to detect:** the main set's questions and
+  the summaries/tags were authored together, with the passages in view. Shared phrasing between
+  a question and a summary flatters any arm that indexes the summary. Blind questions share
+  vocabulary with neither, and most of the advantage evaporates. **Treat the main set's +12 as
+  an upper bound inflated by question–summary coupling, not as the expected product gain.**
+- **Decision impact on E4:** `context-max` remains the adopted shape — it never scores worse
+  than `whole` on either set and is the only arm that improves separation — but the *expected*
+  recall gain is now "somewhere between +1 and +12 points", not +12. The schema migration is
+  still justified (the note/summary must be findable at all, which `whole` cannot do), just not
+  by the headline number. Before investing further in context tuning, grow the held-out set:
+  20 more blind questions costs an hour and would halve the noise on this comparison.
+- **BM25 unchanged:** boolean-AND scores 0.000 on all 20 blind questions; `bm25-or` 0.550 R@5.
+  The E1 conclusion is confirmed on questions nobody tuned against.
+
 ## Experiments to run (parked, in priority order)
 
 Each needs a small fixture of real highlights + a handful of questions with expected hits,

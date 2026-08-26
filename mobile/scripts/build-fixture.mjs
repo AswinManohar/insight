@@ -17,6 +17,15 @@ const seg = new Intl.Segmenter('en', { granularity: 'sentence' })
 
 const sentenceCount = (x) => [...seg.segment(x)].map((v) => v.segment.trim()).filter(Boolean).length
 
+/** Things that must never end up inside a highlight. See the debris check in buildSource(). */
+const DEBRIS = [
+  { what: 'Project Gutenberg boilerplate', re: /gutenberg/i },
+  { what: 'a corpus start/end marker', re: /\*\*\*/ },
+  { what: 'raw HTML left by the corpus dump', re: /<\/?[a-z][a-z0-9]*[\s>]|pg-(?:header|footer)/i },
+  { what: 'a bare URL', re: /https?:\/\//i },
+  { what: 'a licence/redistribution notice', re: /Updated editions will replace|public domain|redistribut/i },
+]
+
 /** Gutenberg texts carry a licence header/footer; essays do not. Strip only when present. */
 function corpusBody(slug) {
   const raw = readFileSync(join(ROOT, 'eval-corpus', `${slug}.txt`), 'utf8')
@@ -68,6 +77,13 @@ function buildSource(spec) {
     const got = sentenceCount(text)
     if (got !== h.sentences) {
       problems.push(`[${h.id}] asked for ${h.sentences} sentences, segmenter produced ${got}`)
+    }
+    // A passage near the start/end of a corpus can swallow licence boilerplate or HTML debris:
+    // Intl.Segmenter glues `<pre id="pg-footer">` onto the book's closing sentence, and the
+    // SENTENCE COUNT STILL MATCHES, so nothing else here would catch it.
+    const debris = DEBRIS.find((d) => d.re.test(text))
+    if (debris) {
+      problems.push(`[${h.id}] sliced text contains ${debris.what} — pick a passage away from the corpus edges`)
     }
     return {
       id: h.id,

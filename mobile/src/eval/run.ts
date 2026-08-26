@@ -5,7 +5,8 @@ import type { Embedder } from "../ai/types"
 import { BM25_ARMS, Bm25Index } from "./bm25"
 import type { EmbedderPair } from "./embedderPair"
 import { createMiniLmPair } from "./nodeEmbedder"
-import { lengthBucket, relevantSet, validateLibrary } from "./fixture"
+import { lengthBucket, validateLibrary } from "./fixture"
+import { loadJudgments, resolveRelevance } from "./judgments"
 import type { EvalHighlight, EvalLibrary, HeldOut, QuestionType } from "./fixture"
 import {
     averagePrecisionAtK,
@@ -184,6 +185,7 @@ async function main(): Promise<void> {
     }
     const heldOut = JSON.parse(readFileSync(join(__dirname, "fixtures", "held-out.json"), "utf8")) as HeldOut
     const highlights = lib.highlights
+    const judged = loadJudgments()
 
     console.warn(
         `[${pair.name}] embedding ${highlights.length} highlights across ` +
@@ -230,7 +232,7 @@ async function main(): Promise<void> {
         for (const h of highlights) {
             const bucket = lengthBucket(h.text)
             for (const q of h.questions) {
-                const rel = relevantSet(h, q)
+                const rel = resolveRelevance(h, q, judged).ids
                 const scored = s.rank(q.q, queryVectors.get(q.q)!)
                 addObservation(overall.get(s.name)!, scored, h.id, rel)
                 addObservation(byType.get(s.name)!.get(q.type)!, scored, h.id, rel)
@@ -252,14 +254,30 @@ async function main(): Promise<void> {
             "> numbers are in different scales. Compare embedding-to-embedding and bm25-to-bm25.",
     )
 
-    const multi = highlights.some((h) => h.questions.some((q) => (q.relevant?.length ?? 0) > 1))
+    let judgedCount = 0
+    let multiCount = 0
+    for (const h of highlights) {
+        for (const q of h.questions) {
+            const r = resolveRelevance(h, q, judged)
+            if (r.from === "judged") judgedCount++
+            if (r.ids.size > 1) multiCount++
+        }
+    }
+    const totalQ = highlights.length * 3
+    const multi = multiCount > totalQ * 0.1
     console.log(`\n## Context quality @${CONTEXT_K} (what \`ask()\` would send the LLM)\n`)
+    console.log(
+        `> relevance: ${judgedCount}/${totalQ} questions from pooled judgements, ` +
+            `${totalQ - judgedCount} from hand annotation. ` +
+            `${multiCount} (${((100 * multiCount) / totalQ).toFixed(1)}%) have more than one relevant passage.\n`,
+    )
     if (!multi) {
         console.log(
-            "> Every question has a single relevant highlight, so ContextRecall@K is algebraically\n" +
-                "> identical to Recall@K and AveragePrecision@K to reciprocal rank. These columns only\n" +
-                "> become independent measurements once `relevant[]` is annotated. Reported anyway so\n" +
-                "> the degenerate case is visible rather than silently misleading.\n",
+            "> WARNING: too few questions have multiple relevant passages, so ContextRecall@K is\n" +
+                "> effectively identical to Recall@K and AveragePrecision@K to reciprocal rank — with a\n" +
+                "> single relevant passage, CtxPrec@K is just recall/K. Treat these three columns as\n" +
+                "> uninformative until pooled judging has run. Reported anyway so the degenerate case\n" +
+                "> is visible rather than silently misleading.\n",
         )
     }
     console.log(

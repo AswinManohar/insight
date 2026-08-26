@@ -40,7 +40,8 @@
     "models:fetch": "node scripts/fetch-models.mjs",
     "eval": "tsx src/eval/run.ts",
     "eval:corpus": "node scripts/fetch-corpus.mjs",
-    "eval:validate": "tsx src/eval/validate.ts"
+    "eval:validate": "tsx src/eval/validate.ts",
+    "eval:pool": "tsx src/eval/pool.ts"
   },
   "private": true,
   "op-sqlite": {

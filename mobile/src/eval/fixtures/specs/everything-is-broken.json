@@ -1,0 +1,262 @@
+{
+  "slug": "everything-is-broken",
+  "source": "Everything is broken",
+  "author": "Dan Luu",
+  "kind": "essay",
+  "highlights": [
+    {
+      "id": "everything-is-broken-01",
+      "anchor": "If I had to guess, I'd say I probably work around hundreds of bugs",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "bugs",
+        "software-quality"
+      ],
+      "summary": "Ordinary software fails so often that one person routes around hundreds of defects in a normal week.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "hundreds of bugs in an average week thousands in a bad week"
+        },
+        {
+          "type": "paraphrase",
+          "q": "how many defects does a single user quietly step past over seven days"
+        },
+        {
+          "type": "oblique",
+          "q": "his opening estimate of how much broken stuff he sidesteps daily"
+        }
+      ]
+    },
+    {
+      "id": "everything-is-broken-02",
+      "anchor": "Gmail doesn't seem slow until you use something",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "performance",
+        "expectations"
+      ],
+      "summary": "Sluggishness feels normal until a faster alternative exposes the lag you had stopped noticing.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "gmail doesn't seem slow until you use something that isn't slow"
+        },
+        {
+          "type": "paraphrase",
+          "q": "you only notice lag after trying a quicker alternative"
+        },
+        {
+          "type": "oblique",
+          "q": "the line about only realising a tool drags once you try a snappier rival"
+        }
+      ]
+    },
+    {
+      "id": "everything-is-broken-03",
+      "anchor": "As far as I can tell, \"the magic of",
+      "sentences": 1,
+      "note": "Matches my experience exactly: my patch sat untouched for a year until someone with an audience noticed it.",
+      "tags": [
+        "open-source",
+        "attention"
+      ],
+      "summary": "Getting maintainers to act depends on public attention, not on the merit of the contribution itself.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "magic of open source front page of reddit HN twitter followers"
+        },
+        {
+          "type": "paraphrase",
+          "q": "contributions get accepted only once enough people are publicly watching"
+        },
+        {
+          "type": "oblique",
+          "q": "that cynical remark about needing an audience before anyone merges your patch"
+        }
+      ]
+    },
+    {
+      "id": "everything-is-broken-04",
+      "anchor": "You can throw together an absurd hack in an hour",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "fuzzing",
+        "pragmatism"
+      ],
+      "summary": "A crude tool built in one sitting still earns its keep, so elegance matters less than existing.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "throw together an absurd hack in an hour turns out pretty useful"
+        },
+        {
+          "type": "paraphrase",
+          "q": "something sloppy assembled quickly can still deliver real value"
+        },
+        {
+          "type": "oblique",
+          "q": "the point about an embarrassing little script still beating nothing at all"
+        }
+      ]
+    },
+    {
+      "id": "everything-is-broken-05",
+      "anchor": "This is the first video game I've played in about 15 years.",
+      "sentences": 3,
+      "note": "The MS Paint aside is the whole argument in six words: simple things stay working.",
+      "tags": [
+        "complexity",
+        "games",
+        "nostalgia"
+      ],
+      "summary": "Older programs seemed dependable mainly because they attempted far less, not because anyone built them better.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "first video game in 15 years MS Paint doesn't have many bugs"
+        },
+        {
+          "type": "paraphrase",
+          "q": "our memory of dependable old programs comes from how little they attempted"
+        },
+        {
+          "type": "oblique",
+          "q": "the aside about why software from way back felt sturdier"
+        }
+      ]
+    },
+    {
+      "id": "everything-is-broken-06",
+      "anchor": "At 18k LOC in tests for 108k LOC of code",
+      "sentences": 2,
+      "note": "",
+      "tags": [
+        "testing",
+        "coverage"
+      ],
+      "summary": "When verification is a sixth the size of the codebase, failures reach users in quantity.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "18k LOC in tests for 108k LOC of code users are going to find bugs"
+        },
+        {
+          "type": "paraphrase",
+          "q": "a thin ratio of checking to implementation guarantees customers hit failures"
+        },
+        {
+          "type": "oblique",
+          "q": "the place where he does the arithmetic on how little was verified"
+        }
+      ]
+    },
+    {
+      "id": "everything-is-broken-07",
+      "anchor": "Even in core Julia, I've run into so many Julia bugs",
+      "sentences": 2,
+      "note": "I do this too and feel guilty about it; naming the cost as interruption rather than laziness helps.",
+      "tags": [
+        "bug-reports",
+        "burnout"
+      ],
+      "summary": "Defects arrive so constantly that reporting each one costs more concentration than it is worth.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "so many Julia bugs that I don't file bugs any more too much of an interruption"
+        },
+        {
+          "type": "paraphrase",
+          "q": "he stopped submitting reports because the constant context switching cost too much focus"
+        },
+        {
+          "type": "oblique",
+          "q": "why he gave up telling maintainers about the problems he hits"
+        }
+      ]
+    },
+    {
+      "id": "everything-is-broken-08",
+      "anchor": "A common response to this sort of comment",
+      "sentences": 5,
+      "note": "The commons framing is the part I keep quoting; it explains the backlogs I walk away from.",
+      "tags": [
+        "open-source",
+        "incentives",
+        "tragedy-of-the-commons"
+      ],
+      "summary": "Volunteers repair faults while faults are rare, but sheer abundance makes the effort feel futile and everyone quits.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "it's open source you ungrateful sod tragedy of the commons making a dent"
+        },
+        {
+          "type": "paraphrase",
+          "q": "volunteers stop repairing faults once the backlog looks unwinnable"
+        },
+        {
+          "type": "oblique",
+          "q": "the argument for why nobody pitches in once the pile gets huge"
+        }
+      ]
+    },
+    {
+      "id": "everything-is-broken-09",
+      "anchor": "Compared to writing unit tests by hand",
+      "sentences": 5,
+      "note": "",
+      "tags": [
+        "fuzzing",
+        "unit-tests",
+        "leverage"
+      ],
+      "summary": "Hours spent on a random-input generator surface far more faults than the same hours typing individual cases.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "100 words a minute typing versus CPU 200 billion instructions a minute fuzzer"
+        },
+        {
+          "type": "paraphrase",
+          "q": "machine-generated trials beat handwritten checks because computers try vastly more possibilities"
+        },
+        {
+          "type": "oblique",
+          "q": "the part weighing human keyboard speed against raw silicon throughput"
+        }
+      ]
+    },
+    {
+      "id": "everything-is-broken-10",
+      "anchor": "Compared to 100ms of latency",
+      "sentences": 7,
+      "note": "This is the argument I want on hand when someone asks me to justify testing time in dollars.",
+      "tags": [
+        "business-case",
+        "revenue",
+        "latency"
+      ],
+      "summary": "A broken page destroys far more revenue than a slow one, so shipping defects is quietly expensive.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "100ms of latency extra clicks revenue lighting piles of money on fire"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the monetary damage of an outright failure versus a merely sluggish experience"
+        },
+        {
+          "type": "oblique",
+          "q": "the part putting a price on shipping something completely broken"
+        }
+      ]
+    }
+  ]
+}

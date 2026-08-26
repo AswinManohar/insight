@@ -1,0 +1,264 @@
+{
+  "slug": "product-market-fit",
+  "source": "Product/Market Fit",
+  "author": "Jason Cohen",
+  "kind": "essay",
+  "highlights": [
+    {
+      "id": "product-market-fit-01",
+      "anchor": "It’s best to start with the subjective experience",
+      "sentences": 2,
+      "note": "The cleanest test I have seen: if I am still debating whether we have it, we don't.",
+      "tags": [
+        "intuition",
+        "certainty"
+      ],
+      "summary": "Fit announces itself; anyone still wondering whether they have reached it has not.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "subjective experience no doubt when you have it"
+        },
+        {
+          "type": "paraphrase",
+          "q": "how do founders know for certain they have arrived"
+        },
+        {
+          "type": "oblique",
+          "q": "the line about how having to ask is itself the answer"
+        }
+      ]
+    },
+    {
+      "id": "product-market-fit-02",
+      "anchor": "It is a momentum change from",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "momentum",
+        "demand"
+      ],
+      "summary": "Fit flips a company from chasing each buyer one at a time to absorbing a rush of unexplained sign-ups.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "momentum change from push to pull flood of signups"
+        },
+        {
+          "type": "paraphrase",
+          "q": "when chasing every buyer turns into being overwhelmed by inbound interest"
+        },
+        {
+          "type": "oblique",
+          "q": "the part where it stops being a slog and starts arriving on its own"
+        }
+      ]
+    },
+    {
+      "id": "product-market-fit-03",
+      "anchor": "In my experience building several companies myself",
+      "sentences": 3,
+      "note": "Three numbers I now check before believing anyone's growth story.",
+      "tags": [
+        "definition",
+        "metrics",
+        "retention"
+      ],
+      "summary": "His test for fit: growth that jumps and holds, churn under three or five percent, and enough scale to count.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "I define Product/Market Fit easy growth high retention cancellation 3%/mo"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the numeric thresholds he uses to decide whether a startup qualifies"
+        },
+        {
+          "type": "oblique",
+          "q": "the checklist of figures a business must clear before calling it real"
+        }
+      ]
+    },
+    {
+      "id": "product-market-fit-04",
+      "anchor": "It’s the proverbial",
+      "sentences": 4,
+      "note": "",
+      "tags": [
+        "growth-pain",
+        "strategy"
+      ],
+      "summary": "Success feels awful while it happens, and naming it matters because it changes hiring, planning and whether the business survives.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "proverbial good problem to have crushing workload brand slipping away"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why the label is worth arguing over: it drives daily decisions and survival"
+        },
+        {
+          "type": "oblique",
+          "q": "the passage about a nice thing that still feels terrible while it is happening",
+          "relevant": [
+            "product-market-fit-04",
+            "product-market-fit-05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product-market-fit-05",
+      "anchor": "I distinctly remember when we flipped",
+      "sentences": 7,
+      "note": "This is what made me stop treating hiring as something to sort out later.",
+      "tags": [
+        "hiring",
+        "scaling",
+        "founder-story"
+      ],
+      "summary": "At WP Engine the surge broke support and migrations, and recruiting only once they were drowning made everything worse.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "Zendesk tickets white-glove site-migration hiring takes time fell behind"
+        },
+        {
+          "type": "paraphrase",
+          "q": "his firsthand account of a five-person startup swamped once demand turned on"
+        },
+        {
+          "type": "oblique",
+          "q": "that story about waiting too long to bring people in"
+        }
+      ]
+    },
+    {
+      "id": "product-market-fit-06",
+      "anchor": "Sometimes there’s another shift in the slope of the line",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "growth-curve",
+        "second-product"
+      ],
+      "summary": "A second hit product, a richer market or a different business model can bend the growth line upward again.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "another shift in the slope of the line second successful product"
+        },
+        {
+          "type": "paraphrase",
+          "q": "what makes a mature firm's growth rate step up a second time"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit about the curve bending again years later"
+        }
+      ]
+    },
+    {
+      "id": "product-market-fit-07",
+      "anchor": "The bottom line is, these growth curves matching",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "universality",
+        "growth-curve"
+      ],
+      "summary": "The same shape appears whatever the audience, the pricing model, the medium or how the company was financed.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "growth curves matching fit common with all business models B2B B2C"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the pattern holds no matter the audience or how a firm is financed"
+        },
+        {
+          "type": "oblique",
+          "q": "the wrap-up saying it happens the same way everywhere"
+        }
+      ]
+    },
+    {
+      "id": "product-market-fit-08",
+      "anchor": "Founders often think cancellation of 5-7% per month",
+      "sentences": 3,
+      "note": "We defended a 6% number for a whole quarter. This settles it.",
+      "tags": [
+        "churn",
+        "growth-limits"
+      ],
+      "summary": "Tolerating five to seven percent monthly loss is a mistake: heavy churn caps how large a company can ever become.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "founders think cancellation 5-7% per month is OK mistaken ceiling"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why steady monthly loss of subscribers limits how big you can get"
+        },
+        {
+          "type": "oblique",
+          "q": "that warning about how losing users quietly caps your size"
+        }
+      ]
+    },
+    {
+      "id": "product-market-fit-09",
+      "anchor": "It’s not actually about finances",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "churn",
+        "retention"
+      ],
+      "summary": "Churn matters not as a financial figure but as proof that people no longer want what you built.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "not actually about finances customers are choosing to leave"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the metric only counts because it shows people no longer want the product"
+        },
+        {
+          "type": "oblique",
+          "q": "the line insisting it isn't really a money thing"
+        }
+      ]
+    },
+    {
+      "id": "product-market-fit-10",
+      "anchor": "If your company is growing slowly",
+      "sentences": 6,
+      "note": "Kept this one for the weeks when nothing is moving.",
+      "tags": [
+        "patience",
+        "failure"
+      ],
+      "summary": "Slow growth is not defeat, only the absence of fit so far, and whether it ever arrives is unknowable.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "growing slowly doesn't mean you failed grind out a profitable company"
+        },
+        {
+          "type": "paraphrase",
+          "q": "reassurance for a business that has not yet caught its break"
+        },
+        {
+          "type": "oblique",
+          "q": "the reassuring ending for people whose idea hasn't taken off"
+        }
+      ]
+    }
+  ]
+}

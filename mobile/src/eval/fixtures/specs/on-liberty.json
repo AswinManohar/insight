@@ -1,0 +1,271 @@
+{
+  "slug": "on-liberty",
+  "source": "On Liberty",
+  "author": "John Stuart Mill",
+  "kind": "book",
+  "chapterNames": [
+    "INTRODUCTORY.",
+    "OF THE LIBERTY OF THOUGHT AND DISCUSSION.",
+    "OF INDIVIDUALITY, AS ONE OF THE ELEMENTS OF WELL-BEING.",
+    "OF THE LIMITS TO THE AUTHORITY OF SOCIETY OVER THE INDIVIDUAL.",
+    "APPLICATIONS."
+  ],
+  "highlights": [
+    {
+      "id": "on-liberty-01",
+      "anchor": "He who knows only his own side of the case",
+      "sentences": 1,
+      "note": "I reread this after every argument I thought I had won without ever having looked properly at the other position.",
+      "tags": [
+        "debate",
+        "understanding"
+      ],
+      "summary": "You cannot claim to grasp a position until you can state the strongest objections to it.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "knows only his own side of the case knows little"
+        },
+        {
+          "type": "paraphrase",
+          "q": "understanding a position requires being able to state the objections to it"
+        },
+        {
+          "type": "oblique",
+          "q": "that line about people who never hear the other half of an argument"
+        }
+      ]
+    },
+    {
+      "id": "on-liberty-02",
+      "anchor": "Human nature is not a machine to be built after a model",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "individuality",
+        "human-nature"
+      ],
+      "summary": "People are living things that must unfold in their own direction, not devices assembled to perform a fixed task.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "human nature machine built after a model tree grow develop"
+        },
+        {
+          "type": "paraphrase",
+          "q": "are people manufactured to a design or do they unfold from within"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit comparing us to something that grows rather than something assembled"
+        }
+      ]
+    },
+    {
+      "id": "on-liberty-03",
+      "anchor": "Precisely because the tyranny of opinion is such as to make eccentricity a reproach",
+      "sentences": 1,
+      "note": "Worth remembering the next time I trim an opinion down to something safe to say out loud.",
+      "tags": [
+        "eccentricity",
+        "conformity"
+      ],
+      "summary": "Because oddity is punished by public disapproval, deliberate oddity becomes a public service.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "tyranny of opinion makes eccentricity a reproach people should be eccentric"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why being strange on purpose is valuable when everyone punishes strangeness"
+        },
+        {
+          "type": "oblique",
+          "q": "that argument for being a bit weird on purpose"
+        }
+      ]
+    },
+    {
+      "id": "on-liberty-04",
+      "anchor": "If society lets any considerable number of its members grow up mere children",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "education",
+        "paternalism",
+        "responsibility"
+      ],
+      "summary": "If people reach adulthood unable to weigh long-term reasons, the community that raised them is at fault, not they.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "society lets its members grow up mere children blame consequences"
+        },
+        {
+          "type": "paraphrase",
+          "q": "who is responsible when adults never learn to weigh long-term outcomes"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit about the way we raise kids coming back to bite us"
+        }
+      ]
+    },
+    {
+      "id": "on-liberty-05",
+      "anchor": "An opinion that corn-dealers are starvers of the poor",
+      "sentences": 3,
+      "note": "The clearest line I have found between saying a thing and setting a crowd on someone.",
+      "tags": [
+        "speech",
+        "incitement",
+        "harm"
+      ],
+      "summary": "The same claim may be publishable in print yet punishable when shouted to an angry crowd ready to act on it.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "corn-dealers are starvers of the poor excited mob placard"
+        },
+        {
+          "type": "paraphrase",
+          "q": "when does a statement stop being protected and become incitement"
+        },
+        {
+          "type": "oblique",
+          "q": "the example about words that are fine in print but dangerous shouted at an angry crowd"
+        }
+      ]
+    },
+    {
+      "id": "on-liberty-06",
+      "anchor": "The fatal tendency of mankind to leave off thinking",
+      "sentences": 2,
+      "note": "This is the failure mode I fall into most: I stop examining a belief the moment it stops feeling risky.",
+      "tags": [
+        "complacency",
+        "belief"
+      ],
+      "summary": "Once a belief stops being questioned it goes inert, and that unexamined settledness produces most of our mistakes.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "deep slumber of a decided opinion leave off thinking"
+        },
+        {
+          "type": "paraphrase",
+          "q": "beliefs go dead once nobody bothers to question them any more"
+        },
+        {
+          "type": "oblique",
+          "q": "that phrase about ideas falling asleep once everyone agrees"
+        }
+      ]
+    },
+    {
+      "id": "on-liberty-07",
+      "anchor": "A general State education is a mere contrivance",
+      "sentences": 2,
+      "note": "",
+      "tags": [
+        "education",
+        "state",
+        "uniformity"
+      ],
+      "summary": "Schooling run by the government stamps citizens into one shape, so it should be one option among rivals, never the only one.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "general State education contrivance for moulding people exactly like one another"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why teaching every child the same way lets rulers shape how they think"
+        },
+        {
+          "type": "oblique",
+          "q": "the warning about schools turning out identical citizens"
+        }
+      ]
+    },
+    {
+      "id": "on-liberty-08",
+      "anchor": "The object of this Essay is to assert one very simple principle",
+      "sentences": 5,
+      "note": "The whole book is a gloss on these few sentences; everything after it is application.",
+      "tags": [
+        "harm-principle",
+        "liberty",
+        "coercion"
+      ],
+      "summary": "Force may be used against an adult only to stop him hurting someone else, never for his own benefit.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "sole end self-protection prevent harm to others his own good not a sufficient warrant"
+        },
+        {
+          "type": "paraphrase",
+          "q": "what single justification allows other people to override an adult's choices"
+        },
+        {
+          "type": "oblique",
+          "q": "the rule about when you get to stop somebody doing as they please"
+        }
+      ]
+    },
+    {
+      "id": "on-liberty-09",
+      "anchor": "Like other tyrannies, the tyranny of the majority was at first",
+      "sentences": 4,
+      "note": "",
+      "tags": [
+        "conformity",
+        "tyranny",
+        "society"
+      ],
+      "summary": "Coercion by disapproval reaches further than any law, so freedom needs protecting from neighbours as much as from rulers.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "tyranny of the majority social tyranny more formidable than political oppression"
+        },
+        {
+          "type": "paraphrase",
+          "q": "crowd disapproval limits a person's everyday choices beyond what statutes touch"
+        },
+        {
+          "type": "oblique",
+          "q": "the warning about how everyday disapproval reaches deeper than a courtroom ever could"
+        }
+      ]
+    },
+    {
+      "id": "on-liberty-10",
+      "anchor": "If all mankind minus one, were of one opinion",
+      "sentences": 4,
+      "note": "",
+      "tags": [
+        "censorship",
+        "free-speech",
+        "truth"
+      ],
+      "summary": "Suppressing a view robs everyone else: if it was true they lose truth, if false they lose truth sharpened by argument.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "all mankind minus one silencing an opinion robbing the human race"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why suppressing a view costs everybody else, not just its holder"
+        },
+        {
+          "type": "oblique",
+          "q": "the thought experiment with a single dissenter against the entire world"
+        }
+      ]
+    }
+  ]
+}

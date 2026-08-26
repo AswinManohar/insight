@@ -1,6 +1,2074 @@
 {
   "highlights": [
     {
+      "id": "aggregation-theory-01",
+      "slug": "aggregation-theory",
+      "source": "Aggregation Theory",
+      "author": "Ben Thompson",
+      "kind": "essay",
+      "text": "The fundamental disruption of the Internet has been to turn this dynamic on its head.",
+      "note": "The whole essay pivots on this sentence, and I keep quoting it at people who think the internet just made things cheaper.",
+      "tags": [
+        "internet",
+        "disruption"
+      ],
+      "summary": "The internet reversed who holds power between the people who make things and the people who deliver them.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "fundamental disruption of the Internet turn this dynamic on its head"
+        },
+        {
+          "type": "paraphrase",
+          "q": "how the web reversed the old balance of power in an industry",
+          "relevant": [
+            "aggregation-theory-01",
+            "aggregation-theory-02"
+          ]
+        },
+        {
+          "type": "oblique",
+          "q": "the line about everything getting flipped upside down once we went online"
+        }
+      ]
+    },
+    {
+      "id": "aggregation-theory-02",
+      "slug": "aggregation-theory",
+      "source": "Aggregation Theory",
+      "author": "Ben Thompson",
+      "kind": "essay",
+      "text": "First, the Internet has made distribution (of digital goods) free, neutralizing the advantage that pre-Internet distributors leveraged to integrate with suppliers. Secondly, the Internet has made transaction costs zero, making it viable for a distributor to integrate forward with end users/consumers at scale.",
+      "note": "",
+      "tags": [
+        "distribution",
+        "transaction-costs"
+      ],
+      "summary": "Free digital delivery and costless deals let a middleman court the customer directly instead of locking up producers.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "internet made distribution free and transaction costs zero"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the two things the network killed that used to protect middlemen"
+        },
+        {
+          "type": "oblique",
+          "q": "that bit about the two things the web dropped to nothing"
+        }
+      ]
+    },
+    {
+      "id": "aggregation-theory-03",
+      "slug": "aggregation-theory",
+      "source": "Aggregation Theory",
+      "author": "Ben Thompson",
+      "kind": "essay",
+      "text": "In retrospect, there is a clear thread. In fact, I believe this thread runs through nearly every post on Stratechery, not just the last three. I am calling that thread Aggregation Theory .",
+      "note": "",
+      "tags": [
+        "aggregation-theory",
+        "framing"
+      ],
+      "summary": "He gives a name to the pattern he now sees running under almost everything he has written.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "clear thread runs through nearly every post calling it Aggregation Theory"
+        },
+        {
+          "type": "paraphrase",
+          "q": "where the author finally names the idea connecting his earlier pieces"
+        },
+        {
+          "type": "oblique",
+          "q": "the moment he realises all his writing had been circling one idea"
+        }
+      ]
+    },
+    {
+      "id": "aggregation-theory-04",
+      "slug": "aggregation-theory",
+      "source": "Aggregation Theory",
+      "author": "Ben Thompson",
+      "kind": "essay",
+      "text": "The value chain for any given consumer market is divided into three parts: suppliers, distributors, and consumers/users. The best way to make outsize profits in any of these markets is to either gain a horizontal monopoly in one of the three parts or to integrate two of the parts such that you have a competitive advantage in delivering a vertical solution. In the pre-Internet era the latter depended on controlling distribution. For example, printed newspapers were the primary means of delivering content to consumers in a given geographic region, so newspapers integrated backwards into content creation (i.e. supplier) and earned outsized profits through the delivery of advertising. A similar dynamic existed in all kinds of industries, such as book publishers (distribution capabilities integrated with control of authors), video (broadcast availability integrated with purchasing content), taxis (dispatch capabilities integrated with medallions and car ownership), hotels (brand trust integrated with vacant rooms), and more. Note how the distributors in all of these industries integrated backwards into supply: there have always been far more users/consumers than suppliers, which means that in a world where transactions are costly owning the supplier relationship provides significantly more leverage.",
+      "note": "The clearest explanation I have read of why old media companies were built the shape they were.",
+      "tags": [
+        "value-chain",
+        "integration",
+        "pre-internet"
+      ],
+      "summary": "Before the internet, whoever controlled delivery could tie up producers and keep the profit, from newspapers to hotels to taxis.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "value chain suppliers distributors consumers horizontal monopoly vertical solution"
+        },
+        {
+          "type": "paraphrase",
+          "q": "how companies used to earn outsized money by owning delivery and tying up producers"
+        },
+        {
+          "type": "oblique",
+          "q": "the part explaining who held the power before everything moved online"
+        }
+      ]
+    },
+    {
+      "id": "aggregation-theory-05",
+      "slug": "aggregation-theory",
+      "source": "Aggregation Theory",
+      "author": "Ben Thompson",
+      "kind": "essay",
+      "text": "This has fundamentally changed the plane of competition: no longer do distributors compete based upon exclusive supplier relationships, with consumers/users an afterthought. Instead, suppliers can be commoditized leaving consumers/users as a first order priority. By extension, this means that the most important factor determining success is the user experience: the best distributors/aggregators/market-makers win by providing the best experience, which earns them the most consumers/users, which attracts the most suppliers, which enhances the user experience in a virtuous cycle. The result is the shift in value predicted by the Conservation of Attractive Profits . Previous incumbents, such as newspapers, book publishers, networks, taxi companies, and hoteliers, all of whom integrated backwards, lose value in favor of aggregators who aggregate modularized suppliers — which they often don’t pay for — to consumers/users with whom they have an exclusive relationship at scale.",
+      "note": "Every product argument I have lost eventually came back to this: the experience is the moat, not the supply deal.",
+      "tags": [
+        "user-experience",
+        "aggregation",
+        "virtuous-cycle"
+      ],
+      "summary": "Once producers are interchangeable, whoever pleases customers best wins, and the old middlemen bleed value to the new gatekeepers.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "plane of competition user experience virtuous cycle attracts suppliers"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why pleasing the customer became the thing that decides who wins a market"
+        },
+        {
+          "type": "oblique",
+          "q": "the flywheel idea where getting bigger keeps making you harder to beat"
+        }
+      ]
+    },
+    {
+      "id": "aggregation-theory-06",
+      "slug": "aggregation-theory",
+      "source": "Aggregation Theory",
+      "author": "Ben Thompson",
+      "kind": "essay",
+      "text": "The shift to digital has exposed these proxies for the rent-collection mechanisms they are.",
+      "note": "Made me rethink what I am actually paying for whenever I pay for a subscription.",
+      "tags": [
+        "media",
+        "monetization"
+      ],
+      "summary": "Paying for a newspaper or a CD was always a toll rather than a payment, and going digital made that obvious.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "digital exposed these proxies as rent-collection mechanisms"
+        },
+        {
+          "type": "paraphrase",
+          "q": "going online showed that the old ways of charging were just tolls"
+        },
+        {
+          "type": "oblique",
+          "q": "the jab at how the old business models were basically tollbooths"
+        }
+      ]
+    },
+    {
+      "id": "aggregation-theory-07",
+      "slug": "aggregation-theory",
+      "source": "Aggregation Theory",
+      "author": "Ben Thompson",
+      "kind": "essay",
+      "text": "Facebook, though, has built in some respects an even stronger position: its suppliers are its users, so while it, like Google, aggregates content that it gets for free, it also has exclusive access to that content.",
+      "note": "",
+      "tags": [
+        "facebook",
+        "user-generated",
+        "supply"
+      ],
+      "summary": "Facebook's edge is that the people who fill it are also the audience, so nobody else can carry the same material.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "facebook suppliers are its users exclusive access to that content"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the company whose audience also produces everything the audience comes to read"
+        },
+        {
+          "type": "oblique",
+          "q": "why the social network ends up with a tighter grip than the search engine"
+        }
+      ]
+    },
+    {
+      "id": "aggregation-theory-08",
+      "slug": "aggregation-theory",
+      "source": "Aggregation Theory",
+      "author": "Ben Thompson",
+      "kind": "essay",
+      "text": "The third wave are industries that don’t have such an obvious digital component. Airbnb, for example, deals with vacant rooms; what makes it work is the way it has digitized — and thus commoditized — trust. Uber deals with cars; it has digitized both trust and dispatch. More importantly, both have nailed the user experience in a way that incumbents have been sorely lacking. Both companies also sit in a sort of middle ground between Facebook and Google: their suppliers are not exclusive in theory, but increasingly are exclusive in reality as both benefit from a virtuous cycle of more users leading to increased utilization of suppliers.",
+      "note": "",
+      "tags": [
+        "uber",
+        "airbnb",
+        "trust"
+      ],
+      "summary": "Lodging and ride startups won by turning trust and dispatch into software and by treating the customer experience as the product.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "airbnb vacant rooms digitized trust uber dispatch middle ground"
+        },
+        {
+          "type": "paraphrase",
+          "q": "how home rental and ride hailing apps beat businesses with nothing to put online",
+          "relevant": [
+            "aggregation-theory-08",
+            "aggregation-theory-10"
+          ]
+        },
+        {
+          "type": "oblique",
+          "q": "the part about the analogue services that got upended anyway"
+        }
+      ]
+    },
+    {
+      "id": "aggregation-theory-09",
+      "slug": "aggregation-theory",
+      "source": "Aggregation Theory",
+      "author": "Ben Thompson",
+      "kind": "essay",
+      "text": "What is important to note is that in all of these examples there are strong winner-take-all effects.",
+      "note": "This is the part I keep arguing with — it reads as inevitable, and I am not sure it is.",
+      "tags": [
+        "winner-take-all",
+        "scale"
+      ],
+      "summary": "Markets of this kind tend to end with one dominant player rather than several sharing the field.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "strong winner-take-all effects in all of these examples"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the claim that markets like these collapse toward a single dominant firm"
+        },
+        {
+          "type": "oblique",
+          "q": "the reason only one company usually ends up owning a market like this"
+        }
+      ]
+    },
+    {
+      "id": "aggregation-theory-10",
+      "slug": "aggregation-theory",
+      "source": "Aggregation Theory",
+      "author": "Ben Thompson",
+      "kind": "essay",
+      "text": "The Uber and Airbnb examples are especially important: vacant rooms and taxis have not been digitized, but they have been disrupted. I suspect that nearly every industry will belatedly discover it has a critical function that can be digitized and commodified, precipitating this shift. The profound changes caused by the Internet are only just beginning; aggregation theory is the means.",
+      "note": "",
+      "tags": [
+        "prediction",
+        "digitization"
+      ],
+      "summary": "He expects almost every trade to discover some core piece of itself can become software, and to be upended by it.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "vacant rooms and taxis have not been digitized but they have been disrupted",
+          "relevant": [
+            "aggregation-theory-10",
+            "aggregation-theory-08"
+          ]
+        },
+        {
+          "type": "paraphrase",
+          "q": "his forecast that any business will find one core function turned into software"
+        },
+        {
+          "type": "oblique",
+          "q": "the closing prediction about what happens to everyone else next"
+        }
+      ]
+    },
+    {
+      "id": "everything-is-broken-01",
+      "slug": "everything-is-broken",
+      "source": "Everything is broken",
+      "author": "Dan Luu",
+      "kind": "essay",
+      "text": "If I had to guess, I'd say I probably work around hundreds of bugs in an average week, and thousands in a bad week.",
+      "note": "",
+      "tags": [
+        "bugs",
+        "software-quality"
+      ],
+      "summary": "Ordinary software fails so often that one person routes around hundreds of defects in a normal week.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "hundreds of bugs in an average week thousands in a bad week"
+        },
+        {
+          "type": "paraphrase",
+          "q": "how many defects does a single user quietly step past over seven days"
+        },
+        {
+          "type": "oblique",
+          "q": "his opening estimate of how much broken stuff he sidesteps daily"
+        }
+      ]
+    },
+    {
+      "id": "everything-is-broken-02",
+      "slug": "everything-is-broken",
+      "source": "Everything is broken",
+      "author": "Dan Luu",
+      "kind": "essay",
+      "text": "Gmail doesn't seem slow until you use something that isn't slow.",
+      "note": "",
+      "tags": [
+        "performance",
+        "expectations"
+      ],
+      "summary": "Sluggishness feels normal until a faster alternative exposes the lag you had stopped noticing.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "gmail doesn't seem slow until you use something that isn't slow"
+        },
+        {
+          "type": "paraphrase",
+          "q": "you only notice lag after trying a quicker alternative"
+        },
+        {
+          "type": "oblique",
+          "q": "the line about only realising a tool drags once you try a snappier rival"
+        }
+      ]
+    },
+    {
+      "id": "everything-is-broken-03",
+      "slug": "everything-is-broken",
+      "source": "Everything is broken",
+      "author": "Dan Luu",
+      "kind": "essay",
+      "text": "As far as I can tell, \"the magic of O P E N S O U R C E\" is code for the magic of hitting the front page of reddit/HN or having lots of twitter followers.",
+      "note": "Matches my experience exactly: my patch sat untouched for a year until someone with an audience noticed it.",
+      "tags": [
+        "open-source",
+        "attention"
+      ],
+      "summary": "Getting maintainers to act depends on public attention, not on the merit of the contribution itself.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "magic of open source front page of reddit HN twitter followers"
+        },
+        {
+          "type": "paraphrase",
+          "q": "contributions get accepted only once enough people are publicly watching"
+        },
+        {
+          "type": "oblique",
+          "q": "that cynical remark about needing an audience before anyone merges your patch"
+        }
+      ]
+    },
+    {
+      "id": "everything-is-broken-04",
+      "slug": "everything-is-broken",
+      "source": "Everything is broken",
+      "author": "Dan Luu",
+      "kind": "essay",
+      "text": "You can throw together an absurd hack in an hour and it will turn out to be pretty useful.",
+      "note": "",
+      "tags": [
+        "fuzzing",
+        "pragmatism"
+      ],
+      "summary": "A crude tool built in one sitting still earns its keep, so elegance matters less than existing.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "throw together an absurd hack in an hour turns out pretty useful"
+        },
+        {
+          "type": "paraphrase",
+          "q": "something sloppy assembled quickly can still deliver real value"
+        },
+        {
+          "type": "oblique",
+          "q": "the point about an embarrassing little script still beating nothing at all"
+        }
+      ]
+    },
+    {
+      "id": "everything-is-broken-05",
+      "slug": "everything-is-broken",
+      "source": "Everything is broken",
+      "author": "Dan Luu",
+      "kind": "essay",
+      "text": "This is the first video game I've played in about 15 years. I tend to think of games as being pretty reliable, but that's probably because games were much simpler 15 years ago. MS Paint doesn't have many bugs, either.",
+      "note": "The MS Paint aside is the whole argument in six words: simple things stay working.",
+      "tags": [
+        "complexity",
+        "games",
+        "nostalgia"
+      ],
+      "summary": "Older programs seemed dependable mainly because they attempted far less, not because anyone built them better.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "first video game in 15 years MS Paint doesn't have many bugs"
+        },
+        {
+          "type": "paraphrase",
+          "q": "our memory of dependable old programs comes from how little they attempted"
+        },
+        {
+          "type": "oblique",
+          "q": "the aside about why software from way back felt sturdier"
+        }
+      ]
+    },
+    {
+      "id": "everything-is-broken-06",
+      "slug": "everything-is-broken",
+      "source": "Everything is broken",
+      "author": "Dan Luu",
+      "kind": "essay",
+      "text": "At 18k LOC in tests for 108k LOC of code, users are going to find bugs. A lot of bugs.",
+      "note": "",
+      "tags": [
+        "testing",
+        "coverage"
+      ],
+      "summary": "When verification is a sixth the size of the codebase, failures reach users in quantity.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "18k LOC in tests for 108k LOC of code users are going to find bugs"
+        },
+        {
+          "type": "paraphrase",
+          "q": "a thin ratio of checking to implementation guarantees customers hit failures"
+        },
+        {
+          "type": "oblique",
+          "q": "the place where he does the arithmetic on how little was verified"
+        }
+      ]
+    },
+    {
+      "id": "everything-is-broken-07",
+      "slug": "everything-is-broken",
+      "source": "Everything is broken",
+      "author": "Dan Luu",
+      "kind": "essay",
+      "text": "Even in core Julia, I've run into so many Julia bugs that I don't file bugs any more. It's just too much of an interruption.",
+      "note": "I do this too and feel guilty about it; naming the cost as interruption rather than laziness helps.",
+      "tags": [
+        "bug-reports",
+        "burnout"
+      ],
+      "summary": "Defects arrive so constantly that reporting each one costs more concentration than it is worth.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "so many Julia bugs that I don't file bugs any more too much of an interruption"
+        },
+        {
+          "type": "paraphrase",
+          "q": "he stopped submitting reports because the constant context switching cost too much focus"
+        },
+        {
+          "type": "oblique",
+          "q": "why he gave up telling maintainers about the problems he hits"
+        }
+      ]
+    },
+    {
+      "id": "everything-is-broken-08",
+      "slug": "everything-is-broken",
+      "source": "Everything is broken",
+      "author": "Dan Luu",
+      "kind": "essay",
+      "text": "A common response to this sort of comment is that it's open source, you ungrateful sod, why don't you fix the bugs yourself? I do fix some bugs, but there literally aren't enough hours in a week for me to debug and fix every bug I run into. There's a tragedy of the commons effect here. If there are only a few bugs, developers are likely to fix the bugs they run across. But if there are so many bugs that making a dent is hopeless, a lot of people won't bother.",
+      "note": "The commons framing is the part I keep quoting; it explains the backlogs I walk away from.",
+      "tags": [
+        "open-source",
+        "incentives",
+        "tragedy-of-the-commons"
+      ],
+      "summary": "Volunteers repair faults while faults are rare, but sheer abundance makes the effort feel futile and everyone quits.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "it's open source you ungrateful sod tragedy of the commons making a dent"
+        },
+        {
+          "type": "paraphrase",
+          "q": "volunteers stop repairing faults once the backlog looks unwinnable"
+        },
+        {
+          "type": "oblique",
+          "q": "the argument for why nobody pitches in once the pile gets huge"
+        }
+      ]
+    },
+    {
+      "id": "everything-is-broken-09",
+      "slug": "everything-is-broken",
+      "source": "Everything is broken",
+      "author": "Dan Luu",
+      "kind": "essay",
+      "text": "Compared to writing unit tests by hand: even if I knew what the bugs were in advance, I'd be hard pressed to code fast enough to generate 30 bugs in an hour. 30 bugs in a day? Sure, but not if I don't already know what the bugs are in advance. This isn't to say that unit testing isn't valuable, but if you're going to spend a few hours writing tests, a few hours writing a fuzzer is going to go a longer way than a few hours writing unit tests. You might be able to hit 100 words a minute by typing, but your CPU can easily execute 200 billion instructions a minute. It's no contest.",
+      "note": "",
+      "tags": [
+        "fuzzing",
+        "unit-tests",
+        "leverage"
+      ],
+      "summary": "Hours spent on a random-input generator surface far more faults than the same hours typing individual cases.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "100 words a minute typing versus CPU 200 billion instructions a minute fuzzer"
+        },
+        {
+          "type": "paraphrase",
+          "q": "machine-generated trials beat handwritten checks because computers try vastly more possibilities"
+        },
+        {
+          "type": "oblique",
+          "q": "the part weighing human keyboard speed against raw silicon throughput"
+        }
+      ]
+    },
+    {
+      "id": "everything-is-broken-10",
+      "slug": "everything-is-broken",
+      "source": "Everything is broken",
+      "author": "Dan Luu",
+      "kind": "essay",
+      "text": "Compared to 100ms of latency, how bad is it when your page loads and then bugs out in a way that makes it totally unusable? What if it destroys user state and makes the user re-enter everything they wanted to buy into their cart? Removing one extra click is worth a huge amount of revenue, and now we're talking about adding 10 extra clicks or infinite latency to a random subset of users. And not a small subset, either. Want to stop lighting piles of money on fire? Write tests. If that's too much work, at least use the data you already have to find bugs .",
+      "note": "This is the argument I want on hand when someone asks me to justify testing time in dollars.",
+      "tags": [
+        "business-case",
+        "revenue",
+        "latency"
+      ],
+      "summary": "A broken page destroys far more revenue than a slow one, so shipping defects is quietly expensive.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "100ms of latency extra clicks revenue lighting piles of money on fire"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the monetary damage of an outright failure versus a merely sluggish experience"
+        },
+        {
+          "type": "oblique",
+          "q": "the part putting a price on shipping something completely broken"
+        }
+      ]
+    },
+    {
+      "id": "meditations-01",
+      "slug": "meditations",
+      "source": "Meditations",
+      "author": "Marcus Aurelius",
+      "kind": "book",
+      "text": "The time of a man's life is as a point; the substance of it ever flowing, the sense obscure; and the whole composition of the body tending to corruption.",
+      "note": "I reread this whenever I catch myself planning as though I had unlimited runway.",
+      "tags": [
+        "impermanence",
+        "mortality"
+      ],
+      "summary": "A human lifetime amounts to a single point, with everything in it flowing away and breaking down.",
+      "chapter": "THE SECOND BOOK",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "time of a man's life is as a point substance ever flowing"
+        },
+        {
+          "type": "paraphrase",
+          "q": "how brief and unstable a human existence really is"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit where a lifetime shrinks down to almost nothing"
+        }
+      ]
+    },
+    {
+      "id": "meditations-02",
+      "slug": "meditations",
+      "source": "Meditations",
+      "author": "Marcus Aurelius",
+      "kind": "book",
+      "text": "Thou must be like a promontory of the sea, against which though the waves beat continually, yet it both itself stands, and about it are those swelling waves stilled and quieted.",
+      "note": "",
+      "tags": [
+        "resilience",
+        "adversity"
+      ],
+      "summary": "Stand firm under repeated assault and the force breaking against you eventually settles.",
+      "chapter": "THE FOURTH BOOK",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "promontory of the sea waves beat continually"
+        },
+        {
+          "type": "paraphrase",
+          "q": "hold steady under constant attack until it dies down"
+        },
+        {
+          "type": "oblique",
+          "q": "that image of standing firm while everything crashes into you"
+        }
+      ]
+    },
+    {
+      "id": "meditations-03",
+      "slug": "meditations",
+      "source": "Meditations",
+      "author": "Marcus Aurelius",
+      "kind": "book",
+      "text": "Whatsoever doth happen in the world, is, in the course of nature, as usual and ordinary as a rose in the spring, and fruit in summer.",
+      "note": "",
+      "tags": [
+        "acceptance",
+        "nature"
+      ],
+      "summary": "Anything that befalls you is as routine and natural as flowers and fruit arriving in their season.",
+      "chapter": "THE FOURTH BOOK",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "as usual and ordinary as a rose in the spring and fruit in summer"
+        },
+        {
+          "type": "paraphrase",
+          "q": "whatever befalls you is entirely normal and to be expected",
+          "relevant": [
+            "meditations-03",
+            "meditations-10"
+          ]
+        },
+        {
+          "type": "oblique",
+          "q": "the line comparing bad luck to seasons arriving on time"
+        }
+      ]
+    },
+    {
+      "id": "meditations-04",
+      "slug": "meditations",
+      "source": "Meditations",
+      "author": "Marcus Aurelius",
+      "kind": "book",
+      "text": "Whatsoever any man either doth or saith, thou must be good; not for any man's sake, but for thine own nature's sake; as if either gold, or the emerald, or purple, should ever be saying to themselves, Whatsoever any man either doth or saith, I must still be an emerald, and I must keep my colour.",
+      "note": "The answer I needed to the excuse that everyone else was behaving badly first.",
+      "tags": [
+        "integrity",
+        "character"
+      ],
+      "summary": "Stay good no matter how others behave, the way a gem simply keeps on being what it is.",
+      "chapter": "THE SEVENTH BOOK",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "emerald keep my colour whatsoever any man doth or saith"
+        },
+        {
+          "type": "paraphrase",
+          "q": "remain decent regardless of how badly people around you act"
+        },
+        {
+          "type": "oblique",
+          "q": "the comparison between a person's character and a precious stone"
+        }
+      ]
+    },
+    {
+      "id": "meditations-05",
+      "slug": "meditations",
+      "source": "Meditations",
+      "author": "Marcus Aurelius",
+      "kind": "book",
+      "text": "Remember how long thou hast already put off these things, and how often a certain day and hour as it were, having been set unto thee by the gods, thou hast neglected it. It is high time for thee to understand the true nature both of the world, whereof thou art a part; and of that Lord and Governor of the world, from whom, as a channel from the spring, thou thyself didst flow: and that there is but a certain limit of time appointed unto thee, which if thou shalt not make use of to calm and allay the many distempers of thy soul, it will pass away and thou with it, and never after return.",
+      "note": "",
+      "tags": [
+        "procrastination",
+        "time"
+      ],
+      "summary": "You have wasted chance after chance; what is left to you is limited and will not come round again.",
+      "chapter": "THE SECOND BOOK",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "how long thou hast already put off these things limit of time appointed"
+        },
+        {
+          "type": "paraphrase",
+          "q": "stop postponing the work of becoming who you meant to be"
+        },
+        {
+          "type": "oblique",
+          "q": "that bit about running out of chances you kept wasting"
+        }
+      ]
+    },
+    {
+      "id": "meditations-06",
+      "slug": "meditations",
+      "source": "Meditations",
+      "author": "Marcus Aurelius",
+      "kind": "book",
+      "text": "If anybody shall reprove me, and shall make it apparent unto me, that in any either opinion or action of mine I do err, I will most gladly retract. For it is the truth that I seek after, by which I am sure that never any man was hurt; and as sure, that he is hurt that continueth in any error, or ignorance whatsoever.",
+      "note": "I want this on a card at every design review I sit in on.",
+      "tags": [
+        "truth",
+        "humility"
+      ],
+      "summary": "He welcomes being shown he is wrong, since truth injures nobody while staying mistaken does real harm.",
+      "chapter": "THE SIXTH BOOK",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "gladly retract reprove truth I seek after error ignorance"
+        },
+        {
+          "type": "paraphrase",
+          "q": "being corrected is a gift because only staying mistaken does damage"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit about happily changing your mind when someone shows you're wrong"
+        }
+      ]
+    },
+    {
+      "id": "meditations-07",
+      "slug": "meditations",
+      "source": "Meditations",
+      "author": "Marcus Aurelius",
+      "kind": "book",
+      "text": "Not as though thou hadst thousands of years to live. Death hangs over thee: whilst yet thou livest, whilst thou mayest, be good.",
+      "note": "",
+      "tags": [
+        "mortality",
+        "urgency"
+      ],
+      "summary": "You do not have unlimited time, so be good now, while you still can.",
+      "chapter": "THE FOURTH BOOK",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "death hangs over thee whilst thou livest whilst thou mayest be good"
+        },
+        {
+          "type": "paraphrase",
+          "q": "act well immediately because your remaining span is short"
+        },
+        {
+          "type": "oblique",
+          "q": "that short one about acting now before your span runs out"
+        }
+      ]
+    },
+    {
+      "id": "meditations-08",
+      "slug": "meditations",
+      "source": "Meditations",
+      "author": "Marcus Aurelius",
+      "kind": "book",
+      "text": "They seek for themselves private retiring places, as country villages, the sea-shore, mountains; yea thou thyself art wont to long much after such places. But all this thou must know proceeds from simplicity in the highest degree. At what time soever thou wilt, it is in thy power to retire into thyself, and to be at rest, and free from all businesses. A man cannot any whither retire better than to his own soul; he especially who is beforehand provided of such things within, which whensoever he doth withdraw himself to look in, may presently afford unto him perfect ease and tranquillity. By tranquillity I understand a decent orderly disposition and carriage, free from all confusion and tumultuousness.",
+      "note": "Read on a delayed train, which was funnier and more useful than any actual holiday.",
+      "tags": [
+        "solitude",
+        "tranquillity",
+        "retreat"
+      ],
+      "summary": "Instead of escaping to countryside or coast, withdraw into your own mind, which is available at any moment.",
+      "chapter": "THE FOURTH BOOK",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "private retiring places country villages sea-shore mountains retire into thyself"
+        },
+        {
+          "type": "paraphrase",
+          "q": "you do not need to travel anywhere to find peace"
+        },
+        {
+          "type": "oblique",
+          "q": "the passage about not needing a holiday to feel calm"
+        }
+      ]
+    },
+    {
+      "id": "meditations-09",
+      "slug": "meditations",
+      "source": "Meditations",
+      "author": "Marcus Aurelius",
+      "kind": "book",
+      "text": "In the morning when thou findest thyself unwilling to rise, consider with thyself presently, it is to go about a man's work that I am stirred up. Am I then yet unwilling to go about that, for which I myself was born and brought forth into this world? Or was I made for this, to lay me down, and make much of myself in a warm bed? 'O but this is pleasing.' And was it then for this that thou wert born, that thou mightest enjoy pleasure? Was it not in very truth for this, that thou mightest always be busy and in action?",
+      "note": "",
+      "tags": [
+        "discipline",
+        "purpose"
+      ],
+      "summary": "Getting out of bed is hard, but you exist to do a person's work, not to be comfortable.",
+      "chapter": "THE FIFTH BOOK",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "in the morning unwilling to rise warm bed a man's work"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the argument for dragging yourself up and doing what you exist to do"
+        },
+        {
+          "type": "oblique",
+          "q": "that bit about hating to get up early and doing it anyway"
+        }
+      ]
+    },
+    {
+      "id": "meditations-10",
+      "slug": "meditations",
+      "source": "Meditations",
+      "author": "Marcus Aurelius",
+      "kind": "book",
+      "text": "What is wickedness? It is that which many time and often thou hast already seen and known in the world. And so oft as anything doth happen that might otherwise trouble thee, let this memento presently come to thy mind, that it is that which thou hast already often Seen and known. Generally, above and below, thou shalt find but the same things. The very same things whereof ancient stories, middle age stories, and fresh stories are full whereof towns are full, and houses full. There is nothing that is new. All things that are, are both usual and of little continuance.",
+      "note": "Oddly steadying: whatever is going wrong now has gone wrong to everyone already.",
+      "tags": [
+        "repetition",
+        "perspective"
+      ],
+      "summary": "Nothing you meet is new; every trouble has occurred countless times before and none of it lasts long.",
+      "chapter": "THE SEVENTH BOOK",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "what is wickedness there is nothing that is new"
+        },
+        {
+          "type": "paraphrase",
+          "q": "every evil you meet has already occurred over and over"
+        },
+        {
+          "type": "oblique",
+          "q": "the part about there being no such thing as an original problem"
+        }
+      ]
+    },
+    {
+      "id": "on-liberty-01",
+      "slug": "on-liberty",
+      "source": "On Liberty",
+      "author": "John Stuart Mill",
+      "kind": "book",
+      "text": "He who knows only his own side of the case, knows little of that.",
+      "note": "I reread this after every argument I thought I had won without ever having looked properly at the other position.",
+      "tags": [
+        "debate",
+        "understanding"
+      ],
+      "summary": "You cannot claim to grasp a position until you can state the strongest objections to it.",
+      "chapter": "OF THE LIBERTY OF THOUGHT AND DISCUSSION.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "knows only his own side of the case knows little"
+        },
+        {
+          "type": "paraphrase",
+          "q": "understanding a position requires being able to state the objections to it"
+        },
+        {
+          "type": "oblique",
+          "q": "that line about people who never hear the other half of an argument"
+        }
+      ]
+    },
+    {
+      "id": "on-liberty-02",
+      "slug": "on-liberty",
+      "source": "On Liberty",
+      "author": "John Stuart Mill",
+      "kind": "book",
+      "text": "Human nature is not a machine to be built after a model, and set to do exactly the work prescribed for it, but a tree, which requires to grow and develop itself on all sides, according to the tendency of the inward forces which make it a living thing.",
+      "note": "",
+      "tags": [
+        "individuality",
+        "human-nature"
+      ],
+      "summary": "People are living things that must unfold in their own direction, not devices assembled to perform a fixed task.",
+      "chapter": "OF INDIVIDUALITY, AS ONE OF THE ELEMENTS OF WELL-BEING.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "human nature machine built after a model tree grow develop"
+        },
+        {
+          "type": "paraphrase",
+          "q": "are people manufactured to a design or do they unfold from within"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit comparing us to something that grows rather than something assembled"
+        }
+      ]
+    },
+    {
+      "id": "on-liberty-03",
+      "slug": "on-liberty",
+      "source": "On Liberty",
+      "author": "John Stuart Mill",
+      "kind": "book",
+      "text": "Precisely because the tyranny of opinion is such as to make eccentricity a reproach, it is desirable, in order to break through that tyranny, that people should be eccentric.",
+      "note": "Worth remembering the next time I trim an opinion down to something safe to say out loud.",
+      "tags": [
+        "eccentricity",
+        "conformity"
+      ],
+      "summary": "Because oddity is punished by public disapproval, deliberate oddity becomes a public service.",
+      "chapter": "OF INDIVIDUALITY, AS ONE OF THE ELEMENTS OF WELL-BEING.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "tyranny of opinion makes eccentricity a reproach people should be eccentric"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why being strange on purpose is valuable when everyone punishes strangeness"
+        },
+        {
+          "type": "oblique",
+          "q": "that argument for being a bit weird on purpose"
+        }
+      ]
+    },
+    {
+      "id": "on-liberty-04",
+      "slug": "on-liberty",
+      "source": "On Liberty",
+      "author": "John Stuart Mill",
+      "kind": "book",
+      "text": "If society lets any considerable number of its members grow up mere children, incapable of being acted on by rational consideration of distant motives, society has itself to blame for the consequences.",
+      "note": "",
+      "tags": [
+        "education",
+        "paternalism",
+        "responsibility"
+      ],
+      "summary": "If people reach adulthood unable to weigh long-term reasons, the community that raised them is at fault, not they.",
+      "chapter": "OF THE LIMITS TO THE AUTHORITY OF SOCIETY OVER THE INDIVIDUAL.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "society lets its members grow up mere children blame consequences"
+        },
+        {
+          "type": "paraphrase",
+          "q": "who is responsible when adults never learn to weigh long-term outcomes"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit about the way we raise kids coming back to bite us"
+        }
+      ]
+    },
+    {
+      "id": "on-liberty-05",
+      "slug": "on-liberty",
+      "source": "On Liberty",
+      "author": "John Stuart Mill",
+      "kind": "book",
+      "text": "An opinion that corn-dealers are starvers of the poor, or that private property is robbery, ought to be unmolested when simply circulated through the press, but may justly incur punishment when delivered orally to an excited mob assembled before the house of a corn-dealer, or when handed about among the same mob in the form of a placard. Acts, of whatever kind, which, without justifiable cause, do harm to others, may be, and in the more important cases absolutely require to be, controlled by the unfavourable sentiments, and, when needful, by the active interference of mankind. The liberty of the individual must be thus far limited; he must not make himself a nuisance to other people.",
+      "note": "The clearest line I have found between saying a thing and setting a crowd on someone.",
+      "tags": [
+        "speech",
+        "incitement",
+        "harm"
+      ],
+      "summary": "The same claim may be publishable in print yet punishable when shouted to an angry crowd ready to act on it.",
+      "chapter": "OF INDIVIDUALITY, AS ONE OF THE ELEMENTS OF WELL-BEING.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "corn-dealers are starvers of the poor excited mob placard"
+        },
+        {
+          "type": "paraphrase",
+          "q": "when does a statement stop being protected and become incitement"
+        },
+        {
+          "type": "oblique",
+          "q": "the example about words that are fine in print but dangerous shouted at an angry crowd"
+        }
+      ]
+    },
+    {
+      "id": "on-liberty-06",
+      "slug": "on-liberty",
+      "source": "On Liberty",
+      "author": "John Stuart Mill",
+      "kind": "book",
+      "text": "The fatal tendency of mankind to leave off thinking about a thing when it is no longer doubtful, is the cause of half their errors. A contemporary author has well spoken of \"the deep slumber of a decided opinion.\"",
+      "note": "This is the failure mode I fall into most: I stop examining a belief the moment it stops feeling risky.",
+      "tags": [
+        "complacency",
+        "belief"
+      ],
+      "summary": "Once a belief stops being questioned it goes inert, and that unexamined settledness produces most of our mistakes.",
+      "chapter": "OF THE LIBERTY OF THOUGHT AND DISCUSSION.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "deep slumber of a decided opinion leave off thinking"
+        },
+        {
+          "type": "paraphrase",
+          "q": "beliefs go dead once nobody bothers to question them any more"
+        },
+        {
+          "type": "oblique",
+          "q": "that phrase about ideas falling asleep once everyone agrees"
+        }
+      ]
+    },
+    {
+      "id": "on-liberty-07",
+      "slug": "on-liberty",
+      "source": "On Liberty",
+      "author": "John Stuart Mill",
+      "kind": "book",
+      "text": "A general State education is a mere contrivance for moulding people to be exactly like one another; and as the mould in which it casts them is that which pleases the predominant power in the government, whether this be a monarch, a priesthood, an aristocracy, or the majority of the existing generation, in proportion as it is efficient and successful, it establishes a despotism over the mind, leading by natural tendency to one over the body. An education established and controlled by the State, should only exist, if it exist at all, as one among many competing experiments, carried on for the purpose of example and stimulus, to keep the others up to a certain standard of excellence.",
+      "note": "",
+      "tags": [
+        "education",
+        "state",
+        "uniformity"
+      ],
+      "summary": "Schooling run by the government stamps citizens into one shape, so it should be one option among rivals, never the only one.",
+      "chapter": "APPLICATIONS.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "general State education contrivance for moulding people exactly like one another"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why teaching every child the same way lets rulers shape how they think"
+        },
+        {
+          "type": "oblique",
+          "q": "the warning about schools turning out identical citizens"
+        }
+      ]
+    },
+    {
+      "id": "on-liberty-08",
+      "slug": "on-liberty",
+      "source": "On Liberty",
+      "author": "John Stuart Mill",
+      "kind": "book",
+      "text": "The object of this Essay is to assert one very simple principle, as entitled to govern absolutely the dealings of society with the individual in the way of compulsion and control, whether the means used be physical force in the form of legal penalties, or the moral coercion of public opinion. That principle is, that the sole end for which mankind are warranted, individually or collectively, in interfering with the liberty of action of any of their number, is self-protection. That the only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others. His own good, either physical or moral, is not a sufficient warrant. He cannot rightfully be compelled to do or forbear because it will be better for him to do so, because it will make him happier, because, in the opinions of others, to do so would be wise, or even right.",
+      "note": "The whole book is a gloss on these few sentences; everything after it is application.",
+      "tags": [
+        "harm-principle",
+        "liberty",
+        "coercion"
+      ],
+      "summary": "Force may be used against an adult only to stop him hurting someone else, never for his own benefit.",
+      "chapter": "INTRODUCTORY.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "sole end self-protection prevent harm to others his own good not a sufficient warrant"
+        },
+        {
+          "type": "paraphrase",
+          "q": "what single justification allows other people to override an adult's choices"
+        },
+        {
+          "type": "oblique",
+          "q": "the rule about when you get to stop somebody doing as they please"
+        }
+      ]
+    },
+    {
+      "id": "on-liberty-09",
+      "slug": "on-liberty",
+      "source": "On Liberty",
+      "author": "John Stuart Mill",
+      "kind": "book",
+      "text": "Like other tyrannies, the tyranny of the majority was at first, and is still vulgarly, held in dread, chiefly as operating through the acts of the public authorities. But reflecting persons perceived that when society is itself the tyrant--society collectively, over the separate individuals who compose it--its means of tyrannising are not restricted to the acts which it may do by the hands of its political functionaries. Society can and does execute its own mandates: and if it issues wrong mandates instead of right, or any mandates at all in things with which it ought not to meddle, it practises a social tyranny more formidable than many kinds of political oppression, since, though not usually upheld by such extreme penalties, it leaves fewer means of escape, penetrating much more deeply into the details of life, and enslaving the soul itself. Protection, therefore, against the tyranny of the magistrate is not enough: there needs protection also against the tyranny of the prevailing opinion and feeling; against the tendency of society to impose, by other means than civil penalties, its own ideas and practices as rules of conduct on those who dissent from them; to fetter the development, and, if possible, prevent the formation, of any individuality not in harmony with its ways, and compel all characters to fashion themselves upon the model of its own.",
+      "note": "",
+      "tags": [
+        "conformity",
+        "tyranny",
+        "society"
+      ],
+      "summary": "Coercion by disapproval reaches further than any law, so freedom needs protecting from neighbours as much as from rulers.",
+      "chapter": "INTRODUCTORY.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "tyranny of the majority social tyranny more formidable than political oppression"
+        },
+        {
+          "type": "paraphrase",
+          "q": "crowd disapproval limits a person's everyday choices beyond what statutes touch"
+        },
+        {
+          "type": "oblique",
+          "q": "the warning about how everyday disapproval reaches deeper than a courtroom ever could"
+        }
+      ]
+    },
+    {
+      "id": "on-liberty-10",
+      "slug": "on-liberty",
+      "source": "On Liberty",
+      "author": "John Stuart Mill",
+      "kind": "book",
+      "text": "If all mankind minus one, were of one opinion, and only one person were of the contrary opinion, mankind would be no more justified in silencing that one person, than he, if he had the power, would be justified in silencing mankind. Were an opinion a personal possession of no value except to the owner; if to be obstructed in the enjoyment of it were simply a private injury, it would make some difference whether the injury was inflicted only on a few persons or on many. But the peculiar evil of silencing the expression of an opinion is, that it is robbing the human race; posterity as well as the existing generation; those who dissent from the opinion, still more than those who hold it. If the opinion is right, they are deprived of the opportunity of exchanging error for truth: if wrong, they lose, what is almost as great a benefit, the clearer perception and livelier impression of truth, produced by its collision with error.",
+      "note": "",
+      "tags": [
+        "censorship",
+        "free-speech",
+        "truth"
+      ],
+      "summary": "Suppressing a view robs everyone else: if it was true they lose truth, if false they lose truth sharpened by argument.",
+      "chapter": "OF THE LIBERTY OF THOUGHT AND DISCUSSION.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "all mankind minus one silencing an opinion robbing the human race"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why suppressing a view costs everybody else, not just its holder"
+        },
+        {
+          "type": "oblique",
+          "q": "the thought experiment with a single dissenter against the entire world"
+        }
+      ]
+    },
+    {
+      "id": "product-market-fit-01",
+      "slug": "product-market-fit",
+      "source": "Product/Market Fit",
+      "author": "Jason Cohen",
+      "kind": "essay",
+      "text": "It’s best to start with the subjective experience, because there is no doubt when you have it . (If you’re not sure whether you have Product/Market Fit, you don’t.)",
+      "note": "The cleanest test I have seen: if I am still debating whether we have it, we don't.",
+      "tags": [
+        "intuition",
+        "certainty"
+      ],
+      "summary": "Fit announces itself; anyone still wondering whether they have reached it has not.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "subjective experience no doubt when you have it"
+        },
+        {
+          "type": "paraphrase",
+          "q": "how do founders know for certain they have arrived"
+        },
+        {
+          "type": "oblique",
+          "q": "the line about how having to ask is itself the answer"
+        }
+      ]
+    },
+    {
+      "id": "product-market-fit-02",
+      "slug": "product-market-fit",
+      "source": "Product/Market Fit",
+      "author": "Jason Cohen",
+      "kind": "essay",
+      "text": "It is a momentum change from “push” to “pull”⁠—a change from fighting for each customer, one at a time, to a flood of signups that you can’t even explain.",
+      "note": "",
+      "tags": [
+        "momentum",
+        "demand"
+      ],
+      "summary": "Fit flips a company from chasing each buyer one at a time to absorbing a rush of unexplained sign-ups.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "momentum change from push to pull flood of signups"
+        },
+        {
+          "type": "paraphrase",
+          "q": "when chasing every buyer turns into being overwhelmed by inbound interest"
+        },
+        {
+          "type": "oblique",
+          "q": "the part where it stops being a slog and starts arriving on its own"
+        }
+      ]
+    },
+    {
+      "id": "product-market-fit-03",
+      "slug": "product-market-fit",
+      "source": "Product/Market Fit",
+      "author": "Jason Cohen",
+      "kind": "essay",
+      "text": "In my experience building several companies myself and angel-investing in dozens of others (with a wide range of outcomes), I define Product/Market Fit as all of the following: Easy growth (pull, not push): Growth rate suddenly spikes up, and sustains at the new rate. You often don’t know why. High retention: Cancellation under 3%/mo (for B2B) or 5%/mo (for B2C), because if customers are leaving in droves, you are not a “fit.”",
+      "note": "Three numbers I now check before believing anyone's growth story.",
+      "tags": [
+        "definition",
+        "metrics",
+        "retention"
+      ],
+      "summary": "His test for fit: growth that jumps and holds, churn under three or five percent, and enough scale to count.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "I define Product/Market Fit easy growth high retention cancellation 3%/mo"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the numeric thresholds he uses to decide whether a startup qualifies"
+        },
+        {
+          "type": "oblique",
+          "q": "the checklist of figures a business must clear before calling it real"
+        }
+      ]
+    },
+    {
+      "id": "product-market-fit-04",
+      "slug": "product-market-fit",
+      "source": "Product/Market Fit",
+      "author": "Jason Cohen",
+      "kind": "essay",
+      "text": "It’s the proverbial “good problem to have,” but it doesn’t feel good in the moment, with a crushing workload and unhappy new customers, and your brand slipping away (“I heard they were good but it took them a day to answer my support question” says the public review). Although of course it is the best problem to have. You might think all this doesn’t matter⁠—you’re just running your company; who cares how some article defines a term like “Product/Market Fit?” But it does matter, because it determines whether the company is sustainable, and fundamentally changes how you operate each day, how you plan for the future, whether and who you need to hire, and what you need to build, and whether you’re going to start tackling scale .",
+      "note": "",
+      "tags": [
+        "growth-pain",
+        "strategy"
+      ],
+      "summary": "Success feels awful while it happens, and naming it matters because it changes hiring, planning and whether the business survives.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "proverbial good problem to have crushing workload brand slipping away"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why the label is worth arguing over: it drives daily decisions and survival"
+        },
+        {
+          "type": "oblique",
+          "q": "the passage about a nice thing that still feels terrible while it is happening",
+          "relevant": [
+            "product-market-fit-04",
+            "product-market-fit-05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product-market-fit-05",
+      "slug": "product-market-fit",
+      "source": "Product/Market Fit",
+      "author": "Jason Cohen",
+      "kind": "essay",
+      "text": "I distinctly remember when we flipped to “Product/Market Fit.” Only five of us, completely sustainable, and suddenly everything changed. We fell behind on our stellar tech support; one of the dangers of bragging about how “the founder does Zendesk tickets” is that process doesn’t scale. We couldn’t keep up with our free white-glove site-migration service for new customers. And then, completely behind on all work, trying to stand up new servers and answer phone calls, knowing we needed to hire, we got even more behind because hiring takes time⁠—finding candidates, interviewing, not wanting to hire the wrong person just because we’re moving fast, and even after we hired, there’s no documentation or training, so we’re just working side by side, hoping folks learn by osmosis, while the team gets even further behind. And customers were complaining on Twitter that our service is going downhill⁠—and worst of all, they were right. They blamed it on us raising money; what they didn’t know is we hadn’t spent a dollar of it yet; in fact our error was not spending the money on hiring ahead of need, to blunt the impact of a growth increase.",
+      "note": "This is what made me stop treating hiring as something to sort out later.",
+      "tags": [
+        "hiring",
+        "scaling",
+        "founder-story"
+      ],
+      "summary": "At WP Engine the surge broke support and migrations, and recruiting only once they were drowning made everything worse.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "Zendesk tickets white-glove site-migration hiring takes time fell behind"
+        },
+        {
+          "type": "paraphrase",
+          "q": "his firsthand account of a five-person startup swamped once demand turned on"
+        },
+        {
+          "type": "oblique",
+          "q": "that story about waiting too long to bring people in"
+        }
+      ]
+    },
+    {
+      "id": "product-market-fit-06",
+      "slug": "product-market-fit",
+      "source": "Product/Market Fit",
+      "author": "Jason Cohen",
+      "kind": "essay",
+      "text": "Sometimes there’s another shift in the slope of the line, when the company adds a second successful product, expands to a lucrative new market, or changes its business model.",
+      "note": "",
+      "tags": [
+        "growth-curve",
+        "second-product"
+      ],
+      "summary": "A second hit product, a richer market or a different business model can bend the growth line upward again.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "another shift in the slope of the line second successful product"
+        },
+        {
+          "type": "paraphrase",
+          "q": "what makes a mature firm's growth rate step up a second time"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit about the curve bending again years later"
+        }
+      ]
+    },
+    {
+      "id": "product-market-fit-07",
+      "slug": "product-market-fit",
+      "source": "Product/Market Fit",
+      "author": "Jason Cohen",
+      "kind": "essay",
+      "text": "The bottom line is, these growth curves matching “fit” are common with all business models⁠—B2B and B2C, recurring-revenue or one-time revenue, products or media, self-funded or VC-funded.",
+      "note": "",
+      "tags": [
+        "universality",
+        "growth-curve"
+      ],
+      "summary": "The same shape appears whatever the audience, the pricing model, the medium or how the company was financed.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "growth curves matching fit common with all business models B2B B2C"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the pattern holds no matter the audience or how a firm is financed"
+        },
+        {
+          "type": "oblique",
+          "q": "the wrap-up saying it happens the same way everywhere"
+        }
+      ]
+    },
+    {
+      "id": "product-market-fit-08",
+      "slug": "product-market-fit",
+      "source": "Product/Market Fit",
+      "author": "Jason Cohen",
+      "kind": "essay",
+      "text": "Founders often think cancellation of 5-7% per month is OK so long as they’re getting lots of new customers. But they are mistaken. High cancellation puts a ceiling on growth.",
+      "note": "We defended a 6% number for a whole quarter. This settles it.",
+      "tags": [
+        "churn",
+        "growth-limits"
+      ],
+      "summary": "Tolerating five to seven percent monthly loss is a mistake: heavy churn caps how large a company can ever become.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "founders think cancellation 5-7% per month is OK mistaken ceiling"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why steady monthly loss of subscribers limits how big you can get"
+        },
+        {
+          "type": "oblique",
+          "q": "that warning about how losing users quietly caps your size"
+        }
+      ]
+    },
+    {
+      "id": "product-market-fit-09",
+      "slug": "product-market-fit",
+      "source": "Product/Market Fit",
+      "author": "Jason Cohen",
+      "kind": "essay",
+      "text": "It’s not actually about finances; it’s the fact that customers are choosing to leave.",
+      "note": "",
+      "tags": [
+        "churn",
+        "retention"
+      ],
+      "summary": "Churn matters not as a financial figure but as proof that people no longer want what you built.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "not actually about finances customers are choosing to leave"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the metric only counts because it shows people no longer want the product"
+        },
+        {
+          "type": "oblique",
+          "q": "the line insisting it isn't really a money thing"
+        }
+      ]
+    },
+    {
+      "id": "product-market-fit-10",
+      "slug": "product-market-fit",
+      "source": "Product/Market Fit",
+      "author": "Jason Cohen",
+      "kind": "essay",
+      "text": "If your company is growing slowly, that doesn’t mean you failed . It just means you haven’t hit that success curve yet, and haven’t found Product/Market Fit. Maybe you never will, but you’ll grind out a profitable company anyway. Maybe you never will, and growth is so slow, it’s best to face facts , stop, figure out why it was too hard , and try something else. Or maybe your growth spurt will start today. It’s impossible to know .",
+      "note": "Kept this one for the weeks when nothing is moving.",
+      "tags": [
+        "patience",
+        "failure"
+      ],
+      "summary": "Slow growth is not defeat, only the absence of fit so far, and whether it ever arrives is unknowable.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "growing slowly doesn't mean you failed grind out a profitable company"
+        },
+        {
+          "type": "paraphrase",
+          "q": "reassurance for a business that has not yet caught its break"
+        },
+        {
+          "type": "oblique",
+          "q": "the reassuring ending for people whose idea hasn't taken off"
+        }
+      ]
+    },
+    {
+      "id": "tao-te-ching-01",
+      "slug": "tao-te-ching",
+      "source": "Tao Te Ching",
+      "author": "Laozi",
+      "kind": "book",
+      "text": "The thirty spokes unite in the one nave; but it is on the empty space (for the axle), that the use of the wheel depends. Clay is fashioned into vessels; but it is on their empty hollowness, that their use depends. The door and windows are cut out (from the walls) to form an apartment; but it is on the empty space (within), that its use depends. Therefore, what has a (positive) existence serves for profitable adaptation, and what has not that for (actual) usefulness.",
+      "note": "I read this the week I was trying to cut features out of a product and it settled the argument for me.",
+      "tags": [
+        "emptiness",
+        "usefulness"
+      ],
+      "summary": "A wheel, a pot and a room all work because of the hollow part; what is absent does the useful work.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "thirty spokes nave clay vessels empty space use depends"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why the gap inside a thing is what gives it its purpose"
+        },
+        {
+          "type": "oblique",
+          "q": "that bit about how the nothing in the middle is the point"
+        }
+      ]
+    },
+    {
+      "id": "tao-te-ching-02",
+      "slug": "tao-te-ching",
+      "source": "Tao Te Ching",
+      "author": "Laozi",
+      "kind": "book",
+      "text": "The multitude of men look satisfied and pleased; as if enjoying a full banquet, as if mounted on a tower in spring. I alone seem listless and still, my desires having as yet given no indication of their presence. I am like an infant which has not yet smiled. I look dejected and forlorn, as if I had no home to go to. The multitude of men all have enough and to spare. I alone seem to have lost everything. My mind is that of a stupid man; I am in a state of chaos.",
+      "note": "The most human stretch in the whole book, and the only place the author sounds lonely.",
+      "tags": [
+        "loneliness",
+        "difference"
+      ],
+      "summary": "Everyone else seems satisfied and sure of themselves; he alone feels aimless, empty and slow-witted.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "multitude of men look satisfied and pleased I alone seem listless"
+        },
+        {
+          "type": "paraphrase",
+          "q": "he feels adrift and dull while everybody around him appears cheerful and fulfilled"
+        },
+        {
+          "type": "oblique",
+          "q": "the part where he is the odd one out at a party"
+        }
+      ]
+    },
+    {
+      "id": "tao-te-ching-03",
+      "slug": "tao-te-ching",
+      "source": "Tao Te Ching",
+      "author": "Laozi",
+      "kind": "book",
+      "text": "He who stands on his tiptoes does not stand firm; he who stretches his legs does not walk (easily). (So), he who displays himself does not shine; he who asserts his own views is not distinguished; he who vaunts himself does not find his merit acknowledged; he who is self-conceited has no superiority allowed to him. Such conditions, viewed from the standpoint of the Tao, are like remnants of food, or a tumour on the body, which all dislike. Hence those who pursue (the course) of the Tao do not adopt and allow them.",
+      "note": "",
+      "tags": [
+        "humility",
+        "self-display"
+      ],
+      "summary": "Straining to impress defeats itself; showing off makes you less convincing, and such effort is treated as waste.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "stands on his tiptoes does not stand firm displays himself does not shine"
+        },
+        {
+          "type": "paraphrase",
+          "q": "self-promotion undermines the very reputation it is chasing"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit about how trying too hard to look impressive backfires"
+        }
+      ]
+    },
+    {
+      "id": "tao-te-ching-04",
+      "slug": "tao-te-ching",
+      "source": "Tao Te Ching",
+      "author": "Laozi",
+      "kind": "book",
+      "text": "He who knows other men is discerning; he who knows himself is intelligent. He who overcomes others is strong; he who overcomes himself is mighty. He who is satisfied with his lot is rich; he who goes on acting with energy has a (firm) will.",
+      "note": "I copied this one onto an index card. Every clause of it is a different test I keep failing.",
+      "tags": [
+        "self-knowledge",
+        "mastery"
+      ],
+      "summary": "Real insight, real strength and real wealth come from mastering and accepting yourself, not from measuring up against other people.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "he who knows himself is intelligent he who overcomes himself is mighty"
+        },
+        {
+          "type": "paraphrase",
+          "q": "understanding and ruling your own nature counts for more than power over anyone else"
+        },
+        {
+          "type": "oblique",
+          "q": "the line about how the hardest person to beat is yourself"
+        }
+      ]
+    },
+    {
+      "id": "tao-te-ching-05",
+      "slug": "tao-te-ching",
+      "source": "Tao Te Ching",
+      "author": "Laozi",
+      "kind": "book",
+      "text": "The softest thing in the world dashes against and overcomes the hardest; that which has no (substantial) existence enters where there is no crevice. I know hereby what advantage belongs to doing nothing (with a purpose).",
+      "note": "",
+      "tags": [
+        "softness",
+        "non-action"
+      ],
+      "summary": "What is yielding wears down what is rigid, which is why deliberate inaction achieves more than force.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "the softest thing in the world overcomes the hardest"
+        },
+        {
+          "type": "paraphrase",
+          "q": "gentleness eventually wears down what seems immovable, and restraint accomplishes more than effort"
+        },
+        {
+          "type": "oblique",
+          "q": "that idea about water wearing away stone"
+        }
+      ]
+    },
+    {
+      "id": "tao-te-ching-06",
+      "slug": "tao-te-ching",
+      "source": "Tao Te Ching",
+      "author": "Laozi",
+      "kind": "book",
+      "text": "Without going outside his door, one understands (all that takes place) under the sky; without looking out from his window, one sees the Tao of Heaven. The farther that one goes out (from himself), the less he knows.",
+      "note": "",
+      "tags": [
+        "knowledge",
+        "stillness"
+      ],
+      "summary": "You can grasp how the world works without travelling; chasing experience outward actually leaves you understanding less.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "without going outside his door one understands under the sky window"
+        },
+        {
+          "type": "paraphrase",
+          "q": "you learn more by staying put than by roaming in search of experience"
+        },
+        {
+          "type": "oblique",
+          "q": "that line about staying home and still knowing everything"
+        }
+      ]
+    },
+    {
+      "id": "tao-te-ching-07",
+      "slug": "tao-te-ching",
+      "source": "Tao Te Ching",
+      "author": "Laozi",
+      "kind": "book",
+      "text": "Gravity is the root of lightness; stillness, the ruler of movement.",
+      "note": "",
+      "tags": [
+        "stillness",
+        "restraint"
+      ],
+      "summary": "Weight steadies what is light and calm governs what is restless, so the settled thing controls the moving one.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "gravity is the root of lightness stillness the ruler of movement"
+        },
+        {
+          "type": "paraphrase",
+          "q": "what is heavy anchors what is weightless, and calm commands restlessness"
+        },
+        {
+          "type": "oblique",
+          "q": "that short line about staying grounded when everything is rushing around"
+        }
+      ]
+    },
+    {
+      "id": "tao-te-ching-08",
+      "slug": "tao-te-ching",
+      "source": "Tao Te Ching",
+      "author": "Laozi",
+      "kind": "book",
+      "text": "Governing a great state is like cooking small fish.",
+      "note": "",
+      "tags": [
+        "government",
+        "restraint"
+      ],
+      "summary": "Rule a large country the way you fry a tiny fish: touch it as little as possible.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "governing a great state is like cooking small fish"
+        },
+        {
+          "type": "paraphrase",
+          "q": "leading a large country calls for the lightest possible handling"
+        },
+        {
+          "type": "oblique",
+          "q": "the one-line comparison between running a country and not stirring the pot"
+        }
+      ]
+    },
+    {
+      "id": "tao-te-ching-09",
+      "slug": "tao-te-ching",
+      "source": "Tao Te Ching",
+      "author": "Laozi",
+      "kind": "book",
+      "text": "The tree which fills the arms grew from the tiniest sprout; the tower of nine storeys rose from a (small) heap of earth; the journey of a thousand li commenced with a single step.",
+      "note": "The one everybody quotes, but the two images before it are the ones that actually land.",
+      "tags": [
+        "beginnings",
+        "patience"
+      ],
+      "summary": "Everything large starts from something minute, so big undertakings are reached one modest beginning at a time.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "tower of nine storeys journey of a thousand li single step"
+        },
+        {
+          "type": "paraphrase",
+          "q": "anything enormous was once negligible and got there by increments"
+        },
+        {
+          "type": "oblique",
+          "q": "the really well-known one about big things having tiny beginnings"
+        }
+      ]
+    },
+    {
+      "id": "tao-te-ching-10",
+      "slug": "tao-te-ching",
+      "source": "Tao Te Ching",
+      "author": "Laozi",
+      "kind": "book",
+      "text": "To know and yet (think) we do not know is the highest (attainment); not to know (and yet think) we do know is a disease.",
+      "note": "Worth rereading before any meeting where I am tempted to sound certain.",
+      "tags": [
+        "humility",
+        "knowledge"
+      ],
+      "summary": "Admitting the limits of your knowledge is the highest achievement; imagining you understand what you do not is an illness.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "to know and yet think we do not know is the highest attainment disease"
+        },
+        {
+          "type": "paraphrase",
+          "q": "recognising what you have not grasped is health, and false confidence is sickness"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit about how admitting ignorance beats faking certainty"
+        }
+      ]
+    },
+    {
+      "id": "the-prince-01",
+      "slug": "the-prince",
+      "source": "The Prince",
+      "author": "Niccolò Machiavelli",
+      "kind": "book",
+      "text": "Upon this, one has to remark that men ought either to be well treated or crushed, because they can avenge themselves of lighter injuries, of more serious ones they cannot; therefore the injury that is to be done to a man ought to be of such a kind that one does not stand in fear of revenge.",
+      "note": "The most brutal sentence in the book, and the one I have watched play out in office politics more than once.",
+      "tags": [
+        "injury",
+        "revenge"
+      ],
+      "summary": "Harm people lightly and they repay it; either treat them well or leave them no capacity to retaliate.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "men ought either to be well treated or crushed lighter injuries revenge"
+        },
+        {
+          "type": "paraphrase",
+          "q": "half measures against an enemy leave him able to strike back"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit about not wounding a rival you are unable to finish off"
+        }
+      ]
+    },
+    {
+      "id": "the-prince-02",
+      "slug": "the-prince",
+      "source": "The Prince",
+      "author": "Niccolò Machiavelli",
+      "kind": "book",
+      "text": "Every one sees what you appear to be, few really know what you are, and those few dare not oppose themselves to the opinion of the many, who have the majesty of the state to defend them; and in the actions of all men, and especially of princes, which it is not prudent to challenge, one judges by the result.",
+      "note": "",
+      "tags": [
+        "appearance",
+        "reputation"
+      ],
+      "summary": "Crowds judge a ruler by how he looks and by results, since almost nobody gets close enough to know better.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "every one sees what you appear to be few really know what you are"
+        },
+        {
+          "type": "paraphrase",
+          "q": "outsiders assess a ruler from a distance and by outcomes alone"
+        },
+        {
+          "type": "oblique",
+          "q": "that line about image mattering more than substance"
+        }
+      ]
+    },
+    {
+      "id": "the-prince-03",
+      "slug": "the-prince",
+      "source": "The Prince",
+      "author": "Niccolò Machiavelli",
+      "kind": "book",
+      "text": "Because there is no other way of guarding oneself from flatterers except letting men understand that to tell you the truth does not offend you; but when every one may tell you the truth, respect for you abates.",
+      "note": "I have been on both sides of this one, and the trade-off he names is real and unwelcome.",
+      "tags": [
+        "flattery",
+        "truth",
+        "counsel"
+      ],
+      "summary": "Only openness to honest criticism keeps flatterers away, yet if anyone may speak freely your authority erodes.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "no other way of guarding oneself from flatterers tell you the truth"
+        },
+        {
+          "type": "paraphrase",
+          "q": "inviting candour drives off sycophants but costs a leader deference"
+        },
+        {
+          "type": "oblique",
+          "q": "the dilemma about inviting criticism without losing your standing"
+        }
+      ]
+    },
+    {
+      "id": "the-prince-04",
+      "slug": "the-prince",
+      "source": "The Prince",
+      "author": "Niccolò Machiavelli",
+      "kind": "book",
+      "text": "But when it is necessary for him to proceed against the life of someone, he must do it on proper justification and for manifest cause, but above all things he must keep his hands off the property of others, because men more quickly forget the death of their father than the loss of their patrimony.",
+      "note": "",
+      "tags": [
+        "property",
+        "restraint"
+      ],
+      "summary": "People forgive a killing sooner than a confiscation, so seizing what they own is the surer way to be hated.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "keep his hands off the property of others death of their father patrimony"
+        },
+        {
+          "type": "paraphrase",
+          "q": "seizing a family's assets creates deeper lasting anger; violence is forgiven sooner"
+        },
+        {
+          "type": "oblique",
+          "q": "that grim point about people minding an inheritance over a killing"
+        }
+      ]
+    },
+    {
+      "id": "the-prince-05",
+      "slug": "the-prince",
+      "source": "The Prince",
+      "author": "Niccolò Machiavelli",
+      "kind": "book",
+      "text": "A prince, therefore, being compelled knowingly to adopt the beast, ought to choose the fox and the lion; because the lion cannot defend himself against snares and the fox cannot defend himself against wolves. Therefore, it is necessary to be a fox to discover the snares and a lion to terrify the wolves. Those who rely simply on the lion do not understand what they are about.",
+      "note": "",
+      "tags": [
+        "cunning",
+        "force"
+      ],
+      "summary": "A ruler needs both cunning to spot traps and strength to frighten off predators; either quality alone leaves him exposed.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "choose the fox and the lion snares wolves"
+        },
+        {
+          "type": "paraphrase",
+          "q": "combine craft with intimidation, since neither trait protects a ruler alone"
+        },
+        {
+          "type": "oblique",
+          "q": "that two-animal comparison people always quote"
+        }
+      ]
+    },
+    {
+      "id": "the-prince-06",
+      "slug": "the-prince",
+      "source": "The Prince",
+      "author": "Niccolò Machiavelli",
+      "kind": "book",
+      "text": "And it ought to be remembered that there is nothing more difficult to take in hand, more perilous to conduct, or more uncertain in its success, than to take the lead in the introduction of a new order of things, because the innovator has for enemies all those who have done well under the old conditions, and lukewarm defenders in those who may do well under the new. This coolness arises partly from fear of the opponents, who have the laws on their side, and partly from the incredulity of men, who do not readily believe in new things until they have had a long experience of them.",
+      "note": "Every failed project I have worked on is described by this sentence.",
+      "tags": [
+        "innovation",
+        "resistance"
+      ],
+      "summary": "Leading change is the riskiest work: those who profited under the old system fight hard while future winners hesitate.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "nothing more difficult to take in hand than the introduction of a new order of things"
+        },
+        {
+          "type": "paraphrase",
+          "q": "would-be reformers meet fierce resistance and only tepid allies"
+        },
+        {
+          "type": "oblique",
+          "q": "why nobody backs you when you try to shake up an institution"
+        }
+      ]
+    },
+    {
+      "id": "the-prince-07",
+      "slug": "the-prince",
+      "source": "The Prince",
+      "author": "Niccolò Machiavelli",
+      "kind": "book",
+      "text": "I compare her to one of those raging rivers, which when in flood overflows the plains, sweeping away trees and buildings, bearing away the soil from place to place; everything flies before it, all yield to its violence, without being able in any way to withstand it; and yet, though its nature be such, it does not follow therefore that men, when the weather becomes fair, shall not make provision, both with defences and barriers, in such a manner that, rising again, the waters may pass away by canal, and their force be neither so unrestrained nor so dangerous. So it happens with fortune, who shows her power where valour has not prepared to resist her, and thither she turns her forces where she knows that barriers and defences have not been raised to constrain her.",
+      "note": "",
+      "tags": [
+        "fortune",
+        "preparation"
+      ],
+      "summary": "Luck behaves like a flood: unstoppable in the moment, but dikes built in advance decide how much damage it does.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "raging rivers in flood barriers and defences fortune"
+        },
+        {
+          "type": "paraphrase",
+          "q": "chance overwhelms anyone who neglected to build safeguards in advance"
+        },
+        {
+          "type": "oblique",
+          "q": "that water metaphor about luck and planning ahead"
+        }
+      ]
+    },
+    {
+      "id": "the-prince-08",
+      "slug": "the-prince",
+      "source": "The Prince",
+      "author": "Niccolò Machiavelli",
+      "kind": "book",
+      "text": "Upon this a question arises: whether it be better to be loved than feared or feared than loved? It may be answered that one should wish to be both, but, because it is difficult to unite them in one person, it is much safer to be feared than loved, when, of the two, either must be dispensed with. Because this is to be asserted in general of men, that they are ungrateful, fickle, false, cowardly, covetous, and as long as you succeed they are yours entirely; they will offer you their blood, property, life, and children, as is said above, when the need is far distant; but when it approaches they turn against you. And that prince who, relying entirely on their promises, has neglected other precautions, is ruined; because friendships that are obtained by payments, and not by greatness or nobility of mind, may indeed be earned, but they are not secured, and in time of need cannot be relied upon; and men have less scruple in offending one who is beloved than one who is feared, for love is preserved by the link of obligation which, owing to the baseness of men, is broken at every opportunity for their advantage; but fear preserves you by a dread of punishment which never fails.",
+      "note": "Bleak, and I keep arguing with it, but I have never managed to prove it wrong.",
+      "tags": [
+        "fear",
+        "human-nature"
+      ],
+      "summary": "Since people are selfish and desert you the moment it costs them, being feared is the safer hold on them.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "better to be loved than feared ungrateful fickle false cowardly covetous"
+        },
+        {
+          "type": "paraphrase",
+          "q": "gratitude evaporates under pressure so intimidation is the sturdier grip on people"
+        },
+        {
+          "type": "oblique",
+          "q": "the classic dilemma a manager faces about wanting to be liked"
+        }
+      ]
+    },
+    {
+      "id": "the-prince-09",
+      "slug": "the-prince",
+      "source": "The Prince",
+      "author": "Niccolò Machiavelli",
+      "kind": "book",
+      "text": "A prince ought to have no other aim or thought, nor select anything else for his study, than war and its rules and discipline; for this is the sole art that belongs to him who rules, and it is of such force that it not only upholds those who are born princes, but it often enables men to rise from a private station to that rank. And, on the contrary, it is seen that when princes have thought more of ease than of arms they have lost their states. And the first cause of your losing it is to neglect this art; and what enables you to acquire a state is to be master of the art. Francesco Sforza, through being martial, from a private person became Duke of Milan; and the sons, through avoiding the hardships and troubles of arms, from dukes became private persons.",
+      "note": "",
+      "tags": [
+        "war",
+        "discipline"
+      ],
+      "summary": "A ruler's only real profession is warfare; neglecting it costs him his position, and mastering it can win him one.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "a prince ought to have no other aim or thought than war and its rules and discipline"
+        },
+        {
+          "type": "paraphrase",
+          "q": "governing is a military craft and idleness loses a throne"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit about a ruler needing just one occupation"
+        }
+      ]
+    },
+    {
+      "id": "the-prince-10",
+      "slug": "the-prince",
+      "source": "The Prince",
+      "author": "Niccolò Machiavelli",
+      "kind": "book",
+      "text": "It remains now to see what ought to be the rules of conduct for a prince towards subject and friends. And as I know that many have written on this point, I expect I shall be considered presumptuous in mentioning it again, especially as in discussing it I shall depart from the methods of other people. But, it being my intention to write a thing which shall be useful to him who apprehends it, it appears to me more appropriate to follow up the real truth of the matter than the imagination of it; for many have pictured republics and principalities which in fact have never been known or seen, because how one lives is so far distant from how one ought to live, that he who neglects what is done for what ought to be done, sooner effects his ruin than his preservation; for a man who wishes to act entirely up to his professions of virtue soon meets with what destroys him among so much that is evil. Hence it is necessary for a prince wishing to hold his own to know how to do wrong, and to make use of it or not according to necessity.",
+      "note": "This is where he stops being a moralist, and it is why the book still stings.",
+      "tags": [
+        "realism",
+        "virtue"
+      ],
+      "summary": "Idealised political theory destroys whoever follows it; a ruler must learn to do wrong and deploy it only when needed.",
+      "chapter": "",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "the real truth of the matter how one lives is so far distant from how one ought to live"
+        },
+        {
+          "type": "paraphrase",
+          "q": "imaginary states mislead; effective rule requires a capacity for wrongdoing"
+        },
+        {
+          "type": "oblique",
+          "q": "the part where he ditches idealism for grim practicality"
+        }
+      ]
+    },
+    {
       "id": "walden-01",
       "slug": "walden",
       "source": "Walden",
@@ -240,7 +2308,7 @@
       "author": "Henry David Thoreau",
       "kind": "book",
       "text": "Simplicity, simplicity, simplicity! I say, let your affairs be as two or three, and not a hundred or a thousand; instead of a million count half a dozen, and keep your accounts on your thumb nail. In the midst of this chopping sea of civilized life, such are the clouds and storms and quicksands and thousand-and-one items to be allowed for, that a man has to live, if he would not founder and go to the bottom and not make his port at all, by dead reckoning, and he must be a great calculator indeed who succeeds. Simplify, simplify.",
-      "note": "",
+      "note": "Pinned above my desk during the year I was saying yes to everything.",
       "tags": [
         "simplicity",
         "economy"

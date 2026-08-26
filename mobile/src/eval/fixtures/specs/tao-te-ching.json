@@ -1,0 +1,258 @@
+{
+  "slug": "tao-te-ching",
+  "source": "Tao Te Ching",
+  "author": "Laozi",
+  "kind": "book",
+  "highlights": [
+    {
+      "id": "tao-te-ching-01",
+      "anchor": "The thirty spokes unite in the one nave",
+      "sentences": 4,
+      "note": "I read this the week I was trying to cut features out of a product and it settled the argument for me.",
+      "tags": [
+        "emptiness",
+        "usefulness"
+      ],
+      "summary": "A wheel, a pot and a room all work because of the hollow part; what is absent does the useful work.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "thirty spokes nave clay vessels empty space use depends"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why the gap inside a thing is what gives it its purpose"
+        },
+        {
+          "type": "oblique",
+          "q": "that bit about how the nothing in the middle is the point"
+        }
+      ]
+    },
+    {
+      "id": "tao-te-ching-02",
+      "anchor": "The multitude of men look satisfied and pleased",
+      "sentences": 7,
+      "note": "The most human stretch in the whole book, and the only place the author sounds lonely.",
+      "tags": [
+        "loneliness",
+        "difference"
+      ],
+      "summary": "Everyone else seems satisfied and sure of themselves; he alone feels aimless, empty and slow-witted.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "multitude of men look satisfied and pleased I alone seem listless"
+        },
+        {
+          "type": "paraphrase",
+          "q": "he feels adrift and dull while everybody around him appears cheerful and fulfilled"
+        },
+        {
+          "type": "oblique",
+          "q": "the part where he is the odd one out at a party"
+        }
+      ]
+    },
+    {
+      "id": "tao-te-ching-03",
+      "anchor": "He who stands on his tiptoes does not stand firm",
+      "sentences": 4,
+      "note": "",
+      "tags": [
+        "humility",
+        "self-display"
+      ],
+      "summary": "Straining to impress defeats itself; showing off makes you less convincing, and such effort is treated as waste.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "stands on his tiptoes does not stand firm displays himself does not shine"
+        },
+        {
+          "type": "paraphrase",
+          "q": "self-promotion undermines the very reputation it is chasing"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit about how trying too hard to look impressive backfires"
+        }
+      ]
+    },
+    {
+      "id": "tao-te-ching-04",
+      "anchor": "He who knows other men is discerning",
+      "sentences": 3,
+      "note": "I copied this one onto an index card. Every clause of it is a different test I keep failing.",
+      "tags": [
+        "self-knowledge",
+        "mastery"
+      ],
+      "summary": "Real insight, real strength and real wealth come from mastering and accepting yourself, not from measuring up against other people.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "he who knows himself is intelligent he who overcomes himself is mighty"
+        },
+        {
+          "type": "paraphrase",
+          "q": "understanding and ruling your own nature counts for more than power over anyone else"
+        },
+        {
+          "type": "oblique",
+          "q": "the line about how the hardest person to beat is yourself"
+        }
+      ]
+    },
+    {
+      "id": "tao-te-ching-05",
+      "anchor": "The softest thing in the world dashes against",
+      "sentences": 2,
+      "note": "",
+      "tags": [
+        "softness",
+        "non-action"
+      ],
+      "summary": "What is yielding wears down what is rigid, which is why deliberate inaction achieves more than force.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "the softest thing in the world overcomes the hardest"
+        },
+        {
+          "type": "paraphrase",
+          "q": "gentleness eventually wears down what seems immovable, and restraint accomplishes more than effort"
+        },
+        {
+          "type": "oblique",
+          "q": "that idea about water wearing away stone"
+        }
+      ]
+    },
+    {
+      "id": "tao-te-ching-06",
+      "anchor": "Without going outside his door",
+      "sentences": 2,
+      "note": "",
+      "tags": [
+        "knowledge",
+        "stillness"
+      ],
+      "summary": "You can grasp how the world works without travelling; chasing experience outward actually leaves you understanding less.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "without going outside his door one understands under the sky window"
+        },
+        {
+          "type": "paraphrase",
+          "q": "you learn more by staying put than by roaming in search of experience"
+        },
+        {
+          "type": "oblique",
+          "q": "that line about staying home and still knowing everything"
+        }
+      ]
+    },
+    {
+      "id": "tao-te-ching-07",
+      "anchor": "Gravity is the root of lightness",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "stillness",
+        "restraint"
+      ],
+      "summary": "Weight steadies what is light and calm governs what is restless, so the settled thing controls the moving one.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "gravity is the root of lightness stillness the ruler of movement"
+        },
+        {
+          "type": "paraphrase",
+          "q": "what is heavy anchors what is weightless, and calm commands restlessness"
+        },
+        {
+          "type": "oblique",
+          "q": "that short line about staying grounded when everything is rushing around"
+        }
+      ]
+    },
+    {
+      "id": "tao-te-ching-08",
+      "anchor": "Governing a great state is like cooking small fish.",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "government",
+        "restraint"
+      ],
+      "summary": "Rule a large country the way you fry a tiny fish: touch it as little as possible.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "governing a great state is like cooking small fish"
+        },
+        {
+          "type": "paraphrase",
+          "q": "leading a large country calls for the lightest possible handling"
+        },
+        {
+          "type": "oblique",
+          "q": "the one-line comparison between running a country and not stirring the pot"
+        }
+      ]
+    },
+    {
+      "id": "tao-te-ching-09",
+      "anchor": "The tree which fills the arms grew from the tiniest sprout",
+      "sentences": 1,
+      "note": "The one everybody quotes, but the two images before it are the ones that actually land.",
+      "tags": [
+        "beginnings",
+        "patience"
+      ],
+      "summary": "Everything large starts from something minute, so big undertakings are reached one modest beginning at a time.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "tower of nine storeys journey of a thousand li single step"
+        },
+        {
+          "type": "paraphrase",
+          "q": "anything enormous was once negligible and got there by increments"
+        },
+        {
+          "type": "oblique",
+          "q": "the really well-known one about big things having tiny beginnings"
+        }
+      ]
+    },
+    {
+      "id": "tao-te-ching-10",
+      "anchor": "To know and yet (think) we do not know",
+      "sentences": 1,
+      "note": "Worth rereading before any meeting where I am tempted to sound certain.",
+      "tags": [
+        "humility",
+        "knowledge"
+      ],
+      "summary": "Admitting the limits of your knowledge is the highest achievement; imagining you understand what you do not is an illness.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "to know and yet think we do not know is the highest attainment disease"
+        },
+        {
+          "type": "paraphrase",
+          "q": "recognising what you have not grasped is health, and false confidence is sickness"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit about how admitting ignorance beats faking certainty"
+        }
+      ]
+    }
+  ]
+}

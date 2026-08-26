@@ -1,0 +1,277 @@
+{
+  "slug": "meditations",
+  "source": "Meditations",
+  "author": "Marcus Aurelius",
+  "kind": "book",
+  "chapterNames": [
+    "THE FIRST BOOK",
+    "THE SECOND BOOK",
+    "THE THIRD BOOK",
+    "THE FOURTH BOOK",
+    "THE FIFTH BOOK",
+    "THE SIXTH BOOK",
+    "THE SEVENTH BOOK",
+    "THE EIGHTH BOOK",
+    "THE NINTH BOOK",
+    "THE TENTH BOOK",
+    "THE ELEVENTH BOOK",
+    "THE TWELFTH BOOK"
+  ],
+  "highlights": [
+    {
+      "id": "meditations-01",
+      "anchor": "The time of a man's life is as a point",
+      "sentences": 1,
+      "note": "I reread this whenever I catch myself planning as though I had unlimited runway.",
+      "tags": [
+        "impermanence",
+        "mortality"
+      ],
+      "summary": "A human lifetime amounts to a single point, with everything in it flowing away and breaking down.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "time of a man's life is as a point substance ever flowing"
+        },
+        {
+          "type": "paraphrase",
+          "q": "how brief and unstable a human existence really is"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit where a lifetime shrinks down to almost nothing"
+        }
+      ]
+    },
+    {
+      "id": "meditations-02",
+      "anchor": "Thou must be like a promontory of the sea",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "resilience",
+        "adversity"
+      ],
+      "summary": "Stand firm under repeated assault and the force breaking against you eventually settles.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "promontory of the sea waves beat continually"
+        },
+        {
+          "type": "paraphrase",
+          "q": "hold steady under constant attack until it dies down"
+        },
+        {
+          "type": "oblique",
+          "q": "that image of standing firm while everything crashes into you"
+        }
+      ]
+    },
+    {
+      "id": "meditations-03",
+      "anchor": "Whatsoever doth happen in the world, is, in the course of nature, as usual and ordinary as a rose in the spring",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "acceptance",
+        "nature"
+      ],
+      "summary": "Anything that befalls you is as routine and natural as flowers and fruit arriving in their season.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "as usual and ordinary as a rose in the spring and fruit in summer"
+        },
+        {
+          "type": "paraphrase",
+          "q": "whatever befalls you is entirely normal and to be expected",
+          "relevant": [
+            "meditations-03",
+            "meditations-10"
+          ]
+        },
+        {
+          "type": "oblique",
+          "q": "the line comparing bad luck to seasons arriving on time"
+        }
+      ]
+    },
+    {
+      "id": "meditations-04",
+      "anchor": "Whatsoever any man either doth or saith, thou must be good; not for any man",
+      "sentences": 1,
+      "note": "The answer I needed to the excuse that everyone else was behaving badly first.",
+      "tags": [
+        "integrity",
+        "character"
+      ],
+      "summary": "Stay good no matter how others behave, the way a gem simply keeps on being what it is.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "emerald keep my colour whatsoever any man doth or saith"
+        },
+        {
+          "type": "paraphrase",
+          "q": "remain decent regardless of how badly people around you act"
+        },
+        {
+          "type": "oblique",
+          "q": "the comparison between a person's character and a precious stone"
+        }
+      ]
+    },
+    {
+      "id": "meditations-05",
+      "anchor": "Remember how long thou hast already put off these things",
+      "sentences": 2,
+      "note": "",
+      "tags": [
+        "procrastination",
+        "time"
+      ],
+      "summary": "You have wasted chance after chance; what is left to you is limited and will not come round again.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "how long thou hast already put off these things limit of time appointed"
+        },
+        {
+          "type": "paraphrase",
+          "q": "stop postponing the work of becoming who you meant to be"
+        },
+        {
+          "type": "oblique",
+          "q": "that bit about running out of chances you kept wasting"
+        }
+      ]
+    },
+    {
+      "id": "meditations-06",
+      "anchor": "If anybody shall reprove me",
+      "sentences": 2,
+      "note": "I want this on a card at every design review I sit in on.",
+      "tags": [
+        "truth",
+        "humility"
+      ],
+      "summary": "He welcomes being shown he is wrong, since truth injures nobody while staying mistaken does real harm.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "gladly retract reprove truth I seek after error ignorance"
+        },
+        {
+          "type": "paraphrase",
+          "q": "being corrected is a gift because only staying mistaken does damage"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit about happily changing your mind when someone shows you're wrong"
+        }
+      ]
+    },
+    {
+      "id": "meditations-07",
+      "anchor": "Not as though thou hadst thousands of years to live",
+      "sentences": 2,
+      "note": "",
+      "tags": [
+        "mortality",
+        "urgency"
+      ],
+      "summary": "You do not have unlimited time, so be good now, while you still can.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "death hangs over thee whilst thou livest whilst thou mayest be good"
+        },
+        {
+          "type": "paraphrase",
+          "q": "act well immediately because your remaining span is short"
+        },
+        {
+          "type": "oblique",
+          "q": "that short one about acting now before your span runs out"
+        }
+      ]
+    },
+    {
+      "id": "meditations-08",
+      "anchor": "They seek for themselves private retiring places",
+      "sentences": 5,
+      "note": "Read on a delayed train, which was funnier and more useful than any actual holiday.",
+      "tags": [
+        "solitude",
+        "tranquillity",
+        "retreat"
+      ],
+      "summary": "Instead of escaping to countryside or coast, withdraw into your own mind, which is available at any moment.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "private retiring places country villages sea-shore mountains retire into thyself"
+        },
+        {
+          "type": "paraphrase",
+          "q": "you do not need to travel anywhere to find peace"
+        },
+        {
+          "type": "oblique",
+          "q": "the passage about not needing a holiday to feel calm"
+        }
+      ]
+    },
+    {
+      "id": "meditations-09",
+      "anchor": "In the morning when thou findest thyself unwilling to rise",
+      "sentences": 6,
+      "note": "",
+      "tags": [
+        "discipline",
+        "purpose"
+      ],
+      "summary": "Getting out of bed is hard, but you exist to do a person's work, not to be comfortable.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "in the morning unwilling to rise warm bed a man's work"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the argument for dragging yourself up and doing what you exist to do"
+        },
+        {
+          "type": "oblique",
+          "q": "that bit about hating to get up early and doing it anyway"
+        }
+      ]
+    },
+    {
+      "id": "meditations-10",
+      "anchor": "What is wickedness?",
+      "sentences": 7,
+      "note": "Oddly steadying: whatever is going wrong now has gone wrong to everyone already.",
+      "tags": [
+        "repetition",
+        "perspective"
+      ],
+      "summary": "Nothing you meet is new; every trouble has occurred countless times before and none of it lasts long.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "what is wickedness there is nothing that is new"
+        },
+        {
+          "type": "paraphrase",
+          "q": "every evil you meet has already occurred over and over"
+        },
+        {
+          "type": "oblique",
+          "q": "the part about there being no such thing as an original problem"
+        }
+      ]
+    }
+  ]
+}

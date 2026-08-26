@@ -1,0 +1,274 @@
+{
+  "slug": "aggregation-theory",
+  "source": "Aggregation Theory",
+  "author": "Ben Thompson",
+  "kind": "essay",
+  "highlights": [
+    {
+      "id": "aggregation-theory-01",
+      "anchor": "The fundamental disruption of the Internet",
+      "sentences": 1,
+      "note": "The whole essay pivots on this sentence, and I keep quoting it at people who think the internet just made things cheaper.",
+      "tags": [
+        "internet",
+        "disruption"
+      ],
+      "summary": "The internet reversed who holds power between the people who make things and the people who deliver them.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "fundamental disruption of the Internet turn this dynamic on its head"
+        },
+        {
+          "type": "paraphrase",
+          "q": "how the web reversed the old balance of power in an industry",
+          "relevant": [
+            "aggregation-theory-01",
+            "aggregation-theory-02"
+          ]
+        },
+        {
+          "type": "oblique",
+          "q": "the line about everything getting flipped upside down once we went online"
+        }
+      ]
+    },
+    {
+      "id": "aggregation-theory-02",
+      "anchor": "First, the Internet has made distribution",
+      "sentences": 2,
+      "note": "",
+      "tags": [
+        "distribution",
+        "transaction-costs"
+      ],
+      "summary": "Free digital delivery and costless deals let a middleman court the customer directly instead of locking up producers.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "internet made distribution free and transaction costs zero"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the two things the network killed that used to protect middlemen"
+        },
+        {
+          "type": "oblique",
+          "q": "that bit about the two things the web dropped to nothing"
+        }
+      ]
+    },
+    {
+      "id": "aggregation-theory-03",
+      "anchor": "In retrospect, there is a clear thread.",
+      "sentences": 3,
+      "note": "",
+      "tags": [
+        "aggregation-theory",
+        "framing"
+      ],
+      "summary": "He gives a name to the pattern he now sees running under almost everything he has written.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "clear thread runs through nearly every post calling it Aggregation Theory"
+        },
+        {
+          "type": "paraphrase",
+          "q": "where the author finally names the idea connecting his earlier pieces"
+        },
+        {
+          "type": "oblique",
+          "q": "the moment he realises all his writing had been circling one idea"
+        }
+      ]
+    },
+    {
+      "id": "aggregation-theory-04",
+      "anchor": "The value chain for any given consumer market",
+      "sentences": 6,
+      "note": "The clearest explanation I have read of why old media companies were built the shape they were.",
+      "tags": [
+        "value-chain",
+        "integration",
+        "pre-internet"
+      ],
+      "summary": "Before the internet, whoever controlled delivery could tie up producers and keep the profit, from newspapers to hotels to taxis.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "value chain suppliers distributors consumers horizontal monopoly vertical solution"
+        },
+        {
+          "type": "paraphrase",
+          "q": "how companies used to earn outsized money by owning delivery and tying up producers"
+        },
+        {
+          "type": "oblique",
+          "q": "the part explaining who held the power before everything moved online"
+        }
+      ]
+    },
+    {
+      "id": "aggregation-theory-05",
+      "anchor": "This has fundamentally changed the plane of competition",
+      "sentences": 5,
+      "note": "Every product argument I have lost eventually came back to this: the experience is the moat, not the supply deal.",
+      "tags": [
+        "user-experience",
+        "aggregation",
+        "virtuous-cycle"
+      ],
+      "summary": "Once producers are interchangeable, whoever pleases customers best wins, and the old middlemen bleed value to the new gatekeepers.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "plane of competition user experience virtuous cycle attracts suppliers"
+        },
+        {
+          "type": "paraphrase",
+          "q": "why pleasing the customer became the thing that decides who wins a market"
+        },
+        {
+          "type": "oblique",
+          "q": "the flywheel idea where getting bigger keeps making you harder to beat"
+        }
+      ]
+    },
+    {
+      "id": "aggregation-theory-06",
+      "anchor": "The shift to digital has exposed these proxies",
+      "sentences": 1,
+      "note": "Made me rethink what I am actually paying for whenever I pay for a subscription.",
+      "tags": [
+        "media",
+        "monetization"
+      ],
+      "summary": "Paying for a newspaper or a CD was always a toll rather than a payment, and going digital made that obvious.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "digital exposed these proxies as rent-collection mechanisms"
+        },
+        {
+          "type": "paraphrase",
+          "q": "going online showed that the old ways of charging were just tolls"
+        },
+        {
+          "type": "oblique",
+          "q": "the jab at how the old business models were basically tollbooths"
+        }
+      ]
+    },
+    {
+      "id": "aggregation-theory-07",
+      "anchor": "Facebook, though, has built in some respects",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "facebook",
+        "user-generated",
+        "supply"
+      ],
+      "summary": "Facebook's edge is that the people who fill it are also the audience, so nobody else can carry the same material.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "facebook suppliers are its users exclusive access to that content"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the company whose audience also produces everything the audience comes to read"
+        },
+        {
+          "type": "oblique",
+          "q": "why the social network ends up with a tighter grip than the search engine"
+        }
+      ]
+    },
+    {
+      "id": "aggregation-theory-08",
+      "anchor": "The third wave are industries",
+      "sentences": 5,
+      "note": "",
+      "tags": [
+        "uber",
+        "airbnb",
+        "trust"
+      ],
+      "summary": "Lodging and ride startups won by turning trust and dispatch into software and by treating the customer experience as the product.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "airbnb vacant rooms digitized trust uber dispatch middle ground"
+        },
+        {
+          "type": "paraphrase",
+          "q": "how home rental and ride hailing apps beat businesses with nothing to put online",
+          "relevant": [
+            "aggregation-theory-08",
+            "aggregation-theory-10"
+          ]
+        },
+        {
+          "type": "oblique",
+          "q": "the part about the analogue services that got upended anyway"
+        }
+      ]
+    },
+    {
+      "id": "aggregation-theory-09",
+      "anchor": "What is important to note is that in all of these examples",
+      "sentences": 1,
+      "note": "This is the part I keep arguing with — it reads as inevitable, and I am not sure it is.",
+      "tags": [
+        "winner-take-all",
+        "scale"
+      ],
+      "summary": "Markets of this kind tend to end with one dominant player rather than several sharing the field.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "strong winner-take-all effects in all of these examples"
+        },
+        {
+          "type": "paraphrase",
+          "q": "the claim that markets like these collapse toward a single dominant firm"
+        },
+        {
+          "type": "oblique",
+          "q": "the reason only one company usually ends up owning a market like this"
+        }
+      ]
+    },
+    {
+      "id": "aggregation-theory-10",
+      "anchor": "The Uber and Airbnb examples are especially important",
+      "sentences": 3,
+      "note": "",
+      "tags": [
+        "prediction",
+        "digitization"
+      ],
+      "summary": "He expects almost every trade to discover some core piece of itself can become software, and to be upended by it.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "vacant rooms and taxis have not been digitized but they have been disrupted",
+          "relevant": [
+            "aggregation-theory-10",
+            "aggregation-theory-08"
+          ]
+        },
+        {
+          "type": "paraphrase",
+          "q": "his forecast that any business will find one core function turned into software"
+        },
+        {
+          "type": "oblique",
+          "q": "the closing prediction about what happens to everyone else next"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "slug": "the-prince",
+  "source": "The Prince",
+  "author": "Niccolò Machiavelli",
+  "kind": "book",
+  "highlights": [
+    {
+      "id": "the-prince-01",
+      "anchor": "Upon this, one has to remark that men ought either to be well treated or crushed",
+      "sentences": 1,
+      "note": "The most brutal sentence in the book, and the one I have watched play out in office politics more than once.",
+      "tags": [
+        "injury",
+        "revenge"
+      ],
+      "summary": "Harm people lightly and they repay it; either treat them well or leave them no capacity to retaliate.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "men ought either to be well treated or crushed lighter injuries revenge"
+        },
+        {
+          "type": "paraphrase",
+          "q": "half measures against an enemy leave him able to strike back"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit about not wounding a rival you are unable to finish off"
+        }
+      ]
+    },
+    {
+      "id": "the-prince-02",
+      "anchor": "Every one sees what you appear to be",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "appearance",
+        "reputation"
+      ],
+      "summary": "Crowds judge a ruler by how he looks and by results, since almost nobody gets close enough to know better.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "every one sees what you appear to be few really know what you are"
+        },
+        {
+          "type": "paraphrase",
+          "q": "outsiders assess a ruler from a distance and by outcomes alone"
+        },
+        {
+          "type": "oblique",
+          "q": "that line about image mattering more than substance"
+        }
+      ]
+    },
+    {
+      "id": "the-prince-03",
+      "anchor": "Because there is no other way of guarding oneself from flatterers",
+      "sentences": 1,
+      "note": "I have been on both sides of this one, and the trade-off he names is real and unwelcome.",
+      "tags": [
+        "flattery",
+        "truth",
+        "counsel"
+      ],
+      "summary": "Only openness to honest criticism keeps flatterers away, yet if anyone may speak freely your authority erodes.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "no other way of guarding oneself from flatterers tell you the truth"
+        },
+        {
+          "type": "paraphrase",
+          "q": "inviting candour drives off sycophants but costs a leader deference"
+        },
+        {
+          "type": "oblique",
+          "q": "the dilemma about inviting criticism without losing your standing"
+        }
+      ]
+    },
+    {
+      "id": "the-prince-04",
+      "anchor": "But when it is necessary for him to proceed against the life of someone",
+      "sentences": 1,
+      "note": "",
+      "tags": [
+        "property",
+        "restraint"
+      ],
+      "summary": "People forgive a killing sooner than a confiscation, so seizing what they own is the surer way to be hated.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "keep his hands off the property of others death of their father patrimony"
+        },
+        {
+          "type": "paraphrase",
+          "q": "seizing a family's assets creates deeper lasting anger; violence is forgiven sooner"
+        },
+        {
+          "type": "oblique",
+          "q": "that grim point about people minding an inheritance over a killing"
+        }
+      ]
+    },
+    {
+      "id": "the-prince-05",
+      "anchor": "A prince, therefore, being compelled knowingly to adopt the beast",
+      "sentences": 3,
+      "note": "",
+      "tags": [
+        "cunning",
+        "force"
+      ],
+      "summary": "A ruler needs both cunning to spot traps and strength to frighten off predators; either quality alone leaves him exposed.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "choose the fox and the lion snares wolves"
+        },
+        {
+          "type": "paraphrase",
+          "q": "combine craft with intimidation, since neither trait protects a ruler alone"
+        },
+        {
+          "type": "oblique",
+          "q": "that two-animal comparison people always quote"
+        }
+      ]
+    },
+    {
+      "id": "the-prince-06",
+      "anchor": "And it ought to be remembered that there is nothing more difficult to take in hand",
+      "sentences": 2,
+      "note": "Every failed project I have worked on is described by this sentence.",
+      "tags": [
+        "innovation",
+        "resistance"
+      ],
+      "summary": "Leading change is the riskiest work: those who profited under the old system fight hard while future winners hesitate.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "nothing more difficult to take in hand than the introduction of a new order of things"
+        },
+        {
+          "type": "paraphrase",
+          "q": "would-be reformers meet fierce resistance and only tepid allies"
+        },
+        {
+          "type": "oblique",
+          "q": "why nobody backs you when you try to shake up an institution"
+        }
+      ]
+    },
+    {
+      "id": "the-prince-07",
+      "anchor": "I compare her to one of those raging rivers",
+      "sentences": 2,
+      "note": "",
+      "tags": [
+        "fortune",
+        "preparation"
+      ],
+      "summary": "Luck behaves like a flood: unstoppable in the moment, but dikes built in advance decide how much damage it does.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "raging rivers in flood barriers and defences fortune"
+        },
+        {
+          "type": "paraphrase",
+          "q": "chance overwhelms anyone who neglected to build safeguards in advance"
+        },
+        {
+          "type": "oblique",
+          "q": "that water metaphor about luck and planning ahead"
+        }
+      ]
+    },
+    {
+      "id": "the-prince-08",
+      "anchor": "Upon this a question arises: whether it be better to be loved than feared",
+      "sentences": 4,
+      "note": "Bleak, and I keep arguing with it, but I have never managed to prove it wrong.",
+      "tags": [
+        "fear",
+        "human-nature"
+      ],
+      "summary": "Since people are selfish and desert you the moment it costs them, being feared is the safer hold on them.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "better to be loved than feared ungrateful fickle false cowardly covetous"
+        },
+        {
+          "type": "paraphrase",
+          "q": "gratitude evaporates under pressure so intimidation is the sturdier grip on people"
+        },
+        {
+          "type": "oblique",
+          "q": "the classic dilemma a manager faces about wanting to be liked"
+        }
+      ]
+    },
+    {
+      "id": "the-prince-09",
+      "anchor": "A prince ought to have no other aim or thought",
+      "sentences": 4,
+      "note": "",
+      "tags": [
+        "war",
+        "discipline"
+      ],
+      "summary": "A ruler's only real profession is warfare; neglecting it costs him his position, and mastering it can win him one.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "a prince ought to have no other aim or thought than war and its rules and discipline"
+        },
+        {
+          "type": "paraphrase",
+          "q": "governing is a military craft and idleness loses a throne"
+        },
+        {
+          "type": "oblique",
+          "q": "the bit about a ruler needing just one occupation"
+        }
+      ]
+    },
+    {
+      "id": "the-prince-10",
+      "anchor": "It remains now to see what ought to be the rules of conduct",
+      "sentences": 4,
+      "note": "This is where he stops being a moralist, and it is why the book still stings.",
+      "tags": [
+        "realism",
+        "virtue"
+      ],
+      "summary": "Idealised political theory destroys whoever follows it; a ruler must learn to do wrong and deploy it only when needed.",
+      "questions": [
+        {
+          "type": "lexical",
+          "q": "the real truth of the matter how one lives is so far distant from how one ought to live"
+        },
+        {
+          "type": "paraphrase",
+          "q": "imaginary states mislead; effective rule requires a capacity for wrongdoing"
+        },
+        {
+          "type": "oblique",
+          "q": "the part where he ditches idealism for grim practicality"
+        }
+      ]
+    }
+  ]
+}

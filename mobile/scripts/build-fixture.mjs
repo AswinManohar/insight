@@ -1,0 +1,128 @@
+// Builds src/eval/fixtures/library.json from per-source spec files.
+//
+// A spec names each passage by an ANCHOR (a distinctive opening phrase) plus how many sentences
+// to take. The passage text is then SLICED OUT OF eval-corpus/<slug>.txt, never typed, so `text`
+// is verbatim by construction and transcription cannot corrupt it. Everything a human/agent
+// authors is metadata: note, tags, summary, questions, relevant.
+//
+//   node scripts/build-fixture.mjs           # build every spec in fixtures/specs/
+//   node scripts/build-fixture.mjs walden    # build one, for iterating
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs'
+import { join, dirname } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
+const SPECS = join(ROOT, 'src/eval/fixtures/specs')
+const seg = new Intl.Segmenter('en', { granularity: 'sentence' })
+
+const sentenceCount = (x) => [...seg.segment(x)].map((v) => v.segment.trim()).filter(Boolean).length
+
+/** Gutenberg texts carry a licence header/footer; essays do not. Strip only when present. */
+function corpusBody(slug) {
+  const raw = readFileSync(join(ROOT, 'eval-corpus', `${slug}.txt`), 'utf8')
+  const s = raw.indexOf('*** START')
+  const e = raw.indexOf('*** END')
+  if (s < 0 || e < 0) return raw
+  return raw.slice(raw.indexOf('\n', s) + 1, e)
+}
+
+/** Chapter headings appear as standalone lines; the table of contents repeats them up front. */
+function chapterIndex(body, names, tocEnd) {
+  if (!names || names.length === 0) return []
+  const out = []
+  let off = 0
+  for (const line of body.split(/\r?\n/)) {
+    const t = line.trim()
+    if (t !== '' && names.includes(t) && off > tocEnd) out.push([t, off])
+    off += line.length + 1
+  }
+  return out
+}
+
+function buildSource(spec) {
+  const body = corpusBody(spec.slug)
+  const flat = body.replace(/\s+/g, ' ')
+  const chapters = chapterIndex(body, spec.chapterNames, spec.tocEnd ?? 500)
+  const problems = []
+
+  const chapterFor = (anchor) => {
+    for (let i = 0; i < chapters.length; i++) {
+      const from = chapters[i][1]
+      const to = i + 1 < chapters.length ? chapters[i + 1][1] : body.length
+      if (body.slice(from, to).replace(/\s+/g, ' ').includes(anchor)) return chapters[i][0]
+    }
+    return ''
+  }
+
+  const highlights = spec.highlights.map((h) => {
+    const i = flat.indexOf(h.anchor)
+    if (i < 0) {
+      problems.push(`[${h.id}] anchor not found in eval-corpus/${spec.slug}.txt: ${JSON.stringify(h.anchor)}`)
+      return null
+    }
+    if (flat.indexOf(h.anchor, i + 1) !== -1) {
+      problems.push(`[${h.id}] anchor is ambiguous (appears more than once): ${JSON.stringify(h.anchor)}`)
+    }
+    const parts = [...seg.segment(flat.slice(i, i + 4000))].map((v) => v.segment).filter((x) => x.trim())
+    const text = parts.slice(0, h.sentences).join('').trim()
+    const got = sentenceCount(text)
+    if (got !== h.sentences) {
+      problems.push(`[${h.id}] asked for ${h.sentences} sentences, segmenter produced ${got}`)
+    }
+    return {
+      id: h.id,
+      slug: spec.slug,
+      source: spec.source,
+      author: spec.author,
+      kind: spec.kind,
+      text,
+      note: h.note ?? '',
+      tags: h.tags,
+      summary: h.summary,
+      chapter: h.chapter ?? chapterFor(h.anchor),
+      questions: h.questions,
+    }
+  })
+
+  return { highlights: highlights.filter(Boolean), problems }
+}
+
+const only = process.argv[2]
+const files = readdirSync(SPECS).filter((f) => f.endsWith('.json')).sort()
+const all = []
+const allProblems = []
+for (const f of files) {
+  const spec = JSON.parse(readFileSync(join(SPECS, f), 'utf8'))
+  if (only && spec.slug !== only) continue
+  if (!existsSync(join(ROOT, 'eval-corpus', `${spec.slug}.txt`))) {
+    allProblems.push(`[${spec.slug}] corpus missing — run npm run eval:corpus`)
+    continue
+  }
+  const { highlights, problems } = buildSource(spec)
+  all.push(...highlights)
+  allProblems.push(...problems)
+  const buckets = { 1: 0, '2-3': 0, '4+': 0 }
+  for (const h of highlights) {
+    const n = sentenceCount(h.text)
+    buckets[n <= 1 ? 1 : n <= 3 ? '2-3' : '4+']++
+  }
+  console.log(
+    `${spec.slug.padEnd(24)} ${String(highlights.length).padStart(2)} highlights  ` +
+      `mix ${buckets[1]}-${buckets['2-3']}-${buckets['4+']}` +
+      (buckets[1] === 4 && buckets['2-3'] === 3 && buckets['4+'] === 3 ? '' : '   <-- EXPECTED 4-3-3'),
+  )
+}
+
+if (allProblems.length > 0) {
+  console.error(`\n${allProblems.length} problem(s):`)
+  for (const p of allProblems) console.error(`  ${p}`)
+  process.exit(1)
+}
+
+if (only) {
+  console.log(`\n(single-source build; library.json not written)`)
+} else {
+  all.sort((a, b) => a.id.localeCompare(b.id))
+  writeFileSync(join(ROOT, 'src/eval/fixtures/library.json'), JSON.stringify({ highlights: all }, null, 2) + '\n')
+  console.log(`\nwrote ${all.length} highlights to src/eval/fixtures/library.json`)
+}

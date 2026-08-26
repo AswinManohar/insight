@@ -15,6 +15,10 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const SPECS = join(ROOT, 'src/eval/fixtures/specs')
 const seg = new Intl.Segmenter('en', { granularity: 'sentence' })
 
+/** Minimum gap in characters between two passages from the same source. See the proximity
+ *  check in buildSource(). */
+const MIN_PASSAGE_GAP = 400
+
 const sentenceCount = (x) => [...seg.segment(x)].map((v) => v.segment.trim()).filter(Boolean).length
 
 /** Things that must never end up inside a highlight. See the debris check in buildSource(). */
@@ -60,6 +64,7 @@ function buildSource(spec) {
   const flat = body.replace(/\s+/g, ' ')
   const chapters = chapterIndex(body, spec.chapterNames, spec.tocEnd ?? 500)
   const problems = []
+  const warnings = []
 
   const chapterFor = (anchor) => {
     for (let i = 0; i < chapters.length; i++) {
@@ -107,13 +112,43 @@ function buildSource(spec) {
     }
   })
 
-  return { highlights: highlights.filter(Boolean), problems }
+  // Two passages sliced from the same paragraph make each other's paraphrase/oblique questions
+  // ambiguous by construction — no judge can produce a clean key for them, and every arm gets
+  // penalised for returning the "wrong" one of an interchangeable pair. The cosine>0.9 duplicate
+  // audit does NOT catch this: adjacent text is not near-duplicate text, it is one continuous
+  // argument arbitrarily cut in two. Measured cost: ~10 points of R@1 on affected questions.
+  const located = highlights
+    .filter(Boolean)
+    .map((h) => {
+      const i = flat.indexOf(h.text.replace(/\s+/g, ' '))
+      return { id: h.id, start: i, end: i + h.text.length }
+    })
+    .filter((x) => x.start >= 0)
+    .sort((a, b) => a.start - b.start)
+  for (let i = 1; i < located.length; i++) {
+    const gap = located[i].start - located[i - 1].end
+    if (gap < MIN_PASSAGE_GAP) {
+      // A WARNING, not a failure. The short essays genuinely may not contain ten passages
+      // separated by 400 characters — aggregation-theory has only ~2k characters of body prose
+      // — so failing the build would make the 10-per-source design unsatisfiable rather than
+      // improve the fixture. Measured impact: ~10 points of R@1 on affected questions, and
+      // near-identical for every arm (-9.9 for `whole`, -9.4 for `contextual-whole`), so it
+      // depresses absolute numbers without biasing the comparison between arms.
+      warnings.push(
+        `[${located[i - 1].id}] and [${located[i].id}] are ${gap} chars apart in the corpus ` +
+          `(min ${MIN_PASSAGE_GAP}) — their paraphrase/oblique questions are mutually ambiguous`,
+      )
+    }
+  }
+
+  return { highlights: highlights.filter(Boolean), problems, warnings }
 }
 
 const only = process.argv[2]
 const files = readdirSync(SPECS).filter((f) => f.endsWith('.json')).sort()
 const all = []
 const allProblems = []
+const allWarnings = []
 for (const f of files) {
   const spec = JSON.parse(readFileSync(join(SPECS, f), 'utf8'))
   if (only && spec.slug !== only) continue
@@ -121,9 +156,10 @@ for (const f of files) {
     allProblems.push(`[${spec.slug}] corpus missing — run npm run eval:corpus`)
     continue
   }
-  const { highlights, problems } = buildSource(spec)
+  const { highlights, problems, warnings } = buildSource(spec)
   all.push(...highlights)
   allProblems.push(...problems)
+  allWarnings.push(...warnings)
   const buckets = { 1: 0, '2-3': 0, '4+': 0 }
   for (const h of highlights) {
     const n = sentenceCount(h.text)
@@ -134,6 +170,11 @@ for (const f of files) {
       `mix ${buckets[1]}-${buckets['2-3']}-${buckets['4+']}` +
       (buckets[1] === 4 && buckets['2-3'] === 3 && buckets['4+'] === 3 ? '' : '   <-- EXPECTED 4-3-3'),
   )
+}
+
+if (allWarnings.length > 0) {
+  console.warn(`\n${allWarnings.length} adjacency warning(s) — passages cut from the same paragraph:`)
+  for (const w of allWarnings) console.warn(`  ${w}`)
 }
 
 if (allProblems.length > 0) {

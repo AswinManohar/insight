@@ -429,6 +429,40 @@ Format: **date · question → decision · why · status**.
   written with the passages in view, which is the condition under which overfitting to the
   question set would be invisible. This is the largest open caveat on the decision.
 
+### 2026-08-26 · "So fuse the channels — RRF over context-max + bm25-or must beat either alone?"
+- **Hypothesis:** the channels looked strongly complementary (bm25-or perfect on lexical,
+  useless on oblique; embeddings the inverse), and the eval had only measured them separately —
+  so reciprocal-rank fusion (Cormack 2009, K=60, fused on ranks to sidestep the cosine-vs-BM25
+  units problem) should beat both. Four arms: RRF over `context-max`/`whole` + `bm25-or`, plus
+  a BM25-truncated-to-3 variant and an embedding-weighted-3x variant.
+- **Result: falsified.** Every fusion variant loses to `context-max` alone:
+
+| arm | R@1 | R@5 | oblique R@5 | lexical R@5 |
+|---|---|---|---|---|
+| context-max *(no fusion)* | **0.602** | **0.804** | **0.613** | 0.993 |
+| rrf(context-max+bm25-or) | 0.580 | 0.702 | 0.400 | 1.000 |
+| rrf(…,bm@3) | 0.536 | 0.760 | 0.500 | 1.000 |
+| rrf(…,emb*3) | 0.582 | 0.753 | 0.473 | 0.993 |
+
+- **Why:** the complementarity was an illusion created by comparing BM25 against the *weak*
+  embedding arms. `context-max` already scores 0.993 R@5 on lexical questions — indexing the
+  context block largely closed the verbatim gap — so BM25 has almost nothing left to add
+  (+0.007) and can only subtract elsewhere: on paraphrase/oblique it is wrong-but-confident,
+  and rank fusion hands its wrong hits equal votes (oblique R@5 0.613 → 0.400). Truncating
+  BM25 to its top 3 recovers some (0.500) but never enough; weighting the embedding 3x just
+  converges back toward not fusing. RRF needs two channels that are both decent; here one is
+  worthless on two-thirds of the query mix.
+- **Decision:** the embedding channel with `context-max` ranks alone; **BM25 is not in the
+  ranking path.** FTS5 stays for what rank fusion can't do — instant find-as-you-type and exact
+  phrase/quote lookup — but its score does not vote on semantic search order. This also means
+  the shipped `search()`'s current score-sum of both channels is likely *hurting* relative to
+  pure embedding ranking; re-verify that specific shape before deleting the sum, since the eval
+  fused on ranks, not scores. E2's "rerank on semantic+keyword" is amended accordingly.
+- **Caveat:** the two variant arms were diagnostic probes evaluated on the same 450 questions —
+  had one "won", it would have been tuned on the test set and would have needed the held-out
+  set before adoption. Neither won, so no such debt was taken on. Reproduce: `npm run eval`
+  (fusion arms are permanent residents of the report).
+
 ## Experiments to run (parked, in priority order)
 
 Each needs a small fixture of real highlights + a handful of questions with expected hits,

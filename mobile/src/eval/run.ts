@@ -3,6 +3,7 @@ import { join } from "node:path"
 import { cosine } from "../data/vectors"
 import type { Embedder } from "../ai/types"
 import { BM25_ARMS, Bm25Index } from "./bm25"
+import { rrfFuse, toRanking } from "./fusion"
 import type { EmbedderPair } from "./embedderPair"
 import { createMiniLmPair } from "./nodeEmbedder"
 import { lengthBucket, validateLibrary } from "./fixture"
@@ -83,7 +84,7 @@ async function embedAll(
  */
 interface Arm {
     name: string
-    channel: "embedding" | "bm25"
+    channel: "embedding" | "bm25" | "fusion"
     rank(question: string, qv: Float32Array): Scored[]
 }
 
@@ -119,6 +120,37 @@ function bm25Arms(index: Bm25Index, highlights: EvalHighlight[]): Arm[] {
             return highlights.map((h) => ({ id: h.id, score: hits.get(h.id) ?? 0 }))
         },
     }))
+}
+
+/**
+ * RRF over one embedding arm and one BM25 arm — the shape `search()` would actually ship.
+ * Fuses on ranks, so the incomparable-units problem between cosine and BM25 never arises.
+ * The BM25 side stays sparse (only its real hits enter the ranking); see rrfFuse.
+ */
+function fusionArm(
+    emb: Arm,
+    bmName: string,
+    index: Bm25Index,
+    highlights: EvalHighlight[],
+    opts: { bmTop?: number; embWeight?: number } = {},
+): Arm {
+    const bm = BM25_ARMS.find((a) => a.name === bmName)!
+    const allIds = highlights.map((h) => h.id)
+    const suffix = opts.bmTop ? `,bm@${opts.bmTop}` : opts.embWeight ? `,emb*${opts.embWeight}` : ""
+    return {
+        name: `rrf(${emb.name}+${bm.name}${suffix})`,
+        channel: "fusion",
+        rank: (question, qv) => {
+            let bmIds = index.rank(question, bm).map((r) => r.id)
+            if (opts.bmTop !== undefined) bmIds = bmIds.slice(0, opts.bmTop)
+            const embRanking = toRanking(emb.rank(question, qv))
+            const rankings = [embRanking, bmIds]
+            if (opts.embWeight !== undefined) {
+                for (let i = 1; i < opts.embWeight; i++) rankings.push(embRanking)
+            }
+            return rrfFuse(rankings, allIds)
+        },
+    }
 }
 
 function addObservation(row: Row, scored: Scored[], goldId: string, relevant: Set<string>): void {
@@ -199,9 +231,17 @@ async function main(): Promise<void> {
     const queryVectors = await embedAll(pair.query, [...questionTexts, ...heldOutTexts], "queries")
 
     const index = Bm25Index.build(highlights)
+    const embArms = STRATEGIES.map((st) => embeddingArm(st, highlights, vectors))
+    const byName = new Map(embArms.map((a) => [a.name, a]))
     const arms: Arm[] = [
-        ...STRATEGIES.map((st) => embeddingArm(st, highlights, vectors)),
+        ...embArms,
         ...bm25Arms(index, highlights),
+        // The hybrid `search()` would ship (E4 + E1 fused), and the same fusion without the
+        // schema migration — to price what the second vector column actually buys.
+        fusionArm(byName.get("context-max")!, "bm25-or", index, highlights),
+        fusionArm(byName.get("whole")!, "bm25-or", index, highlights),
+        fusionArm(byName.get("context-max")!, "bm25-or", index, highlights, { bmTop: 3 }),
+        fusionArm(byName.get("context-max")!, "bm25-or", index, highlights, { embWeight: 3 }),
     ]
 
     const overall = new Map<string, Row>()

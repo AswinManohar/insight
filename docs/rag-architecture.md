@@ -490,6 +490,40 @@ Format: **date · question → decision · why · status**.
 - **BM25 unchanged:** boolean-AND scores 0.000 on all 20 blind questions; `bm25-or` 0.550 R@5.
   The E1 conclusion is confirmed on questions nobody tuned against.
 
+### 2026-08-28 · "Without an LLM answering, it isn't RAG yet. Evaluate the G."
+- **Setup:** `npm run eval:generate` runs the exact `ask()` shape from `repository.ts` — top-6
+  via the adopted `context-max`, the shipped prompt (600-char passage cap), temperature 0.3 —
+  with **gemini-3.7-flash** (owner's choice) over the 20 blind held-out questions, plus an
+  `everything` arm: all 150 highlights in the prompt, no retrieval (the E6 ceiling). Answers
+  are frozen to `fixtures/answers/<model>.json`; a judge from a *different model family*
+  (Claude) scored all 40 on answered-from-gold / faithful / cites-gold, with outside knowledge
+  of these famous books counted as unfaithful. Judgements sit beside the answers as
+  `<model>.judged.json`.
+- **Result:**
+
+| arm | answered from gold | faithful | cites gold |
+|---|---|---|---|
+| retrieved (ships) | 17/20 | 19/20 | 18/20 |
+| everything (no retrieval) | 20/20 | 19/20 | 20/20 |
+
+- **Generation is not the weak link.** Of the retrieved arm's 3 failures, 2 are retrieval
+  misses that the model handled *honestly* — it said the highlights don't contain the answer
+  instead of hallucinating one, which is exactly the behaviour the prompt demands. Only 1 of 40
+  answers was a genuine generation failure (gold in context and cited, yet the model claimed
+  the passage "cuts off mid-sentence" and refused to convey it). Faithfulness held at 19/20 in
+  both arms; no answer leaked outside knowledge of the public-domain books.
+- **E6 is real: on a 150-highlight library, no-retrieval beats retrieval** (20/20 vs 17/20) —
+  every retrieved-arm failure traces to retrieval, none to the model drowning in context. The
+  crossover point is where the library outgrows the context window or the cost budget; below
+  it, sending everything is strictly better *except* for the privacy principle — "only the
+  passage being analysed leaves the device" becomes "your entire library leaves the device on
+  every question", which cannot ship silently (see E6's privacy gate). Decision: `ask()` keeps
+  retrieval as the default shape; a whole-library mode is a product/privacy decision, not an
+  engineering one, and is parked.
+- **Answer-side chain is now measured end to end:** retrieval bounds RAG quality (18/20 gold-in-
+  context → 17/20 answered), and the generator converts nearly everything retrieval gives it.
+  Further gains come from retrieval, not from prompt or model work on the G.
+
 ## Experiments to run (parked, in priority order)
 
 Each needs a small fixture of real highlights + a handful of questions with expected hits,

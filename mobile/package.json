@@ -41,7 +41,8 @@
     "eval": "tsx src/eval/run.ts",
     "eval:corpus": "node scripts/fetch-corpus.mjs",
     "eval:validate": "tsx src/eval/validate.ts",
-    "eval:pool": "tsx src/eval/pool.ts"
+    "eval:pool": "tsx src/eval/pool.ts",
+    "eval:generate": "tsx src/eval/generate.ts"
   },
   "private": true,
   "op-sqlite": {

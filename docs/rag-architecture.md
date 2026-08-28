@@ -524,6 +524,21 @@ Format: **date · question → decision · why · status**.
   context → 17/20 answered), and the generator converts nearly everything retrieval gives it.
   Further gains come from retrieval, not from prompt or model work on the G.
 
+### 2026-08-28 · "E4 implemented: the second vector ships"
+- **What landed:** schema v2 adds `clips.ctxEmbedding` — the context block (title — author,
+  chapter, tags, summary, note; empty fields omitted) embedded separately. `save()` writes it,
+  `update()` recomputes it from what is being written (the never-stale invariant now covers two
+  vectors), and `search()` scores `max(sim_text, sim_ctx)` — `context-max` as adopted.
+  `related`/`themes`/`bookByEmbedding` still read only the passage vector, on purpose.
+- **Migration:** v1 never set `PRAGMA user_version`, so version 0 is ambiguous between "fresh"
+  and "existing v1". The migration therefore guards the ALTER on column presence
+  (`pragma_table_info`), which is also what makes it idempotent. Tested against a seeded v1
+  database: rows, blobs and tags survive, and the column appears exactly once.
+- **Pre-v2 rows are not backfilled.** Their `ctxEmbedding` stays NULL and search falls back to
+  the passage vector alone — old clips behave exactly as before, new/edited ones get the
+  upgrade. A lazy backfill (embed on next edit, or a one-shot pass behind a progress spinner)
+  is deferred until there is a real library to migrate.
+
 ## Experiments to run (parked, in priority order)
 
 Each needs a small fixture of real highlights + a handful of questions with expected hits,

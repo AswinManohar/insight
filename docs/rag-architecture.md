@@ -539,6 +539,21 @@ Format: **date · question → decision · why · status**.
   upgrade. A lazy backfill (embed on next edit, or a one-shot pass behind a progress spinner)
   is deferred until there is a real library to migrate.
 
+### 2026-08-28 · "E1 implemented: the keyword channel stops dying on one missing word"
+- **What landed:** `src/data/fts.ts` builds two FTS5 queries from a search. `ftsAllQuery` is
+  the old behaviour (every term, prefix-matched, AND'd) and keeps the +0.5 bonus — a full
+  match is exact lookup and must surface on its own. `ftsAnyQuery` ORs the non-stopword terms
+  and is worth **+0.05, a tie-break only**: the RRF entry above showed BM25 voting on semantic
+  order makes oblique queries worse, so a partial match may separate equals but never outranks
+  a clearly stronger semantic hit (tested: a 0.05-cosine gap stays on top).
+- **Why prefix `*` stays:** the production FTS table has no stemmer, so "stoic*" is what reaches
+  "stoicism". The eval's `bm25-or` arm used porter stemming instead; adding that on device
+  means rebuilding the virtual table, and prefix matching buys most of the same recall for free.
+- **What it fixes:** before E1, "stoic gardening" against a clip containing only "stoicism"
+  was zero keyword hits — one out-of-vocabulary word emptied the channel (0.000 on every
+  paraphrase and oblique question, both question sets). Punctuation-only queries now yield ""
+  and skip FTS instead of relying on a caught syntax error.
+
 ## Experiments to run (parked, in priority order)
 
 Each needs a small fixture of real highlights + a handful of questions with expected hits,

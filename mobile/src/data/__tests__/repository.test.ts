@@ -927,3 +927,65 @@ describe("contextBlock and the context vector (E4 / context-max)", () => {
         expect(hits[0].semantic).toBe(1) // max(0, 1) → the context vector carried the hit
     })
 })
+
+describe("keyword channel, two tiers (E1)", () => {
+    const vA = new Float32Array([1, 0, 0])
+    const vB = new Float32Array([0, 1, 0])
+
+    async function seed(db: Db, text: string, vec: Float32Array) {
+        const { toBytes } = await import("../vectors")
+        return new ClipDao(db).insert({
+            bookId: null, text, pageContext: "", summary: "", chapter: "", kind: "quote",
+            note: "", tags: "", embedding: toBytes(vec), ctxEmbedding: null, imagePath: null, createdAt: 1,
+        })
+    }
+
+    it("one out-of-vocabulary word no longer empties the channel — a partial match is still a keyword hit", async () => {
+        const db = await freshDb()
+        await seed(db, "the quiet discipline of stoicism", vA)
+        const repo = new Repository(db, fakeEmbedder({ "stoic gardening": vA }))
+
+        const hits = await repo.search("stoic gardening", await new ClipDao(db).allWithBook())
+
+        expect(hits).toHaveLength(1)
+        expect(hits[0].keyword).toBe(true) // before E1: "stoic* gardening*" AND'd → no hit
+    })
+
+    it("a partial keyword match alone cannot surface a semantically unrelated clip", async () => {
+        const db = await freshDb()
+        await seed(db, "the quiet discipline of stoicism", vB) // orthogonal to the query
+        const repo = new Repository(db, fakeEmbedder({ "stoic gardening": vA }))
+
+        const hits = await repo.search("stoic gardening", await new ClipDao(db).allWithBook())
+
+        expect(hits).toEqual([]) // 0 + 0.05 tie-break is below the 0.3 floor
+    })
+
+    it("a full keyword match still surfaces on its own — exact lookup keeps working", async () => {
+        const db = await freshDb()
+        await seed(db, "the quiet discipline of stoicism", vB)
+        const repo = new Repository(db, fakeEmbedder({ "quiet discipline": vA }))
+
+        const hits = await repo.search("quiet discipline", await new ClipDao(db).allWithBook())
+
+        expect(hits).toHaveLength(1)
+        expect(hits[0].keyword).toBe(true)
+    })
+
+    it("a partial match only breaks ties between equally relevant clips, it does not outrank a stronger one", async () => {
+        const db = await freshDb()
+        // cosine 0.90 vs 0.95: a 0.05 cosine gap is ~0.13 relevance, well above the 0.05
+        // tie-break — a genuinely stronger semantic hit must stay on top.
+        const near = new Float32Array([0.9, Math.sqrt(1 - 0.81), 0])
+        const stronger = new Float32Array([0.95, Math.sqrt(1 - 0.9025), 0])
+        const tiedWithKw = await seed(db, "stoicism and other things", near)
+        const tiedNoKw = await seed(db, "unrelated words entirely", near)
+        const strongerNoKw = await seed(db, "no keyword here either", stronger)
+        const repo = new Repository(db, fakeEmbedder({ "stoic gardening": vA }))
+
+        const ids = (await repo.search("stoic gardening", await new ClipDao(db).allWithBook()))
+            .map((h) => h.clip.clip.id)
+
+        expect(ids).toEqual([strongerNoKw, tiedWithKw, tiedNoKw])
+    })
+})

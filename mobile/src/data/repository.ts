@@ -4,6 +4,7 @@ import { analyze as buildAnalyzePrompt, ask as buildAskPrompt, Analysis, parseAn
 import type { Embedder, LlmGateway } from "../ai/types"
 import { Book, BookDao, Clip, ClipDao, ClipWithBook, tagList } from "./dao"
 import type { Db } from "./driver"
+import { ftsAllQuery, ftsAnyQuery } from "./fts"
 import { cluster, cosine, fromBytes, mean, toBytes } from "./vectors"
 
 export interface SearchHit {
@@ -272,26 +273,35 @@ export class Repository {
 
     // ---------- retrieval ----------
 
-    private ftsQuery(q: string): string {
-        return q.split(/\s+/).filter((s) => s.length > 0)
-            .map((s) => s.replace(/"/g, "") + "*")
-            .join(" ")
+    /** Ids matching an FTS query; empty for an empty query, and on any FTS error — the
+     *  keyword channel must never break search. */
+    private async ftsIds(query: string): Promise<Set<number>> {
+        if (query === "") return new Set()
+        try {
+            return new Set(await this.clips.ftsIds(query))
+        } catch {
+            return new Set()
+        }
     }
 
     /**
-     * Hybrid search: cosine similarity over embeddings blended with FTS keyword hits and tag
-     * matches. Semantic recall ("stoic advice on anger") + keyword precision ("Marcus").
+     * Hybrid search: cosine similarity over embeddings (context-max) plus flat bonuses for
+     * keyword, tag and book matches. Semantic recall ("stoic advice on anger") + keyword
+     * precision ("Marcus").
+     *
+     * The keyword channel has two tiers (see fts.ts). A full match — every query term present —
+     * keeps a bonus big enough to surface on its own, because exact lookup is what it is for.
+     * A partial match is worth a tie-break only: the eval showed BM25 voting on semantic order
+     * makes oblique queries worse (docs/rag-architecture.md, 2026-08-26, RRF entry).
      */
     async search(query: string, all: ClipWithBook[]): Promise<SearchHit[]> {
         const q = query.trim()
         if (q === "") return []
         const qv = await this.embedder.embed(q)
-        let ftsIds: Set<number>
-        try {
-            ftsIds = new Set(await this.clips.ftsIds(this.ftsQuery(q)))
-        } catch {
-            ftsIds = new Set()
-        }
+        const [kwAllIds, kwAnyIds] = await Promise.all([
+            this.ftsIds(ftsAllQuery(q)),
+            this.ftsIds(ftsAnyQuery(q)),
+        ])
         const ql = q.toLowerCase()
         const hits: SearchHit[] = []
         for (const cwb of all) {
@@ -302,14 +312,15 @@ export class Repository {
             const semText = c.embedding ? cosine(qv, fromBytes(c.embedding)) : 0
             const semCtx = c.ctxEmbedding ? cosine(qv, fromBytes(c.ctxEmbedding)) : 0
             const sem = Math.max(semText, semCtx)
-            const kw = ftsIds.has(c.id)
+            const kwAll = kwAllIds.has(c.id)
+            const kwAny = kwAll || kwAnyIds.has(c.id)
             const tag = tagList(c).some((t) => t.includes(ql) || ql.includes(t))
             const book =
                 (cwb.bookTitle?.toLowerCase().includes(ql) ?? false) ||
                 (cwb.bookAuthor?.toLowerCase().includes(ql) ?? false)
             const rel = relevance(sem)
-            const score = rel + (kw ? 0.5 : 0) + (tag ? 0.4 : 0) + (book ? 0.6 : 0)
-            if (score >= 0.3) hits.push({ clip: cwb, score, semantic: rel, keyword: kw })
+            const score = rel + (kwAll ? 0.5 : kwAny ? 0.05 : 0) + (tag ? 0.4 : 0) + (book ? 0.6 : 0)
+            if (score >= 0.3) hits.push({ clip: cwb, score, semantic: rel, keyword: kwAny })
         }
         hits.sort((a, b) => b.score - a.score)
         return hits.slice(0, 50)

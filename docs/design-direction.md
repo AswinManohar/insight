@@ -36,12 +36,16 @@ strictly as the highlighter; retro comes from texture and type, not colour.
 
 Note: the existing `Ink #1B1F2A` is blue-cool and reads digital. `#1E1E1C` is warm.
 
-**Type — two voices.**
+**Type — four faces, one role each** (decided 2026-08-29, supersedes "two voices").
 
-- Heavy grotesque, CAPS, stacked, tight leading → all apparatus: titles, labels,
-  tabs, counts, metadata. Letterspaced small caps at label sizes.
-- High-contrast serif → the quotes themselves. The quotes *are* the book, so they
-  get the book's voice. Serif italic for attribution.
+| Role | Face | Where |
+|---|---|---|
+| Apparatus | IBM Plex Mono (Medium / SemiBold), letterspaced caps | Labels, tabs, pills, counts, buttons, page numbers, meta |
+| Book voice | Open Runde (Regular → Bold) | Quotes, book title & author, screen titles, body copy |
+| Wordmark | Instrument Serif Italic | The word `insight` on the default screen. Nowhere else. |
+| The reader's hand | Caveat Medium | Notes, always — the note field and the notebook page (board 04B). Typed and stored in Caveat, never restyled. |
+
+Bricolage Grotesque and Inter are retired. Tokens: `mobile/src/ui/theme.ts` (`FONT`, `TYPE`).
 
 **Structure — inversion, not elevation.**
 
@@ -58,10 +62,10 @@ pairs. Corners: generous radius on panels (ref 1), outlined pills for tags (ref 
 
 ## Per screen
 
-1. **Library** — inverted `INSIGHT` running-head block in heavy caps. Search on a ruled
+1. **Insight** (default screen; the "Library" boards are this screen) — `insight` wordmark in the serif italic. Search on a ruled
    baseline, not a boxed field. `RECENT · BOOKS · THEMES` as caps tabs, active one
    inverted. Clips as entries: serif quote + caps meta, divided by thick/thin rule pairs.
-   No FAB — `CAPTURE PAGE` as a full-width ink bar at the foot. "Ask" as a stamp toggle.
+   No FAB and no tab bar — the only thing at the foot is the `CAPTURE` bar. There are no HOME / LIBRARY tabs anywhere. "Ask" as a stamp toggle.
 2. **Capture** — dithered camera preview, four corner registration ticks, ring shutter.
 3. **Highlight** — dithered page on the paper mat (black backdrop dropped). Marker wash
    over selected words. Ruled tray below, selected text set in the serif.

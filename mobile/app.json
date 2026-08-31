@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Insight",
+    "slug": "insight",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "insight",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "dev.insight.rn",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Insight uses the camera to photograph book pages so you can highlight passages."
+      }
+    },
+    "android": {
+      "package": "dev.insight.rn",
+      "permissions": [
+        "android.permission.CAMERA"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#EFEBE3",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-dev-client",
+      "expo-font",
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "./assets/fonts/IBMPlexMono-Medium.ttf",
+            "./assets/fonts/IBMPlexMono-SemiBold.ttf",
+            "./assets/fonts/OpenRunde-Regular.otf",
+            "./assets/fonts/OpenRunde-Medium.otf",
+            "./assets/fonts/OpenRunde-Semibold.otf",
+            "./assets/fonts/OpenRunde-Bold.otf",
+            "./assets/fonts/InstrumentSerif-Italic.ttf",
+            "./assets/fonts/Caveat-Medium.ttf"
+          ]
+        }
+      ]
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Insight — blink</title>
+<style>
+  :root{
+    --ground:#e0e0e0;   /* reference grey; Insight paper: #f3f1ea */
+    --ink:#1f1f1f;
+    --sclera:#ffffff;
+    --iris:#0a17f0;     /* reference cobalt; Insight marker: #f2ce6f, ink pupils: #26241f */
+    --T:8.6s;           /* total loop */
+  }
+  html,body{margin:0;height:100%;background:var(--ground);font-family:"Bricolage Grotesque",Inter,system-ui,sans-serif;color:var(--ink)}
+  .card{width:min(100vw,420px);aspect-ratio:3/4;margin:0 auto;padding:22px 20px;box-sizing:border-box;display:flex;flex-direction:column}
+  .meta{display:flex;justify-content:space-between;font:500 9px/1 "IBM Plex Mono",monospace;letter-spacing:.12em;opacity:.8}
+  .eyes{height:118px;margin-top:26px;display:flex;justify-content:center}
+  h1{margin:30px 0 0;font-weight:500;font-size:40px;line-height:1.02;letter-spacing:-.02em;white-space:pre-line}
+
+  /* --- the animation --- */
+  .eye{transform-box:fill-box}
+  /* lids: scaleY the whole eye group around its centre — closed = 0, open = 1 */
+  .lid{transform-box:fill-box;transform-origin:50% 50%;animation:blink var(--T) linear infinite}
+  @keyframes blink{
+    0%,3%      {transform:scaleY(0)}     /* starts closed */
+    7%         {transform:scaleY(1)}     /* open in ~0.3s */
+    16%        {transform:scaleY(1)}
+    19%        {transform:scaleY(0)}     /* blink close */
+    22%        {transform:scaleY(1)}     /* reopen */
+    46%        {transform:scaleY(1)}
+    49%        {transform:scaleY(0)}
+    52%        {transform:scaleY(1)}
+    72%        {transform:scaleY(1)}
+    75%        {transform:scaleY(0)}
+    78%        {transform:scaleY(1)}
+    92%        {transform:scaleY(1)}
+    95%,100%   {transform:scaleY(0)}     /* end closed */
+  }
+  /* pupils: stepped glances — snap (steps) rather than tween, that's what makes it feel drawn */
+  .pupil{animation:look var(--T) steps(1,end) infinite}
+  @keyframes look{
+    0%   {transform:translate(-14px,-10px)}   /* up-left on first open */
+    12%  {transform:translate(-10px,-12px)}
+    20%  {transform:translate(10px,4px)}      /* after 2nd blink: right/down-ish */
+    34%  {transform:translate(12px,2px)}
+    40%  {transform:translate(6px,-2px)}
+    50%  {transform:translate(-12px,-10px)}   /* after 3rd blink: up-left again */
+    62%  {transform:translate(-8px,-12px)}
+    76%  {transform:translate(2px,-2px)}      /* after 4th blink: centre */
+    100% {transform:translate(2px,-2px)}
+  }
+  @media (prefers-reduced-motion:reduce){.lid,.pupil{animation:none}}
+</style>
+<div class="card">
+  <div class="meta"><span>DESIGN INSIGHTS</span><span>@STUDIO.BASELINE</span></div>
+  <div class="eyes">
+    <svg viewBox="0 0 300 120" width="300" height="120" aria-label="blinking eyes">
+      <defs>
+        <!-- almond sclera; reused for both eyes -->
+        <path id="sclera" d="M6 60 C40 22 88 14 118 30 C130 38 134 46 134 60 C134 74 130 82 118 90 C88 106 40 98 6 60 Z"/>
+        <clipPath id="clipL"><use href="#sclera"/></clipPath>
+        <clipPath id="clipR"><use href="#sclera" transform="translate(300 0) scale(-1 1)"/></clipPath>
+      </defs>
+      <!-- left eye -->
+      <g class="lid">
+        <g class="eye">
+          <use href="#sclera" fill="var(--sclera)"/>
+          <g clip-path="url(#clipL)"><circle class="pupil" cx="70" cy="60" r="26" fill="var(--iris)"/></g>
+        </g>
+      </g>
+      <!-- right eye (mirrored) -->
+      <g class="lid">
+        <g class="eye">
+          <use href="#sclera" fill="var(--sclera)" transform="translate(300 0) scale(-1 1)"/>
+          <g clip-path="url(#clipR)"><circle class="pupil" cx="230" cy="60" r="26" fill="var(--iris)"/></g>
+        </g>
+      </g>
+    </svg>
+  </div>
+  <h1>How
+to see
+like a
+designer</h1>
+</div>

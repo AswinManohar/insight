@@ -1,0 +1,94 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Insight — plant breeze</title>
+<!--
+  Landing · Menu, top bar: the hanging plant should drift as if a window is
+  open somewhere off-frame. Same convention as docs/eyes-blink.html — this file
+  is the reference implementation; the Paper artboard is the key-frame spec.
+
+  Recipe, in order of importance:
+   1. Anchor at the top. transform-origin: 50% 0% — the plant hangs, so the
+      pivot is where it meets the ceiling, never its centre.
+   2. Compound the motion. A whole-plant rotate of ±1.6deg on a 6.4s loop,
+      plus each sprig rotating ±3-5deg on its own slightly-off period. Wind is
+      never one rigid rotation; the offset periods are what sell it.
+   3. Never let the periods divide evenly (6.4 / 3.7 / 4.3 / 5.1) — matched
+      periods resync and the whole thing starts to look mechanical.
+   4. ease-in-out only. A breeze accelerates and settles; linear reads robotic.
+   5. Keep it under 2deg at the trunk. Above that it stops being a draught and
+      starts being a storm.
+-->
+<style>
+  :root{
+    --ground:#f3f1ea;    /* Insight paper */
+    --ink:#26241f;
+    --leaf:#2f5d3a;
+    --leaf-lit:#4c8a4f;
+    --T:6.4s;            /* trunk loop */
+  }
+  html,body{margin:0;height:100%;background:var(--ground);font-family:"Bricolage Grotesque",Inter,system-ui,sans-serif;color:var(--ink)}
+  .card{width:min(100vw,393px);height:100%;margin:0 auto;padding:22px 20px;box-sizing:border-box;position:relative;overflow:hidden}
+  .bar{display:flex;justify-content:space-between;align-items:baseline;font:500 10px/1 "IBM Plex Mono",monospace;letter-spacing:.12em;opacity:.75}
+  h1{margin:120px 0 0;font-weight:500;font-size:44px;line-height:1.02;letter-spacing:-.03em;white-space:pre-line}
+
+  /* --- the animation --- */
+  .plant{position:absolute;top:-14px;left:50%;width:190px;transform:translateX(-40%);
+         transform-origin:50% 0%;animation:sway var(--T) ease-in-out infinite}
+  @keyframes sway{
+    0%   {transform:translateX(-40%) rotate(-1.6deg)}
+    38%  {transform:translateX(-40%) rotate(1.4deg)}   /* gust: quick out */
+    62%  {transform:translateX(-40%) rotate(0.2deg)}   /* settles short of centre */
+    100% {transform:translateX(-40%) rotate(-1.6deg)}
+  }
+  /* each sprig gets its own period so the mass never moves as one board */
+  .sprig{transform-box:fill-box;transform-origin:50% 0%;animation:flutter 4.3s ease-in-out infinite}
+  .sprig:nth-of-type(2){animation-duration:3.7s;animation-delay:-.9s}
+  .sprig:nth-of-type(3){animation-duration:5.1s;animation-delay:-2.2s}
+  .sprig:nth-of-type(4){animation-duration:4.7s;animation-delay:-1.4s}
+  @keyframes flutter{
+    0%   {transform:rotate(-4deg)}
+    50%  {transform:rotate(3.5deg)}
+    100% {transform:rotate(-4deg)}
+  }
+  @media (prefers-reduced-motion:reduce){.plant,.sprig{animation:none}}
+</style>
+<div class="card">
+  <div class="bar"><span>INSIGHT</span><span>CLOSE</span></div>
+
+  <!-- Stand-in foliage. In the real screen this is the plant photo; swap the
+       <svg> for <img class="plant" src="..."> and keep the .plant rule — you
+       lose the per-sprig flutter but the trunk sway carries most of it. -->
+  <svg class="plant" viewBox="0 0 190 260" width="190" aria-label="hanging plant in a breeze">
+    <g class="sprig">
+      <path d="M60 0 C58 60 62 110 70 160" stroke="var(--leaf)" stroke-width="3" fill="none"/>
+      <ellipse cx="52" cy="46" rx="15" ry="8" fill="var(--leaf)" transform="rotate(-24 52 46)"/>
+      <ellipse cx="72" cy="74" rx="16" ry="8" fill="var(--leaf-lit)" transform="rotate(18 72 74)"/>
+      <ellipse cx="56" cy="108" rx="14" ry="7" fill="var(--leaf)" transform="rotate(-30 56 108)"/>
+      <ellipse cx="74" cy="140" rx="13" ry="7" fill="var(--leaf-lit)" transform="rotate(22 74 140)"/>
+    </g>
+    <g class="sprig">
+      <path d="M95 0 C97 70 93 130 99 196" stroke="var(--leaf)" stroke-width="3" fill="none"/>
+      <ellipse cx="84" cy="58" rx="16" ry="8" fill="var(--leaf-lit)" transform="rotate(-20 84 58)"/>
+      <ellipse cx="110" cy="94" rx="17" ry="9" fill="var(--leaf)" transform="rotate(16 110 94)"/>
+      <ellipse cx="86" cy="132" rx="15" ry="8" fill="var(--leaf-lit)" transform="rotate(-26 86 132)"/>
+      <ellipse cx="108" cy="170" rx="14" ry="7" fill="var(--leaf)" transform="rotate(20 108 170)"/>
+    </g>
+    <g class="sprig">
+      <path d="M128 0 C132 56 126 104 134 152" stroke="var(--leaf)" stroke-width="3" fill="none"/>
+      <ellipse cx="142" cy="44" rx="14" ry="7" fill="var(--leaf)" transform="rotate(24 142 44)"/>
+      <ellipse cx="120" cy="80" rx="15" ry="8" fill="var(--leaf-lit)" transform="rotate(-18 120 80)"/>
+      <ellipse cx="144" cy="118" rx="13" ry="7" fill="var(--leaf)" transform="rotate(28 144 118)"/>
+    </g>
+    <g class="sprig">
+      <path d="M44 0 C40 44 46 82 40 118" stroke="var(--leaf)" stroke-width="3" fill="none"/>
+      <ellipse cx="30" cy="38" rx="13" ry="7" fill="var(--leaf-lit)" transform="rotate(-28 30 38)"/>
+      <ellipse cx="50" cy="70" rx="13" ry="7" fill="var(--leaf)" transform="rotate(20 50 70)"/>
+      <ellipse cx="30" cy="102" rx="12" ry="6" fill="var(--leaf-lit)" transform="rotate(-32 30 102)"/>
+    </g>
+  </svg>
+
+  <h1>Read,
+Capture,
+Save,
+Anything</h1>
+</div>
